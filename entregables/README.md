@@ -1,11 +1,13 @@
 # Entregables
 
-1. Código fuente en raíz/src/seed/tests/scripts, package-lock.json y README reproducible; preparado para repositorio Git y publicación autorizada.
-2. Aplicación Node.js/SQLite y Dockerfile/compose.yaml, demo y cuenta docente descritas en README.
-3. informe_tecnico.pdf, editable docs/informe_tecnico.md.
-4. evidencias_perfil_basico.zip, fuentes en evidencias/ y docs/informe_pruebas.md; contiene plantillas de participación humana sin firmas inventadas.
-5. manual_usuario.pdf y manual_tecnico.pdf, con editables homónimos de docs/.
-6. evaluacion_ejemplo.pdf y .csv, generados por rutas HTTP de la aplicación para una entidad ficticia.
-7. presentacion.pptx y .pdf, fuente docs/presentacion.json y guion docs/guion_demostracion.md para diez minutos/tres intervenciones.
+| N.º | Entregable (Tabla 9 de la guía) | Archivo |
+| --- | --- | --- |
+| 1 | Código fuente en repositorio Git | Raíz del repositorio: src/, seed/, tests/, scripts/, README.md |
+| 2 | Sistema funcional con usuario de prueba | Instrucciones y cuentas de prueba en README.md; Dockerfile y compose.yaml |
+| 3 | Informe técnico (APA 7) | informe_tecnico.pdf (editable: docs/informe_tecnico.md) |
+| 4 | Carpeta de evidencias del Perfil Básico | evidencias_perfil_basico.zip (fuentes: evidencias/) e informe_pruebas.pdf |
+| 5 | Manual de usuario y manual técnico | manual_usuario.pdf y manual_tecnico.pdf |
+| 6 | Reporte de evaluación generado por el sistema | evaluacion_ejemplo.pdf y evaluacion_ejemplo.csv |
+| 7 | Presentación de 10 minutos | presentacion.pptx y presentacion.pdf (guion: docs/guion_demostracion.md) |
 
-informe_pruebas.pdf complementa las evidencias. Inventario, comandos reales y pendientes de cobertura normativa, Docker/otra máquina y participación humana: docs/inventario_entrega.md.
+Los PDF y la presentación se regeneran con `npm run docs:build` a partir de los editables de docs/.

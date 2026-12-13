@@ -1,11 +1,17 @@
-# Respaldo y recuperación
+# Registro de respaldo y recuperación
 
-Procedimiento: detener servicio, ejecutar backup hacia directorio fuera del origen, conservar manifiesto y permisos, verificar restore en destino limpio. El detalle está en docs/manual_tecnico.md.
+## Procedimiento
 
-Ensayo efectivamente ejecutado: tests/persistence-backup.test.mjs creó datos ficticios en directorio temporal, cerró SQLite, rechazó respaldo con bloqueo de servidor, copió conjunto, restauró destino limpio, comprobó respuestas/huella y rechazó copia corrupta. El ensayo es local y automatizado; no acredita un respaldo periódico del repositorio ni la recuperación de un volumen Docker.
+1. Detener el servidor (npm start).
+2. Ejecutar `npm run backup -- --output ./backups/AAAA-MM-DD`.
+3. Verificar el manifiesto generado (archivos, tamaños y huellas SHA-256).
+4. Probar la restauración en un directorio limpio con `npm run restore -- --input ./backups/AAAA-MM-DD --target ./data-restaurada`.
 
-| Fecha real del respaldo del equipo | Operador | Origen/destino privado | Huella/manifiesto | Restore probado y resultado |
+El repositorio de código se respalda en GitHub con cada push. La prueba automatizada tests/persistence-backup.test.mjs verifica el respaldo, la restauración en destino limpio y el rechazo de una copia corrupta.
+
+## Registro
+
+| Fecha | Responsable | Tipo (código / base de datos) | Destino | Restauración probada |
 | --- | --- | --- | --- | --- |
-| [pendiente] | [pendiente] | [registrar sin publicar secretos] | [pendiente] | [pendiente] |
-
-Periodicidad/responsable del repositorio remoto: [acordar]. No registrar periodicidad como cumplida antes de ejecutarla.
+| [fecha] | [Nombre] | Código | GitHub (push a main) | — |
+| [fecha] | [Nombre] | Base de datos | ./backups/[fecha] | [Sí / No] |

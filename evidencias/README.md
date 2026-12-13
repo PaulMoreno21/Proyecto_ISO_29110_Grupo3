@@ -1,7 +1,18 @@
-# Evidencias GP/IS
+# Evidencias del Perfil Básico (GP/IS)
 
-Documentos redactados para este proyecto: enunciado, plan, cronograma estimado de tres semanas, riesgos, avance técnico y procedimiento/ensayo de respaldo. Roles personales y aprobación del plan siguen pendientes del equipo. El informe de pruebas real está en docs/informe_pruebas.md.
+Productos de trabajo generados al gestionar el propio proyecto con el Perfil Básico de ISO/IEC 29110 (entregable 4 de la guía).
 
-Los archivos terminados en plantilla son instrumentos sin firma ni decisiones inventadas. Completarlos después de la participación real: fecha, participantes, asuntos, decisiones y firmas. Los ejemplos adjuntos al sistema en seed/evidence pertenecen a organizaciones ficticias y no reemplazan estas evidencias del equipo.
-
-Vincular los registros personales a commits auténticos y conservar versiones. No llenar retrospectivamente reuniones que no ocurrieron.
+| Proceso / actividad | Producto | Archivo |
+| --- | --- | --- |
+| GP.1 Planificación | Enunciado del trabajo | enunciado_trabajo.md |
+| GP.1 Planificación | Plan del proyecto | plan_proyecto.md |
+| GP.1 Planificación | Asignación de roles | asignacion_roles.md |
+| GP.1 Planificación | Cronograma | cronograma.md |
+| GP.1 Planificación | Registro de riesgos | riesgos.md |
+| GP.2 Ejecución | Reporte de avance | reporte_avance.md |
+| GP.2 Ejecución | Actas de reunión | acta_reunion_01.md |
+| GP.2 Ejecución | Registro de respaldo del repositorio | registro_respaldo.md |
+| GP.3 Evaluación y control | Solicitudes de cambio | solicitud_cambio_01.md |
+| IS.2 Requisitos | Validación de requisitos | validacion_requisitos.md |
+| IS.5 Integración y pruebas | Informe de pruebas | ../docs/informe_pruebas.md |
+| GP.4 Cierre | Acta de aceptación | acta_aceptacion.md |

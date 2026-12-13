@@ -1,26 +1,29 @@
 # Guion de exposición y demostración — diez minutos
 
-La fuente editable de diapositivas es presentacion.json. Los tiempos suman 600 segundos y deben ensayarse con los tres integrantes reales. Los puestos 1–3 no atribuyen aportes ni sustituyen nombres por confirmar.
+La fuente editable de las diapositivas es presentacion.json. Los tiempos suman 600 segundos.
 
-| Minuto aproximado | Puesto | Acción |
+| Minuto aproximado | Integrante | Acción |
 | --- | --- | --- |
-| 0:00–2:15 | Integrante 1 [nombre pendiente] | Problema, alcance, familias/perfiles y arquitectura. Identificar IA y contexto académico. |
-| 2:15–5:25 | Integrante 2 [nombre pendiente] | Demo: biblioteca → ficha Básico → ámbito ficticio → respuesta/justificación/evidencia → tablero y fórmula. |
-| 5:25–9:00 | Integrante 3 [nombre pendiente] | Historial/corrección/exportación; pruebas, gestión y pendientes reales. |
-| 9:00–10:00 | Integrante 1 y equipo | Preguntas y cierre; adaptar al tiempo real sin inventar una validación completada. |
+| 0:00–2:15 | [Nombre 1] | Problema, alcance, familia ISO/IEC 29110 y arquitectura del sistema. |
+| 2:15–5:25 | [Nombre 2] | Demo: biblioteca → ficha del Perfil Básico → ámbito → respuesta, justificación y evidencia → tablero y fórmula. |
+| 5:25–9:00 | [Nombre 3] | Historial, corrección y comparación antes/después; exportación; pruebas y evidencias GP/IS. |
+| 9:00–10:00 | Todo el equipo | Preguntas y cierre. |
 
 ## Preparación antes de exponer
 
-Ejecutar npm ci y cargar demo en instalación separada; comprobar login docente, exportación y navegador. Abrir biblioteca, informe de pruebas y carpeta entregables. Tener visible la contraseña de demostración solo para el ejercicio. No proyectar .env ni secretos reales. Si se probará cierre/corrección, usar una copia demo para no alterar el ejemplo que se desea comparar.
+Ejecutar npm ci, cargar la demostración (npm run db:migrate y npm run seed:demo) y comprobar el inicio de sesión docente, la exportación y el navegador. Tener abiertos la biblioteca, el informe de pruebas y la carpeta entregables. No proyectar el archivo .env. Si se va a probar el cierre o la corrección, hacerlo sobre una evaluación distinta de la que se usará para comparar.
 
-## Recorrido concreto
+## Recorrido
 
-Entrar con docente@iso-guia.local y contraseña demo configurada. Seleccionar Andina Software Demo en ámbitos. Buscar Perfil Básico y explicar edición 2011, fuentes y límite de verificación. Abrir última evaluación. Marcar Parcial en un ítem, verificar confirmación, abrir detalle y registrar una acción. Justificar NA cuando proceda; mostrar que el sistema lo exige. Recargar para evidencias y adjuntar el archivo seed/evidence/ejemplo_prueba.md, identificado como ficticio.
-
-Abrir tablero: explicar numerador, denominador, cobertura y brechas. Volver al historial; mostrar que cierre conserva y corrección crea otra evaluación. Exportar PDF/CSV usando botones y abrir el resultado. Mostrar administración y explicar cómo se agrega otra familia sin cambiar código.
+1. Entrar con docente@iso-guia.local y seleccionar el ámbito en Organizaciones y proyectos.
+2. Buscar «Perfil Básico» en la biblioteca, abrir la ficha y mostrar edición, fuentes y botón de acceso.
+3. Abrir la última evaluación, marcar Parcial en un ítem y registrar la acción de mejora en el detalle. Mostrar que NA exige justificación.
+4. Adjuntar una evidencia (por ejemplo seed/evidence/ejemplo_prueba.md).
+5. Abrir el tablero: explicar numerador, denominador, estado y lista de brechas.
+6. Abrir el historial y comparar dos evaluaciones: mostrar las brechas cerradas entre la primera y la corrección.
+7. Exportar PDF/CSV y abrir el resultado.
+8. Mostrar administración y cómo se agrega otra familia de normas sin modificar código.
 
 ## Preguntas a preparar
 
-Por qué T incluye sin respuesta; por qué todos NA no es 100 %; diferencia entre evidencia existente y suficiente; cómo se conserva un reporte al cambiar el catálogo; cómo se autoriza una descarga; cómo se recuperan datos; por qué SQLite puede estar en el mismo contenedor; qué falta por validar en otra máquina y en el texto normativo.
-
-No afirmar que actas de plantilla fueron reuniones, que una entidad ficticia es real, que Docker fue probado o que los tres integrantes hicieron commits sin evidencia auténtica.
+¿Por qué T incluye los ítems sin respuesta? ¿Por qué si todo es NA no se muestra 100 %? ¿Qué diferencia hay entre tener evidencia y que sea suficiente? ¿Cómo se conserva un reporte si cambia el catálogo? ¿Cómo se protege la descarga de evidencias? ¿Cómo se respaldan y recuperan los datos? ¿Por qué SQLite y no un servidor de base de datos?

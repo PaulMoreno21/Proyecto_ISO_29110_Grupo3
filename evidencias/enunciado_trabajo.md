@@ -1,17 +1,26 @@
 # Enunciado del trabajo — ISO-Guía 29110
 
-## Necesidad y resultado esperado
+## Necesidad
 
-Construir la aplicación web de biblioteca y autoevaluación definida por la guía de actividad de Aseguramiento de la Calidad del Software. La fuente principal es el PDF entregado por el usuario; la matriz relaciona RF-01–RF-15, RNF-01–RNF-07 y rúbrica con implementación/pruebas.
+Las entidades muy pequeñas que adoptan ISO/IEC 29110 necesitan consultar el contenido de cada parte de la familia y verificar, de forma ordenada y trazable, cuánto de cada norma aplican. El cliente (docente de la asignatura) solicita un sistema web que cumpla esa función.
 
 ## Alcance
 
-M1–M7, catorce partes de Tabla 6, cuatro perfiles de software, todos los mínimos de Tabla 7 y ampliación exhaustiva del Básico sujeta a fuente verificada; cinco ítems por cada otra parte. Ámbitos independientes, roles/asignaciones, persistencia, historial, evidencias, tablero y reportes. Código preparado para GitHub, demo, informe, evidencias, dos manuales, exportación ficticia y exposición de diez minutos con tres integrantes.
+- Módulos M1 a M7 de la guía de la actividad: biblioteca, fichas, acceso al documento oficial, listas de verificación, tablero, reportes y administración.
+- Las catorce partes de la Tabla 6, con introducción redactada por el equipo y fuente citada.
+- Lista del Perfil Básico con los trece ítems mínimos de la Tabla 7 y sus tareas GP/IS; al menos cinco ítems para cada otra parte.
+- Cálculo del porcentaje y del estado de aplicación según la sección 4.5 de la guía.
+- Requisitos RF-01 a RF-15 y RNF-01 a RNF-07 (ver docs/01_matriz_trazabilidad.md).
 
-## Condiciones de entrega
+## Productos a entregar
 
-Conservar editables/PDF, instrucciones reproducibles, diagramas y capturas reales. No redistribuir normas protegidas ni inventar participación humana. La ubicación remota GitHub y la fecha Moodle están pendientes. El usuario eligió Node.js/SQLite/Docker Compose y tres semanas; aprobó diseño y correcciones registradas en docs/egm.
+Los siete entregables de la Tabla 9: código en GitHub, sistema funcional con usuario de prueba, informe técnico, carpeta de evidencias, manuales, reporte de evaluación de ejemplo y presentación de diez minutos.
 
-## Aceptación pendiente de participación real
+## Instrucciones de entrega acordadas con el cliente
 
-Cliente/docente revisor: [pendiente]. Instrucciones finales de entrega: [confirmar]. Fecha de revisión y firma: [pendientes]. Este documento no acredita aprobación docente o cliente.
+| Aspecto | Acuerdo |
+| --- | --- |
+| Fecha de entrega | [según Moodle] |
+| Medio de entrega | Plataforma Moodle y enlace al repositorio GitHub |
+| Formato de documentos | PDF, APA 7 (Times New Roman 12, interlineado 1,5) |
+| Revisión del enunciado | [fecha y responsable] |

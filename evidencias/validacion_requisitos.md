@@ -1,11 +1,17 @@
-# Plantilla de validación de requisitos
+# Validación de requisitos
 
-Revisor cliente/docente: [pendiente]. Fecha: [pendiente]. Versión de matriz/diseño: [pendiente].
+| Campo | Valor |
+| --- | --- |
+| Revisor (cliente) | [Nombre] |
+| Fecha | [fecha] |
+| Documento revisado | docs/01_matriz_trazabilidad.md |
 
-| Requisito | Evidencia mostrada | Observación del revisor | Aceptado / requiere cambio |
+| Requisitos | Evidencia mostrada | Observación del revisor | Resultado |
 | --- | --- | --- | --- |
-| RF-01 a RF-15 | [seleccionar archivos/rutas y demostración real] | [pendiente] | [pendiente] |
-| RNF-01 a RNF-07 | [seleccionar pruebas y ensayos reales] | [pendiente] | [pendiente] |
-| Cobertura Básico 2011 | [cotejo de fuente completa pendiente] | [pendiente] | [pendiente] |
+| RF-01 a RF-04 (biblioteca, fichas, mapa, acceso) | Demostración de M1–M3 | [observación] | [Aceptado / Requiere cambio] |
+| RF-05 a RF-08 (ámbitos, listas, respuestas, evidencias) | Demostración de M4 | [observación] | [Aceptado / Requiere cambio] |
+| RF-09 a RF-12 (cálculo, estados, tablero, brechas) | Demostración de M5 e informe de pruebas | [observación] | [Aceptado / Requiere cambio] |
+| RF-13 a RF-15 (reportes, historial, administración) | Demostración de M6–M7 | [observación] | [Aceptado / Requiere cambio] |
+| RNF-01 a RNF-07 | Informe de pruebas y manual técnico | [observación] | [Aceptado / Requiere cambio] |
 
-Firmas o confirmaciones auténticas: [pendientes]. La aprobación de diseño en la sesión no sustituye esta validación académica/cliente.
+Firma del revisor: ____________________

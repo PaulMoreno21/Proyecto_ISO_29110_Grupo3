@@ -113,29 +113,29 @@
     },
     {
       "id": "s9",
-      "title": "Gestión e integridad académica",
+      "title": "Gestión con el Perfil Básico",
       "bullets": [
-        "Plan, riesgos, cronograma y trazabilidad",
-        "Actas y aceptación pendientes de hechos reales",
-        "IA declarada; aportes Git auténticos por completar"
+        "Enunciado, plan, roles, cronograma y riesgos",
+        "Actas, solicitudes de cambio y acta de aceptación",
+        "Uso de IA declarado en el informe"
       ],
       "image": null,
       "speaker": 3,
       "seconds": 50,
-      "notes": "Distinguir productos redactados, ejemplo ficticio y plantillas del equipo."
+      "notes": "Mostrar la carpeta de evidencias GP/IS del propio proyecto."
     },
     {
       "id": "s10",
-      "title": "Límites y siguientes pasos",
+      "title": "Conclusiones y trabajo futuro",
       "bullets": [
-        "Cotejo oficial completo del Básico 2011 pendiente",
-        "Contenedor y segunda máquina por ensayar",
-        "Validación del equipo/cliente y exposición real"
+        "M1 a M7 implementados y probados",
+        "Cálculo según la fórmula y estados de la guía",
+        "Futuro: despliegue institucional y más normas"
       ],
       "image": null,
       "speaker": 3,
       "seconds": 45,
-      "notes": "Comunicar pendientes con honestidad; no confundir autoevaluación con certificación."
+      "notes": "Cerrar con los resultados y las mejoras propuestas."
     },
     {
       "id": "s11",

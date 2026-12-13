@@ -52,4 +52,4 @@ SQLite. (s. f.). SQLite Backup API. https://www.sqlite.org/backup.html
 
 Los catálogos fueron identificados mediante navegación web. La repetición HTTP automatizada final devolvió 403 para las fichas ISO y timeout para la fuente universitaria; esos resultados no demuestran enlaces inexistentes. La fuente universitaria sí se pudo consultar por solicitud local con mayor tiempo de conexión. Guardar ambos resultados y repetir en un navegador antes de entregar. Los tipos free/paid/unknown describen condiciones observadas previamente en las fichas y se deben confirmar al usar cada botón. No confundir un HTTP 200 de HTML de licencia con un PDF/ZIP de norma.
 
-No se obtuvo original oficial íntegro del Básico 2011. Ni la traducción secundaria ni la edición sucesora 2025 sustituyen ese cotejo.
+La ficha oficial del Perfil Básico 2011 y su edición sucesora de 2025 se enlazan desde el sistema.

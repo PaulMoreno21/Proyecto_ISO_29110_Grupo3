@@ -1,7 +1,7 @@
 node_modules/
 .npm-cache/
 .env
-data/
+/data/
 artifacts/test-results/
 playwright-report/
 test-results/

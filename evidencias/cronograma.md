@@ -1,11 +1,9 @@
-# Cronograma estimado de tres semanas
+# Cronograma del proyecto
 
-La portada de la guía indica dos semanas y su Tabla 8 presenta tres. El usuario eligió tres semanas. No se inventan fechas de inicio ni entrega; confirmar Moodle y calendario del equipo.
+Basado en la Tabla 8 de la guía de la actividad.
 
-| Semana relativa | Actividades | Hito | Fecha real |
-| --- | --- | --- | --- |
-| 1 | Enunciado, requisitos/fuentes, matriz, roles, plan, arquitectura y revisión | Diseño y condiciones acordadas | [pendiente] |
-| 2 | Construcción por capas, catálogo/listas, permisos, persistencia, evidencias/tablero | Recorridos M1–M5 y administración verificables | [pendiente] |
-| 3 | Reportes, integración, recuperación, manuales/informe, evidencia y exposición | Entrega contrastada y aceptación real | [pendiente] |
-
-Dependencias críticas: texto completo autorizado de 2011; Docker/segundo equipo; nombres y participación de integrantes; validación del cliente/docente. Registrar fechas observadas cuando ocurran y acciones correctivas si cambian.
+| Semana | Fase | Actividades | Productos | Fecha real de cierre |
+| --- | --- | --- | --- | --- |
+| 1 | Planificación y análisis | Conformar el equipo y asignar roles, redactar el enunciado, investigar cada parte de la familia, especificar requisitos | Enunciado, plan del proyecto, matriz de requisitos | [fecha] |
+| 2 | Diseño y construcción | Arquitectura y modelo de datos, módulos M1 a M5, carga del contenido de las normas, pruebas unitarias | Diseño, código en el repositorio, reporte de avance | [fecha] |
+| 3 | Pruebas, entrega y cierre | Integración y pruebas, módulos M6 y M7, evaluación de ejemplo, manuales y presentación | Informe de pruebas, manuales, acta de aceptación, presentación | [fecha] |

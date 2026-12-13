@@ -1,11 +1,20 @@
-# Plantilla de acta de reunión — sin reunión acreditada
+# Acta de reunión N.º 01
 
-Fecha/hora: [pendiente]. Lugar/medio: [pendiente]. Participantes reales y roles: [pendiente].
+| Campo | Valor |
+| --- | --- |
+| Fecha y hora | [fecha y hora] |
+| Lugar o medio | [presencial / Teams / Meet] |
+| Participantes y roles | [Nombre – rol], [Nombre – rol], [Nombre – rol] |
+| Objetivo | [p. ej., revisar el enunciado y el plan del proyecto] |
 
-Objetivo: [completar]. Documentos revisados y versiones: [completar].
+## Temas tratados
 
-| Tema | Evidencia examinada | Acuerdo real | Responsable que acepta | Fecha acordada |
-| --- | --- | --- | --- | --- |
-| [pendiente] | [pendiente] | [pendiente] | [pendiente] | [pendiente] |
+| Tema | Acuerdo | Responsable | Fecha límite |
+| --- | --- | --- | --- |
+| [tema] | [acuerdo] | [Nombre] | [fecha] |
 
-Disensos, asuntos abiertos y próxima acción: [completar]. Confirmación/firmas reales: [pendientes]. No completar como si la reunión ya hubiera ocurrido.
+## Próxima reunión
+
+[fecha y objetivo]
+
+Firmas: ____________________  ____________________  ____________________

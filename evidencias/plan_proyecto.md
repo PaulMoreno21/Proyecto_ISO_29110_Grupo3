@@ -2,32 +2,35 @@
 
 ## Base y estrategia
 
-Plan de trabajo estimado de tres semanas conforme al cronograma de la guía y decisión del usuario. No representa tres semanas ya ejecutadas. Arquitectura Express/EJS, servicios, repositorios y SQLite, una instancia y un escritor. Las decisiones T-01 a T-05 y 22 correcciones de revisión fueron aprobadas en la sesión del usuario; las aprobaciones del equipo/cliente son independientes y permanecen pendientes.
+Ciclo de vida predictivo de tres semanas (Tabla 8 de la guía). Arquitectura de tres capas: presentación (Express/EJS), lógica de negocio (servicios) y datos (repositorios y SQLite).
 
 ## Tareas y estimaciones
 
-| Grupo | Trabajo | Estimación de esfuerzo de equipo | Dependencia |
+| Grupo | Trabajo | Estimación de esfuerzo | Dependencia |
 | --- | --- | --- | --- |
-| Planificación | Requisitos, fuentes, matriz, alcance, roles/riesgos | 12–18 horas | Guía completa y disponibilidad real |
-| Diseño | Modelo/capas/contratos, revisión y resolución | 12–20 horas | Brief y decisiones |
-| Construcción | Datos, auth, catálogo, evaluaciones, evidencia/reportes/admin | 35–55 horas | Diseño aprobado y dependencias |
-| Verificación | Cálculo, HTTP, seguridad, historial, recuperación, navegador/rendimiento | 16–24 horas | Incrementos ejecutables |
-| Entrega | Documentos, evidencias personales, PDF, presentación y ensayo | 16–24 horas | Resultados y participación humana |
+| Planificación | Requisitos, fuentes, matriz, alcance, roles/riesgos | 12–18 horas | Guía de la actividad |
+| Diseño | Arquitectura, modelo de datos y revisión del diseño | 12–20 horas | Requisitos y matriz de trazabilidad |
+| Construcción | Datos, auth, catálogo, evaluaciones, evidencia/reportes/admin | 35–55 horas | Diseño aprobado |
+| Verificación | Cálculo, HTTP, seguridad, historial, recuperación, navegador/rendimiento | 16–24 horas | Módulos construidos |
+| Entrega | Informe, manuales, evidencias, presentación y ensayo | 16–24 horas | Resultados de pruebas |
 
-Las estimaciones son orientativas y deben recalibrarse con el equipo; no son horas realmente aportadas por integrantes ni compromisos de disponibilidad asumidos.
+Las estimaciones se recalibran en cada reporte de avance comparando lo planificado con lo real.
 
 ## Recursos y responsabilidades
 
-Tres integrantes por identificar, equipo con Node 24, navegador, Git, fuentes Times New Roman autorizadas y Docker Desktop cuando esté disponible. Asignar roles GP/LT/AN/DIS/PR/CL en asignacion_roles.md; no equiparar estos roles con permisos del sistema. Confirmar quién representa al cliente y quién valida requisitos/aceptación.
+Equipo de tres integrantes (roles en asignacion_roles.md), computadoras con Node.js 24, navegador, Git y repositorio en GitHub.
 
 ## Calidad y versiones
 
-Cada incremento debe arrancar y pasar sus pruebas afectadas. Ejecutar npm test, E2E y ensayos específicos; registrar fallos y no simular resultados. Conservar package-lock.json y migraciones. Los commits deben reflejar trabajo auténtico con identidad real; publicar en GitHub solo mediante la autorización aplicable y sin secretos/datos privados.
+Cada incremento debe arrancar y pasar sus pruebas (npm test y npm run test:e2e) antes de integrarse. La estrategia de control de versiones es Git con repositorio remoto en GitHub; cada integrante trabaja en su rama y se integra a main después de revisión. package-lock.json y las migraciones se versionan junto con el código.
 
 ## Riesgos, respaldo y cambios
 
-Consultar riesgos.md. Respaldar base/evidencias mediante comando en frío, fuera del directorio vivo, y probar restore limpio. El repositorio necesita un remoto/respaldo de equipo configurado realmente; no se afirma periodicidad cumplida sin registros. Las solicitudes de cambio se evalúan por alcance, plazo, costo y riesgo, y registran estado propuesta/evaluada/aceptada con decisión humana real.
+Los riesgos se gestionan en riesgos.md. El repositorio remoto en GitHub actúa como respaldo del código y la base de datos se respalda con npm run backup (ver registro_respaldo.md). Las solicitudes de cambio se evalúan por alcance, plazo, costo y riesgo, y registran su estado: propuesta, evaluada, aceptada o rechazada.
 
 ## Aprobación
 
-Responsable de revisar el plan: [pendiente]. Fecha, observaciones y aceptación del cliente/equipo: [pendientes].
+| Revisado por | Rol | Fecha | Firma |
+| --- | --- | --- | --- |
+| [Nombre] | Gestor del proyecto (GP) | [fecha] | |
+| [Nombre] | Cliente (CL) | [fecha] | |

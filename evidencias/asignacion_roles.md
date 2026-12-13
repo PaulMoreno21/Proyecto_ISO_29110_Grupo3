@@ -1,13 +1,15 @@
-# Asignación de roles — pendiente de acuerdo real
+# Asignación de roles
 
-| Rol | Responsabilidad | Integrante asignado | Confirmación/fecha |
-| --- | --- | --- | --- |
-| GP, Gestor del Proyecto | Plan, riesgos, seguimiento y cierre | [pendiente] | [pendiente] |
-| LT, Líder Técnico | Arquitectura, configuración e integración | [pendiente] | [pendiente] |
-| AN, Analista | Requisitos y trazabilidad | [pendiente] | [pendiente] |
-| DIS, Diseñador | Modelo e interfaz | [pendiente] | [pendiente] |
-| PR, Programador | Construcción y pruebas | [pendiente] | [pendiente] |
-| CL, Cliente | Validación y aceptación | [pendiente de designación] | [pendiente] |
-| ET, Equipo de Trabajo | Colaboración y revisión | [los tres nombres reales] | [pendiente] |
+Roles del Perfil Básico de ISO/IEC 29110 (nota de la Tabla 7 de la guía). Una persona puede asumir varios roles.
 
-Una persona puede asumir varios roles si el equipo lo acuerda. No se asignan aportes ni commits automáticamente. La exposición se divide en tres intervenciones por completar con sus nombres reales.
+| Rol | Responsabilidad | Integrante |
+| --- | --- | --- |
+| GP, Gestor del proyecto | Plan, riesgos, seguimiento, reportes de avance y cierre | [Nombre] |
+| LT, Líder técnico | Arquitectura, control de versiones e integración | [Nombre] |
+| AN, Analista | Requisitos y matriz de trazabilidad | [Nombre] |
+| DIS, Diseñador | Modelo de datos e interfaz | [Nombre] |
+| PR, Programador | Construcción y pruebas | [Nombres] |
+| CL, Cliente | Validación de requisitos y aceptación | Ing. Diego Gamboa Mgtr. (docente) |
+| ET, Equipo de trabajo | Colaboración y revisión | [Nombre 1], [Nombre 2], [Nombre 3] |
+
+Fecha de acuerdo: [fecha]

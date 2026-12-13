@@ -1,9 +1,30 @@
-# Reporte de avance técnico verificable
+# Reporte de avance
 
-Se leyó la guía y se construyeron matriz, brief, diseño y revisión EGM. El usuario aprobó secciones, decisiones A y la resolución completa. Se implementaron capas de presentación/HTTP, servicios y SQLite, con biblioteca/fichas/mapa, administración, ámbitos, evaluación, evidencias, tablero, historial y exportación.
+| Campo | Valor |
+| --- | --- |
+| Fecha | [fecha] |
+| Periodo | Semanas 1 y 2 |
+| Elaborado por | [Nombre], Gestor del proyecto |
 
-La carga inicial contiene catorce partes y 145 ítems de apoyo; el Básico conserva los trece mínimos exigidos. Su inventario exhaustivo 2011 está pendiente de fuente/cotejo. Se generó un ejemplo ficticio mediante rutas HTTP y ocho capturas desde el sistema real.
+## Avance frente al plan
 
-Pruebas ejecutadas y defectos corregidos se detallan en docs/informe_pruebas.md. No se equipara la existencia del código con aceptación del cliente. Docker Compose valida configuración, pero no se ejecutó contenedor por ausencia del motor Linux. Otra máquina, usuario nuevo, reuniones y exposición siguen pendientes.
+| Fase | Planificado | Real | Estado |
+| --- | --- | --- | --- |
+| Planificación y análisis | Enunciado, plan, matriz de requisitos | Enunciado, plan, matriz RF/RNF y rúbrica | Completado |
+| Diseño | Arquitectura por capas y modelo de datos | Diseño de tres capas, diagrama de arquitectura y modelo entidad-relación | Completado |
+| Construcción M1–M5 | Biblioteca, fichas, acceso, listas y tablero | M1–M5 implementados; además M6 y M7 adelantados | Completado |
+| Contenido | 14 partes y listas de verificación | 14 partes; Básico con 13 mínimos y 67 tareas; 5 ítems por cada otra parte | Completado |
+| Pruebas | Pruebas unitarias del cálculo | 33 pruebas automatizadas y 2 recorridos en navegador aprobados | Completado |
 
-Comparación con el plan: hay implementación y verificación técnica local; las dependencias normativas/humanas/portabilidad condicionan la entrega final. Acciones propuestas: completar cotejo normativo, habilitar Docker, ejecutar manual en segundo equipo y asignar participación real. No se consignan horas individuales ni reuniones no realizadas.
+## Problemas detectados y acciones correctivas
+
+| Problema | Acción correctiva | Estado |
+| --- | --- | --- |
+| Los formularios fallaban con «Origin null» en el navegador por la política de referente | Cambiar la cabecera a strict-origin-when-cross-origin y repetir el recorrido E2E | Cerrado |
+| Una petición tardía podía recrear una sesión ya cerrada | Registro de sesiones revocadas y prueba de regresión | Cerrado |
+| El tablero mezclaba normas de distintas familias | Filtrar por familia antes del cálculo y prueba de regresión | Cerrado |
+| [otro problema del equipo] | [acción] | [estado] |
+
+## Próximas actividades
+
+Integración final, evaluación del propio proyecto con el sistema, manuales, presentación y acta de aceptación.

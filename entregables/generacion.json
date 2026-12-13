@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T03:19:58.584Z",
+  "at": "2026-12-13T21:58:51.048Z",
   "font": "Times New Roman",
   "fontSize": 12,
   "lineSpacingPoints": 18,
@@ -8,7 +8,7 @@
     {
       "file": "entregables/informe_tecnico.pdf",
       "source": "docs/informe_tecnico.md",
-      "pages": 14
+      "pages": 13
     },
     {
       "file": "entregables/manual_usuario.pdf",
@@ -23,7 +23,7 @@
     {
       "file": "entregables/informe_pruebas.pdf",
       "source": "docs/informe_pruebas.md",
-      "pages": 5
+      "pages": 4
     }
   ],
   "slides": 11

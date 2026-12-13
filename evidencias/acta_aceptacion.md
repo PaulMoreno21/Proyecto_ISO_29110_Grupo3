@@ -1,9 +1,25 @@
-# Plantilla de acta de aceptación — no firmada
+# Acta de aceptación del proyecto
 
-Proyecto/versiones entregadas: [pendiente]. Fecha y cliente/docente: [pendiente]. Integrantes: [pendiente].
+| Campo | Valor |
+| --- | --- |
+| Proyecto | ISO-Guía 29110 |
+| Versión entregada | [tag o commit] |
+| Fecha | [fecha] |
+| Cliente | Ing. Diego Gamboa Mgtr. |
+| Equipo | [Nombre 1], [Nombre 2], [Nombre 3] |
 
-Criterios a revisar: siete entregables; RF/RNF y rúbrica; contenido completo Básico cotejado; enlaces; instalación independiente; resultados de pruebas; integridad académica; exposición.
+## Productos entregados
 
-Productos aceptados: [pendiente de revisión]. Observaciones/rechazos/condiciones: [pendiente]. Pendientes con responsable y plazo acordados: [pendiente]. Decisión real de aceptación: [pendiente]. Firmas auténticas: [pendientes].
+| N.º | Producto | Aceptado |
+| --- | --- | --- |
+| 1 | Código fuente en GitHub | [Sí / No] |
+| 2 | Sistema funcional con usuario de prueba | [Sí / No] |
+| 3 | Informe técnico | [Sí / No] |
+| 4 | Carpeta de evidencias del Perfil Básico | [Sí / No] |
+| 5 | Manual de usuario y manual técnico | [Sí / No] |
+| 6 | Reporte de evaluación de ejemplo | [Sí / No] |
+| 7 | Presentación y demostración | [Sí / No] |
 
-No usar como acta real de un cliente ficticio ni completar aceptación por inferencia a partir de pruebas automatizadas.
+Observaciones o condiciones: [texto]
+
+Firma del cliente: ____________________   Firma del gestor del proyecto: ____________________
