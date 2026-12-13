@@ -8,7 +8,7 @@ Las entidades muy pequeñas que adoptan ISO/IEC 29110 necesitan consultar el con
 
 - Módulos M1 a M7 de la guía de la actividad: biblioteca, fichas, acceso al documento oficial, listas de verificación, tablero, reportes y administración.
 - Las catorce partes de la Tabla 6, con introducción redactada por el equipo y fuente citada.
-- Lista del Perfil Básico con los trece ítems mínimos de la Tabla 7 y sus tareas GP/IS; al menos cinco ítems para cada otra parte.
+- Lista del Perfil Básico con sus 67 tareas GP/IS, que integran los trece ítems mínimos de la Tabla 7; al menos cinco ítems para cada otra parte.
 - Cálculo del porcentaje y del estado de aplicación según la sección 4.5 de la guía.
 - Requisitos RF-01 a RF-15 y RNF-01 a RNF-07 (ver docs/01_matriz_trazabilidad.md).
 

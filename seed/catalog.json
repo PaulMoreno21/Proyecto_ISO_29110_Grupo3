@@ -715,7 +715,7 @@
           "title": "Guía del Perfil Básico",
           "document_type": "technical_report",
           "purpose": "Desarrolla los procesos de Gestión del Proyecto e Implementación de Software.",
-          "introduction": "El Perfil Básico describe cómo una entidad muy pequeña que desarrolla un proyecto a la vez gestiona el proyecto (GP) e implementa el software (IS). La lista de verificación del sistema incorpora los trece ítems mínimos de la guía de la actividad y las 67 tareas de los procesos GP (26) e IS (41) del perfil, organizadas por actividad (ISO/IEC, 2011; Laporte, 2016).",
+          "introduction": "El Perfil Básico describe cómo una entidad muy pequeña que desarrolla un proyecto a la vez gestiona el proyecto (GP) e implementa el software (IS). La lista de verificación del sistema contiene las 67 tareas de los procesos GP (26) e IS (41) del perfil, organizadas por actividad; los trece ítems mínimos de la Tabla 7 de la guía están integrados en las tareas equivalentes (ISO/IEC, 2011; Laporte, 2016).",
           "audience": "entidades de software que ejecutan un proyecto a la vez",
           "main_content": "Procesos GP e IS, organizados en planificación, ejecución, control, cierre, inicio, requisitos, diseño, construcción, integración y entrega.",
           "access_type": "paid",
@@ -840,158 +840,15 @@
           ],
           "items": [
             {
-              "code": "BAS-MIN-01",
-              "section_code": "GP.1",
-              "statement": "Revisar el enunciado del trabajo y acordar con el cliente las instrucciones de entrega.",
-              "expected_product": "Enunciado revisado e instrucciones de entrega",
-              "responsible_role": "GP, LT, CL",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 1.",
-              "verified": true,
-              "sort_order": 0
-            },
-            {
-              "code": "BAS-MIN-02",
-              "section_code": "GP.1",
-              "statement": "Preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
-              "expected_product": "Plan del proyecto aprobado",
-              "responsible_role": "GP",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 2.",
-              "verified": true,
-              "sort_order": 1
-            },
-            {
-              "code": "BAS-MIN-03",
-              "section_code": "GP.2",
-              "statement": "Registrar avances y actas de reuniones efectivamente realizadas.",
-              "expected_product": "Reportes de avance y actas de reunión",
-              "responsible_role": "GP, ET",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 3.",
-              "verified": true,
-              "sort_order": 2
-            },
-            {
-              "code": "BAS-MIN-04",
-              "section_code": "GP.2",
-              "statement": "Definir y ejecutar respaldos periódicos del repositorio.",
-              "expected_product": "Registro verificable de respaldos",
-              "responsible_role": "GP, LT",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 4.",
-              "verified": true,
-              "sort_order": 3
-            },
-            {
-              "code": "BAS-MIN-05",
-              "section_code": "GP.3",
-              "statement": "Comparar avance real con lo planificado y definir acciones correctivas.",
-              "expected_product": "Seguimiento y acciones correctivas",
-              "responsible_role": "GP",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 5.",
-              "verified": true,
-              "sort_order": 4
-            },
-            {
-              "code": "BAS-MIN-06",
-              "section_code": "GP.3",
-              "statement": "Evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
-              "expected_product": "Registro de solicitudes de cambio con su estado",
-              "responsible_role": "GP, CL",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 6.",
-              "verified": true,
-              "sort_order": 5
-            },
-            {
-              "code": "BAS-MIN-07",
-              "section_code": "GP.4",
-              "statement": "Obtener la aceptación del cliente al cierre del proyecto.",
-              "expected_product": "Acta de aceptación firmada",
-              "responsible_role": "GP, CL",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 7.",
-              "verified": true,
-              "sort_order": 6
-            },
-            {
-              "code": "BAS-MIN-08",
-              "section_code": "IS.1",
-              "statement": "Revisar el plan del proyecto con el equipo al iniciar la implementación.",
-              "expected_product": "Acta de revisión del plan",
-              "responsible_role": "ET",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 8.",
-              "verified": true,
-              "sort_order": 7
-            },
-            {
-              "code": "BAS-MIN-09",
-              "section_code": "IS.2",
-              "statement": "Verificar los requisitos y obtener su validación por el cliente.",
-              "expected_product": "Especificación de requisitos validada",
-              "responsible_role": "AN, CL",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 9.",
-              "verified": true,
-              "sort_order": 8
-            },
-            {
-              "code": "BAS-MIN-10",
-              "section_code": "IS.3",
-              "statement": "Documentar arquitectura y diseño detallado con trazabilidad a requisitos.",
-              "expected_product": "Diseño de software y matriz de trazabilidad",
-              "responsible_role": "DIS, LT",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 10.",
-              "verified": true,
-              "sort_order": 9
-            },
-            {
-              "code": "BAS-MIN-11",
-              "section_code": "IS.4",
-              "statement": "Construir los componentes y registrar sus pruebas unitarias.",
-              "expected_product": "Componentes y resultados ejecutados",
-              "responsible_role": "PR",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 11.",
-              "verified": true,
-              "sort_order": 10
-            },
-            {
-              "code": "BAS-MIN-12",
-              "section_code": "IS.5",
-              "statement": "Ejecutar y documentar pruebas de integración.",
-              "expected_product": "Casos, procedimientos e informe de pruebas",
-              "responsible_role": "PR, ET",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 12.",
-              "verified": true,
-              "sort_order": 11
-            },
-            {
-              "code": "BAS-MIN-13",
-              "section_code": "IS.6",
-              "statement": "Entregar la configuración de software, guía de usuario y documento de mantenimiento.",
-              "expected_product": "Configuración y manuales de uso/mantenimiento",
-              "responsible_role": "LT, GP",
-              "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 13.",
-              "verified": true,
-              "sort_order": 12
-            },
-            {
               "code": "GP.1.1",
               "section_code": "GP.1",
-              "statement": "Revisión del enunciado",
-              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Revisión del enunciado: revisar el enunciado del trabajo y acordar con el cliente las instrucciones de entrega.",
+              "expected_product": "Enunciado revisado e instrucciones de entrega",
+              "responsible_role": "GP, LT, CL",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.1.1 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.1.1 (estructura según material académico de apoyo). Incluye el ítem mínimo 1 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 13
+              "sort_order": 0
             },
             {
               "code": "GP.1.2",
@@ -1002,7 +859,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 14
+              "sort_order": 1
             },
             {
               "code": "GP.1.3",
@@ -1013,7 +870,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 15
+              "sort_order": 2
             },
             {
               "code": "GP.1.4",
@@ -1024,7 +881,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.4 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 16
+              "sort_order": 3
             },
             {
               "code": "GP.1.5",
@@ -1035,7 +892,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 17
+              "sort_order": 4
             },
             {
               "code": "GP.1.6",
@@ -1046,7 +903,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 18
+              "sort_order": 5
             },
             {
               "code": "GP.1.7",
@@ -1057,7 +914,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.7 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 19
+              "sort_order": 6
             },
             {
               "code": "GP.1.8",
@@ -1068,7 +925,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.8 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 20
+              "sort_order": 7
             },
             {
               "code": "GP.1.9",
@@ -1079,7 +936,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.9 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 21
+              "sort_order": 8
             },
             {
               "code": "GP.1.10",
@@ -1090,18 +947,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.10 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 22
+              "sort_order": 9
             },
             {
               "code": "GP.1.11",
               "section_code": "GP.1",
-              "statement": "Consolidación del plan",
-              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Consolidación del plan: preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
+              "expected_product": "Plan del proyecto aprobado",
+              "responsible_role": "GP",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.1.11 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.1.11 (estructura según material académico de apoyo). Incluye el ítem mínimo 2 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 23
+              "sort_order": 10
             },
             {
               "code": "GP.1.12",
@@ -1112,7 +969,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.12 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 24
+              "sort_order": 11
             },
             {
               "code": "GP.1.13",
@@ -1123,7 +980,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.13 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 25
+              "sort_order": 12
             },
             {
               "code": "GP.1.14",
@@ -1134,7 +991,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.14 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 26
+              "sort_order": 13
             },
             {
               "code": "GP.1.15",
@@ -1145,29 +1002,29 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.1.15 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 27
+              "sort_order": 14
             },
             {
               "code": "GP.2.1",
               "section_code": "GP.2",
-              "statement": "Registro de avance",
-              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Registro de avance: registrar avances y actas de reuniones efectivamente realizadas.",
+              "expected_product": "Reportes de avance y actas de reunión",
+              "responsible_role": "GP, ET",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.2.1 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.2.1 (estructura según material académico de apoyo). Incluye el ítem mínimo 3 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 28
+              "sort_order": 15
             },
             {
               "code": "GP.2.2",
               "section_code": "GP.2",
-              "statement": "Análisis de cambios",
-              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Análisis de cambios: evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
+              "expected_product": "Registro de solicitudes de cambio con su estado",
+              "responsible_role": "GP, CL",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.2.2 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.2.2 (estructura según material académico de apoyo). Incluye el ítem mínimo 6 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 29
+              "sort_order": 16
             },
             {
               "code": "GP.2.3",
@@ -1178,7 +1035,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.2.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 30
+              "sort_order": 17
             },
             {
               "code": "GP.2.4",
@@ -1189,18 +1046,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.2.4 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 31
+              "sort_order": 18
             },
             {
               "code": "GP.2.5",
               "section_code": "GP.2",
-              "statement": "Respaldo del repositorio",
-              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Respaldo del repositorio: definir y ejecutar respaldos periódicos del repositorio.",
+              "expected_product": "Registro verificable de respaldos",
+              "responsible_role": "GP, LT",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.2.5 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.2.5 (estructura según material académico de apoyo). Incluye el ítem mínimo 4 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 32
+              "sort_order": 19
             },
             {
               "code": "GP.2.6",
@@ -1211,18 +1068,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.2.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 33
+              "sort_order": 20
             },
             {
               "code": "GP.3.1",
               "section_code": "GP.3",
-              "statement": "Comparación con planificación",
-              "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Comparación con planificación: comparar avance real con lo planificado y definir acciones correctivas.",
+              "expected_product": "Seguimiento y acciones correctivas",
+              "responsible_role": "GP",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.3.1 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.3.1 (estructura según material académico de apoyo). Incluye el ítem mínimo 5 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 34
+              "sort_order": 21
             },
             {
               "code": "GP.3.2",
@@ -1233,7 +1090,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.3.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 35
+              "sort_order": 22
             },
             {
               "code": "GP.3.3",
@@ -1244,18 +1101,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.3.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 36
+              "sort_order": 23
             },
             {
               "code": "GP.4.1",
               "section_code": "GP.4",
-              "statement": "Aceptación de entrega",
-              "expected_product": "Aceptación auténtica y repositorio actualizado.",
-              "responsible_role": "GP / LT / participantes que correspondan",
+              "statement": "Aceptación de entrega: obtener la aceptación del cliente al cierre del proyecto.",
+              "expected_product": "Acta de aceptación firmada",
+              "responsible_role": "GP, CL",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea PM.4.1 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea PM.4.1 (estructura según material académico de apoyo). Incluye el ítem mínimo 7 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 37
+              "sort_order": 24
             },
             {
               "code": "GP.4.2",
@@ -1266,18 +1123,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea PM.4.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 38
+              "sort_order": 25
             },
             {
               "code": "IS.1.1",
               "section_code": "IS.1",
-              "statement": "Revisión del plan",
-              "expected_product": "Plan revisado y entorno de implementación disponible.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Revisión del plan: revisar el plan del proyecto con el equipo al iniciar la implementación.",
+              "expected_product": "Acta de revisión del plan",
+              "responsible_role": "ET",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.1.1 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.1.1 (estructura según material académico de apoyo). Incluye el ítem mínimo 8 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 39
+              "sort_order": 26
             },
             {
               "code": "IS.1.2",
@@ -1288,7 +1145,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.1.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 40
+              "sort_order": 27
             },
             {
               "code": "IS.2.1",
@@ -1299,7 +1156,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.1 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 41
+              "sort_order": 28
             },
             {
               "code": "IS.2.2",
@@ -1310,7 +1167,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 42
+              "sort_order": 29
             },
             {
               "code": "IS.2.3",
@@ -1321,18 +1178,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 43
+              "sort_order": 30
             },
             {
               "code": "IS.2.4",
               "section_code": "IS.2",
-              "statement": "Validación con cliente",
-              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Validación con cliente: verificar los requisitos y obtener su validación por el cliente.",
+              "expected_product": "Especificación de requisitos validada",
+              "responsible_role": "AN, CL",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.2.4 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.2.4 (estructura según material académico de apoyo). Incluye el ítem mínimo 9 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 44
+              "sort_order": 31
             },
             {
               "code": "IS.2.5",
@@ -1343,7 +1200,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 45
+              "sort_order": 32
             },
             {
               "code": "IS.2.6",
@@ -1354,7 +1211,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 46
+              "sort_order": 33
             },
             {
               "code": "IS.2.7",
@@ -1365,7 +1222,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.2.7 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 47
+              "sort_order": 34
             },
             {
               "code": "IS.3.1",
@@ -1376,7 +1233,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.1 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 48
+              "sort_order": 35
             },
             {
               "code": "IS.3.2",
@@ -1387,18 +1244,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 49
+              "sort_order": 36
             },
             {
               "code": "IS.3.3",
               "section_code": "IS.3",
-              "statement": "Arquitectura y detalle",
-              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Arquitectura y detalle: documentar arquitectura y diseño detallado con trazabilidad a requisitos.",
+              "expected_product": "Diseño de software y matriz de trazabilidad",
+              "responsible_role": "DIS, LT",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.3.3 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.3.3 (estructura según material académico de apoyo). Incluye el ítem mínimo 10 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 50
+              "sort_order": 37
             },
             {
               "code": "IS.3.4",
@@ -1409,7 +1266,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.4 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 51
+              "sort_order": 38
             },
             {
               "code": "IS.3.5",
@@ -1420,7 +1277,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 52
+              "sort_order": 39
             },
             {
               "code": "IS.3.6",
@@ -1431,7 +1288,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 53
+              "sort_order": 40
             },
             {
               "code": "IS.3.7",
@@ -1442,7 +1299,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.7 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 54
+              "sort_order": 41
             },
             {
               "code": "IS.3.8",
@@ -1453,7 +1310,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.3.8 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 55
+              "sort_order": 42
             },
             {
               "code": "IS.4.1",
@@ -1464,7 +1321,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.1 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 56
+              "sort_order": 43
             },
             {
               "code": "IS.4.2",
@@ -1475,7 +1332,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 57
+              "sort_order": 44
             },
             {
               "code": "IS.4.3",
@@ -1486,18 +1343,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 58
+              "sort_order": 45
             },
             {
               "code": "IS.4.4",
               "section_code": "IS.4",
-              "statement": "Pruebas unitarias",
-              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Pruebas unitarias: construir los componentes y registrar sus pruebas unitarias.",
+              "expected_product": "Componentes y resultados ejecutados",
+              "responsible_role": "PR",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.4.4 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.4.4 (estructura según material académico de apoyo). Incluye el ítem mínimo 11 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 59
+              "sort_order": 46
             },
             {
               "code": "IS.4.5",
@@ -1508,7 +1365,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 60
+              "sort_order": 47
             },
             {
               "code": "IS.4.6",
@@ -1519,7 +1376,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 61
+              "sort_order": 48
             },
             {
               "code": "IS.4.7",
@@ -1530,7 +1387,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.4.7 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 62
+              "sort_order": 49
             },
             {
               "code": "IS.5.1",
@@ -1541,7 +1398,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.1 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 63
+              "sort_order": 50
             },
             {
               "code": "IS.5.2",
@@ -1552,7 +1409,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 64
+              "sort_order": 51
             },
             {
               "code": "IS.5.3",
@@ -1563,18 +1420,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 65
+              "sort_order": 52
             },
             {
               "code": "IS.5.4",
               "section_code": "IS.5",
-              "statement": "Ejecución de pruebas",
-              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Ejecución de pruebas: ejecutar y documentar pruebas de integración.",
+              "expected_product": "Casos, procedimientos e informe de pruebas",
+              "responsible_role": "PR, ET",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.5.4 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.5.4 (estructura según material académico de apoyo). Incluye el ítem mínimo 12 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 66
+              "sort_order": 53
             },
             {
               "code": "IS.5.5",
@@ -1585,7 +1442,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 67
+              "sort_order": 54
             },
             {
               "code": "IS.5.6",
@@ -1596,7 +1453,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.6 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 68
+              "sort_order": 55
             },
             {
               "code": "IS.5.7",
@@ -1607,7 +1464,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.7 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 69
+              "sort_order": 56
             },
             {
               "code": "IS.5.8",
@@ -1618,7 +1475,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.8 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 70
+              "sort_order": 57
             },
             {
               "code": "IS.5.9",
@@ -1629,7 +1486,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.9 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 71
+              "sort_order": 58
             },
             {
               "code": "IS.5.10",
@@ -1640,7 +1497,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.10 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 72
+              "sort_order": 59
             },
             {
               "code": "IS.5.11",
@@ -1651,7 +1508,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.5.11 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 73
+              "sort_order": 60
             },
             {
               "code": "IS.6.1",
@@ -1662,7 +1519,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.6.1 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 74
+              "sort_order": 61
             },
             {
               "code": "IS.6.2",
@@ -1673,7 +1530,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.6.2 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 75
+              "sort_order": 62
             },
             {
               "code": "IS.6.3",
@@ -1684,7 +1541,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.6.3 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 76
+              "sort_order": 63
             },
             {
               "code": "IS.6.4",
@@ -1695,7 +1552,7 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.6.4 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 77
+              "sort_order": 64
             },
             {
               "code": "IS.6.5",
@@ -1706,18 +1563,18 @@
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "source_locator": "Perfil Básico, tarea SI.6.5 (estructura según material académico de apoyo).",
               "verified": false,
-              "sort_order": 78
+              "sort_order": 65
             },
             {
               "code": "IS.6.6",
               "section_code": "IS.6",
-              "statement": "Entrega acordada",
-              "expected_product": "Configuración de entrega y mantenimiento verificados.",
-              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "statement": "Entrega acordada: entregar la configuración de software, guía de usuario y documento de mantenimiento.",
+              "expected_product": "Configuración y manuales de uso/mantenimiento",
+              "responsible_role": "LT, GP",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Perfil Básico, tarea SI.6.6 (estructura según material académico de apoyo).",
+              "source_locator": "Perfil Básico, tarea SI.6.6 (estructura según material académico de apoyo). Incluye el ítem mínimo 13 de la Tabla 7 de la guía.",
               "verified": false,
-              "sort_order": 79
+              "sort_order": 66
             }
           ]
         },

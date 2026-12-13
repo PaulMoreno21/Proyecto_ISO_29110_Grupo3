@@ -64,7 +64,7 @@
       "evaluator_key": "DEMO-evaluator",
       "responses": [
         {
-          "item_code": "BAS-MIN-01",
+          "item_code": "GP.1.1",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "item_code": "BAS-MIN-02",
+          "item_code": "GP.1.11",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -94,7 +94,7 @@
           ]
         },
         {
-          "item_code": "BAS-MIN-03",
+          "item_code": "GP.2.1",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -103,7 +103,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-04",
+          "item_code": "GP.2.5",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -112,7 +112,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-05",
+          "item_code": "GP.3.1",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -121,7 +121,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-06",
+          "item_code": "GP.2.2",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -130,7 +130,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-07",
+          "item_code": "GP.4.1",
           "value": "P",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -139,7 +139,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-08",
+          "item_code": "IS.1.1",
           "value": "P",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -148,7 +148,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-09",
+          "item_code": "IS.2.4",
           "value": "P",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -157,7 +157,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-10",
+          "item_code": "IS.3.3",
           "value": "P",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -166,7 +166,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-11",
+          "item_code": "IS.4.4",
           "value": "NC",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -175,7 +175,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-12",
+          "item_code": "IS.5.4",
           "value": "NC",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -184,7 +184,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-13",
+          "item_code": "IS.6.6",
           "value": "NA",
           "observation": "Ejemplo ficticio: exclusión justificada para el ejercicio.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -205,7 +205,7 @@
       "evaluator_key": "DEMO-evaluator",
       "responses": [
         {
-          "item_code": "BAS-MIN-01",
+          "item_code": "GP.1.1",
           "value": "P",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -220,7 +220,7 @@
           ]
         },
         {
-          "item_code": "BAS-MIN-02",
+          "item_code": "GP.1.11",
           "value": "NC",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -235,7 +235,7 @@
           ]
         },
         {
-          "item_code": "BAS-MIN-03",
+          "item_code": "GP.2.1",
           "value": "NC",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -244,7 +244,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-04",
+          "item_code": "GP.2.5",
           "value": "C",
           "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
           "responsible": "Responsable ficticio del ejemplo",
@@ -253,7 +253,7 @@
           "evidence": []
         },
         {
-          "item_code": "BAS-MIN-05",
+          "item_code": "GP.3.1",
           "value": "NA",
           "observation": "Ejemplo ficticio: exclusión justificada para el ejercicio.",
           "responsible": "Responsable ficticio del ejemplo",

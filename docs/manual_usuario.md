@@ -32,7 +32,7 @@ La ficha conserva la edición de la actividad y puede enlazar una sucesora separ
 
 ![Ficha del Perfil Básico.](capturas/ficha.png)
 
-El Perfil Básico contiene los 13 ítems mínimos de la guía y sus 67 tareas GP/IS, organizadas por actividad.
+El Perfil Básico contiene sus 67 tareas GP/IS organizadas por actividad; los 13 ítems mínimos de la guía están integrados en las tareas equivalentes.
 
 ## Crear y responder una evaluación
 

@@ -11,7 +11,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | RF-03 | Mapa con enlaces a fichas | `src/views/map.ejs` | `tests/ui.spec.mjs` | `docs/capturas/mapa.png` | Implementado y recorrido probado |
 | RF-04 | Acceso oficial y tipo de acceso | `seed/catalog.json`; `src/views/norm.ejs`; `scripts/verify-links.mjs` | `Verificación web y HTTP fechada` | `docs/referencias.md`; `docs/capturas/ficha.png` | Implementado; botón y tipo de acceso en cada ficha |
 | RF-05 | Ámbito, tamaño y perfil objetivo | `src/http/routes/admin.mjs`; `src/repositories/identity.mjs` | `tests/catalog.test.mjs`; `tests/access.test.mjs` | `docs/manual_usuario.md` | Implementado y probado |
-| RF-06 | Listas por proceso/actividad/tarea | `seed/catalog.json`; `seed/basic-task-index.json`; `src/services/evaluations.mjs` | `scripts/verify-content.mjs`; `tests/evaluations.test.mjs` | `seed/basic-task-index.json` | Implementado: Básico con 13 mínimos y 67 tareas GP/IS; demás partes con 5 ítems |
+| RF-06 | Listas por proceso/actividad/tarea | `seed/catalog.json`; `seed/basic-task-index.json`; `src/services/evaluations.mjs` | `scripts/verify-content.mjs`; `tests/evaluations.test.mjs` | `seed/basic-task-index.json` | Implementado: Básico con 67 tareas GP/IS (incluyen los 13 mínimos); demás partes con 5 ítems |
 | RF-07 | Cuatro respuestas válidas | `src/services/evaluations.mjs`; `src/public/evaluation.js` | `tests/evaluations.test.mjs`; `tests/ui.spec.mjs` | `docs/capturas/evaluacion.png` | Implementado y probado |
 | RF-08 | Evidencia/responsable/fecha/observación | `src/services/evidence.mjs`; `src/http/routes/evaluations.mjs` | `tests/evidence-reports.test.mjs` | `docs/manual_usuario.md`; `seed/evidence/` | Implementado y probado |
 | RF-09 | Cálculo por norma/proceso/ámbito | `src/services/compliance.mjs`; `src/services/dashboard.mjs` | `tests/compliance.test.mjs`; `tests/evaluations.test.mjs` | `docs/informe_tecnico.md` | Implementado; agregación ponderada por familia |
@@ -35,7 +35,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | --- | --- | --- |
 | Biblioteca/fichas M1–M2 | 20 % | RF-01–03; 14 partes en seed/catalog.json; biblioteca, mapa y fichas con fuentes |
 | Acceso M3 | 10 % | RF-04; botón por ficha, tipo de acceso y fecha de comprobación |
-| Listas M4 | 20 % | RF-05–08; 145 ítems, cuatro valores de respuesta y evidencias por ítem |
+| Listas M4 | 20 % | RF-05–08; 132 ítems, cuatro valores de respuesta y evidencias por ítem |
 | Tablero M5 | 15 % | RF-09–12; fórmula de la guía, estados automáticos, gráficos y brechas |
 | Reportes/admin M6–M7 | 10 % | RF-13–15; PDF/CSV, CRUD de contenido y usuarios por rol |
 | Calidad técnica | 10 % | Tres capas, 33 pruebas automatizadas, 2 recorridos E2E, README |
@@ -44,7 +44,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 
 ## Tabla 6 y mínimos de Tabla 7
 
-`seed/catalog.json` contiene las catorce partes de la Tabla 6; la enmienda 1:2025 se enlaza dentro de la Parte 3-2. El Perfil Básico contiene 80 ítems: los trece mínimos de la Tabla 7 (BAS-MIN-01 a 13) y las 67 tareas GP/IS. Cada una de las otras partes contiene cinco ítems propios.
+`seed/catalog.json` contiene las catorce partes de la Tabla 6; la enmienda 1:2025 se enlaza dentro de la Parte 3-2. El Perfil Básico contiene 67 ítems, uno por cada tarea GP (26) e IS (41). Los trece mínimos de la Tabla 7 están integrados en sus tareas equivalentes, sin contarlos dos veces; la correspondencia está en `seed/basic-task-index.json`. Cada una de las otras partes contiene cinco ítems propios.
 
 ## Siete entregables
 

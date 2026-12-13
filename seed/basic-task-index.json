@@ -11,91 +11,99 @@
       "id": "BAS-MIN-01",
       "requirement": "Revisar el enunciado del trabajo y acordar con el cliente las instrucciones de entrega.",
       "item_codes": [
-        "BAS-MIN-01"
+        "GP.1.1",
+        "GP.1.2"
       ]
     },
     {
       "id": "BAS-MIN-02",
       "requirement": "Preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
       "item_codes": [
-        "BAS-MIN-02"
+        "GP.1.11",
+        "GP.1.14"
       ]
     },
     {
       "id": "BAS-MIN-03",
       "requirement": "Registrar avances y actas de reuniones efectivamente realizadas.",
       "item_codes": [
-        "BAS-MIN-03"
+        "GP.2.1",
+        "GP.2.3",
+        "GP.2.4"
       ]
     },
     {
       "id": "BAS-MIN-04",
       "requirement": "Definir y ejecutar respaldos periódicos del repositorio.",
       "item_codes": [
-        "BAS-MIN-04"
+        "GP.2.5"
       ]
     },
     {
       "id": "BAS-MIN-05",
       "requirement": "Comparar avance real con lo planificado y definir acciones correctivas.",
       "item_codes": [
-        "BAS-MIN-05"
+        "GP.3.1",
+        "GP.3.2"
       ]
     },
     {
       "id": "BAS-MIN-06",
       "requirement": "Evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
       "item_codes": [
-        "BAS-MIN-06"
+        "GP.2.2"
       ]
     },
     {
       "id": "BAS-MIN-07",
       "requirement": "Obtener la aceptación del cliente al cierre del proyecto.",
       "item_codes": [
-        "BAS-MIN-07"
+        "GP.4.1"
       ]
     },
     {
       "id": "BAS-MIN-08",
       "requirement": "Revisar el plan del proyecto con el equipo al iniciar la implementación.",
       "item_codes": [
-        "BAS-MIN-08"
+        "IS.1.1"
       ]
     },
     {
       "id": "BAS-MIN-09",
       "requirement": "Verificar los requisitos y obtener su validación por el cliente.",
       "item_codes": [
-        "BAS-MIN-09"
+        "IS.2.4",
+        "IS.2.3"
       ]
     },
     {
       "id": "BAS-MIN-10",
       "requirement": "Documentar arquitectura y diseño detallado con trazabilidad a requisitos.",
       "item_codes": [
-        "BAS-MIN-10"
+        "IS.3.3"
       ]
     },
     {
       "id": "BAS-MIN-11",
       "requirement": "Construir los componentes y registrar sus pruebas unitarias.",
       "item_codes": [
-        "BAS-MIN-11"
+        "IS.4.4",
+        "IS.4.3"
       ]
     },
     {
       "id": "BAS-MIN-12",
       "requirement": "Ejecutar y documentar pruebas de integración.",
       "item_codes": [
-        "BAS-MIN-12"
+        "IS.5.4"
       ]
     },
     {
       "id": "BAS-MIN-13",
       "requirement": "Entregar la configuración de software, guía de usuario y documento de mantenimiento.",
       "item_codes": [
-        "BAS-MIN-13"
+        "IS.6.6",
+        "IS.6.3"
       ]
     }
   ],
