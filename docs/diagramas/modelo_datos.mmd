@@ -1,0 +1,112 @@
+erDiagram
+ families ||--o{ profiles : contiene
+ families ||--o{ norms : contiene
+ norms ||--o{ norm_profiles : relaciona
+ profiles ||--o{ norm_profiles : relaciona
+ norms ||--o{ norm_links : fuentes
+ norms ||--o{ sections : estructura
+ sections ||--o{ sections : padre
+ sections ||--o{ items : contiene
+ profiles ||--o{ scopes : objetivo
+ users ||--o{ scope_memberships : asigna
+ scopes ||--o{ scope_memberships : acceso
+ scopes ||--o{ evaluations : contexto
+ norms ||--o{ evaluations : referencia
+ users ||--o{ evaluations : evalua
+ evaluations ||--o{ evaluations : correccion
+ evaluations ||--o{ evaluation_sections : copia
+ evaluation_sections ||--o{ evaluation_items : contiene
+ evaluations ||--o{ evaluation_items : copia
+ evaluation_items ||--o| responses : respuesta
+ responses ||--o{ evidence : documenta
+ files o|--o{ evidence : comparte
+ evaluations ||--o{ issued_reports : emite
+ users ||--o{ operation_events : actor
+ scopes o|--o{ operation_events : contexto
+ families { int id PK
+ string code UK
+ string name
+ boolean active }
+ profiles { int id PK
+ int family_id FK
+ string code
+ string name }
+ norms { int id PK
+ int family_id FK
+ string code
+ string edition
+ string verification_status }
+ norm_profiles { int norm_id PK,FK
+ int profile_id PK,FK }
+ norm_links { int id PK
+ int norm_id FK
+ string url
+ string access_type
+ string check_status }
+ sections { int id PK
+ int norm_id FK
+ int parent_id FK
+ string code }
+ items { int id PK
+ int norm_id FK
+ int section_id FK
+ string code
+ string statement }
+ users { int id PK
+ string email UK
+ string role
+ string password_hash
+ boolean active }
+ scopes { int id PK
+ string type
+ string name
+ int team_size
+ int target_profile_id FK }
+ scope_memberships { int user_id PK,FK
+ int scope_id PK,FK }
+ evaluations { int id PK
+ int scope_id FK
+ int norm_id FK
+ int parent_evaluation_id FK
+ int write_version
+ string lifecycle
+ json scope_snapshot
+ json norm_snapshot
+ json closed_result }
+ evaluation_sections { int id PK
+ int evaluation_id FK
+ int parent_id FK
+ string code }
+ evaluation_items { int id PK
+ int evaluation_id FK
+ int section_id FK
+ int source_item_id
+ string statement }
+ responses { int id PK
+ int evaluation_id FK
+ int evaluation_item_id FK
+ string value
+ string responsible
+ string response_date }
+ files { string id PK
+ string storage_key UK
+ string sha256
+ int byte_size }
+ evidence { int id PK
+ int response_id FK
+ string file_id FK
+ string type
+ string url }
+ issued_reports { int id PK
+ int evaluation_id FK
+ json payload_json
+ string payload_sha256 }
+ sessions { string sid PK
+ json data_json
+ int expires_at }
+ operation_events { int id PK
+ string request_id
+ string action
+ string outcome }
+ schema_migrations { int version PK
+ string applied_at }

@@ -1,0 +1,5 @@
+import {Router} from 'express';
+import {issueReport,retrieveReport,renderPDF,renderCSV} from '../../services/reports.mjs';
+import {csrf,respond,markActivity} from '../middleware.mjs';
+import {id,fields} from '../validation.mjs';
+export function reportRoutes(db,config){const r=Router();r.post('/evaluations/:evaluationId/reports',csrf,(req,res)=>{fields(req.body,['format','write_version']);const data=issueReport(db,req.actor,id(req.params.evaluationId),req.body.format,req.body.write_version);markActivity(req,config);if(req.get('Accept')?.includes('application/json'))return respond(req,res,data,201);res.redirect(303,data.downloadUrl);});r.get('/reports/:reportId/download',async(req,res)=>{const report=retrieveReport(db,req.actor,id(req.params.reportId)),buffer=report.format==='pdf'?await renderPDF(report.payload):renderCSV(report.payload);markActivity(req,config);res.set('Content-Type',report.format==='pdf'?'application/pdf':'text/csv; charset=utf-8').set('Content-Disposition',`attachment; filename="evaluacion-${report.evaluation_id}-reporte-${report.id}.${report.format}"`).send(buffer);});return r;}

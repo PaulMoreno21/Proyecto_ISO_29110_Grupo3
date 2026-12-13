@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://expressjs.com/en/guide/using-template-engines/",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\01.html",
+    "status": 200,
+    "bytes": 96362,
+    "sha256": "338F29A369FEFA70D319034F1E3435699076F0C1620FDCEF9CC81596E2348641",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\01.txt",
+    "readable_sha256": "0f6e072b1ba73384d141fcd4137c8af4e50619424943f25976901418a93669be",
+    "readable_bytes": 3089
+  },
+  {
+    "url": "https://react.dev/learn/creating-a-react-app",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\02.html",
+    "status": 200,
+    "bytes": 125538,
+    "sha256": "9749860AB67C708E9A27550E81029AEFFAB121530A78CEC11AF54F6ACC0E7D63",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\02.txt",
+    "readable_sha256": "d8fe9cabc8cf109b5715dd76322b0c1ab554216632f0b23e67bb72227b5ccef7",
+    "readable_bytes": 5838
+  },
+  {
+    "url": "https://nodejs.org/download/release/v24.15.0/docs/api/sqlite.html",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\03.html",
+    "status": 200,
+    "bytes": 143234,
+    "sha256": "43309D03EE6CDCFD21B7C8D33FFDE2D5902638E7F7B05540A75D2834E2F40A59",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\03.txt",
+    "readable_sha256": "060d86731eb37a0d7f1c51ad9570d4ed351734ca87d7c9ff94405b43189e3cca",
+    "readable_bytes": 49092
+  },
+  {
+    "url": "https://expressjs.com/en/resources/middleware/session/",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\04.html",
+    "status": 200,
+    "bytes": 185365,
+    "sha256": "633A24BD2AFB6FD8EA23BFA853ACB2338BBEAFB6D2DE2BDD94CFE288CDA32100",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\04.txt",
+    "readable_sha256": "0f89157204bcd66537645ba37ffd9b69ba643faba3f15c5effe8869bec328116",
+    "readable_bytes": 30653
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\05.html",
+    "status": 200,
+    "bytes": 98256,
+    "sha256": "3A59DAA020BA98DE73CA40B0852D4D083816A0867DDF1DE0571FB9812F595C70",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\05.txt",
+    "readable_sha256": "d27d03226b142cdee8cbbae0cb8e52d0c41805459700e0b56aff5eec01761c33",
+    "readable_bytes": 19018
+  },
+  {
+    "url": "https://nodejs.org/docs/latest-v24.x/api/crypto.html",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\06.html",
+    "status": 200,
+    "bytes": 681717,
+    "sha256": "55E8C68888403BDDD5FC61BAE0458FDBF72138EA5849654B2B94ED34EAA4BBA3",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\06.txt",
+    "readable_sha256": "744529240a2e807d21776d95618430bdb4b5e49dcd2902a6f22b9aba2227a9a5",
+    "readable_bytes": 233255
+  },
+  {
+    "url": "https://pdfkit.org/docs/getting_started.html",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\07.html",
+    "status": 200,
+    "bytes": 25664,
+    "sha256": "E3A7D82A86732A1B3A9837C4536D3E0CAAEA68D33D6B0786984C8D7FB3888943",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\07.txt",
+    "readable_sha256": "669c519eb93e8127a83cc22a1fc64a0cd89ae4be622a1aaa6ef943ba763e0a2e",
+    "readable_bytes": 18153
+  },
+  {
+    "url": "https://www.sqlite.org/backup.html",
+    "file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\08.html",
+    "status": 200,
+    "bytes": 28195,
+    "sha256": "306B6CCA5C7C2F93B648040AE139F14D7D3221C0D16D79B5749E69D808382E04",
+    "result": "saved",
+    "readable_file": "C:\\Users\\Admin\\Downloads\\Proyecto_Aseguramiento\\docs\\egm\\revision_diseno\\fuentes_web\\08.txt",
+    "readable_sha256": "dd9c886be0a388cc69ce84c644805aec9e71f68017eb8042b10c6c3cc78014b1",
+    "readable_bytes": 15762
+  }
+]

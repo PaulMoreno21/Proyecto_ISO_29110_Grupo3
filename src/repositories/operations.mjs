@@ -1,0 +1,2 @@
+import {insert} from '../data/database.mjs';
+export function recordEvent(db,{requestId,actorId=null,action,scopeId=null,resourceType='http',resourceId='',outcome='ok',errorCode=null}){insert(db,'operation_events',{request_id:requestId,occurred_at:new Date().toISOString(),actor_id:actorId,action,scope_id:scopeId,resource_type:resourceType,resource_id:String(resourceId),outcome,error_code:errorCode});}

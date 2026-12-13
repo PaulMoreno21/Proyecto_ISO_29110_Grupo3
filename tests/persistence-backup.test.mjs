@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {loadConfig} from '../src/config.mjs';
+import {openDatabase,one} from '../src/data/database.mjs';
+import {acquireInstallationLock} from '../src/data/installation-lock.mjs';
+import {migrate} from '../src/data/migrate.mjs';
+import {seedDemo,seedDemoEvaluations} from '../scripts/seed.mjs';
+import {backup,restore} from '../src/services/backup.mjs';
+import {PASSWORD} from './helpers.mjs';
+test('cold backup, exclusive writer, restoration and persistent evidence',async()=>{const root=fs.mkdtempSync(path.join(os.tmpdir(),'iso-guia-backup-'));const config=loadConfig({purpose:'maintenance',env:{DATA_DIR:path.join(root,'live')}});let db;try{db=openDatabase(config);migrate(db);await seedDemo(db,config,{DEMO_ADMIN_PASSWORD:PASSWORD,DEMO_EVALUATOR_PASSWORD:PASSWORD,DEMO_CONSULTANT_PASSWORD:PASSWORD});await seedDemoEvaluations(db,config);const responses=one(db,'SELECT count(*) n FROM responses').n,hash=one(db,'SELECT sha256 FROM files ORDER BY id LIMIT 1').sha256;db.close();db=null;const lock=acquireInstallationLock(config.dataDir,'server');assert.throws(()=>backup(config,path.join(root,'blocked')),/ocupada/);assert.throws(()=>acquireInstallationLock(config.dataDir,'seed'),/ocupada/);lock.release();const manifest=backup(config,path.join(root,'backup'));assert.ok(manifest.files.some(f=>f.path.startsWith('uploads/')));assert.throws(()=>backup(config,path.join(config.dataDir,'unsafe')),/superponen/);restore(path.join(root,'backup'),path.join(root,'restored'));const restored=loadConfig({purpose:'maintenance',env:{DATA_DIR:path.join(root,'restored')}});db=openDatabase(restored);assert.equal(one(db,'SELECT count(*) n FROM responses').n,responses);assert.equal(one(db,'SELECT sha256 FROM files ORDER BY id LIMIT 1').sha256,hash);assert.equal(one(db,'SELECT count(*) n FROM sessions').n,0);db.close();db=null;fs.appendFileSync(path.join(root,'backup',manifest.files.find(f=>f.path.startsWith('uploads/')).path),'corrupt');assert.throws(()=>restore(path.join(root,'backup'),path.join(root,'bad')),/corrupt/);}finally{db?.close();fs.rmSync(root,{recursive:true,force:true});}});

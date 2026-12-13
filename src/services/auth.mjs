@@ -1,0 +1,14 @@
+import {randomBytes,scrypt,timingSafeEqual} from 'node:crypto';
+import {promisify} from 'node:util';
+import {one} from '../data/database.mjs';
+import {userByEmail} from '../repositories/identity.mjs';
+const derive=promisify(scrypt),options={N:131072,r:8,p:1,maxmem:268435456};
+let active=0;const queue=[];
+export function fail(status,code,message,details={}){return Object.assign(Error(message),{status,code,...details});}
+export function validatePassword(password){if(typeof password!=='string'||[...password].length<12||[...password].length>128||Buffer.byteLength(password)>1024)throw fail(400,'VALIDATION_ERROR','La contraseña debe tener entre 12 y 128 caracteres.');}
+async function bounded(operation){if(active>=2){if(queue.length>=8)throw fail(503,'AUTH_BUSY','Autenticación ocupada. Intenta nuevamente.');await new Promise(resolve=>queue.push(resolve));}else active++;try{return await operation();}finally{const next=queue.shift();if(next)next();else active--;}}
+export async function hashPassword(password){validatePassword(password);return bounded(async()=>{const salt=randomBytes(16);const key=await derive(password,salt,64,options);return `scrypt$131072$8$1$${salt.toString('hex')}$${key.toString('hex')}`;});}
+export async function verifyPassword(password,stored){if(typeof password!=='string'||Buffer.byteLength(password)>1024)return false;const parts=stored.split('$');if(parts.length!==6||parts[0]!=='scrypt'||parts[1]!=='131072'||parts[4].length!==32||parts[5].length!==128)return false;return bounded(async()=>{const key=await derive(password,Buffer.from(parts[4],'hex'),64,options);return timingSafeEqual(key,Buffer.from(parts[5],'hex'));});}
+export async function login(db,email,password){const u=userByEmail(db,email);const hash=u?.password_hash||'scrypt$131072$8$1$00000000000000000000000000000000$'+'0'.repeat(128);const valid=await verifyPassword(password,hash);if(!u||!u.active||!valid)throw fail(401,'INVALID_CREDENTIALS','Correo o contraseña incorrectos.');return u;}
+export function requireScopeAccess(db,actor,scopeId,edit=false){const live=actor?.id?one(db,'SELECT * FROM users WHERE id=?',actor.id):null;if(live)Object.assign(actor,live);if(!live?.active)throw fail(401,'AUTH_REQUIRED','Inicia sesión.');const scope=one(db,'SELECT * FROM scopes WHERE id=?',scopeId);if(!scope||actor.role!=='admin'&&!one(db,'SELECT 1 FROM scope_memberships WHERE user_id=? AND scope_id=?',actor.id,scopeId))throw fail(404,'NOT_FOUND','Ámbito no encontrado.');if(edit&&(actor.role==='consultant'||!scope.active))throw fail(403,'FORBIDDEN','No puedes modificar este ámbito.');return scope;}
+export function requireAdmin(actor,db){const live=db&&actor?.id?one(db,'SELECT * FROM users WHERE id=?',actor.id):actor;if(live)Object.assign(actor,live);if(!live?.active||live?.role!=='admin')throw fail(403,'FORBIDDEN','Se requiere permiso de administrador.');}

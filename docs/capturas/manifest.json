@@ -1,0 +1,42 @@
+[
+  {
+    "file": "docs/capturas/login.png",
+    "url": "http://localhost:3000/login",
+    "at": "2026-12-13T03:17:32.119Z"
+  },
+  {
+    "file": "docs/capturas/biblioteca.png",
+    "url": "http://localhost:3000/library",
+    "at": "2026-12-13T03:17:33.183Z"
+  },
+  {
+    "file": "docs/capturas/mapa.png",
+    "url": "http://localhost:3000/map",
+    "at": "2026-12-13T03:17:33.323Z"
+  },
+  {
+    "file": "docs/capturas/ficha.png",
+    "url": "http://localhost:3000/norms/8",
+    "at": "2026-12-13T03:17:33.717Z"
+  },
+  {
+    "file": "docs/capturas/evaluacion.png",
+    "url": "http://localhost:3000/evaluations/3",
+    "at": "2026-12-13T03:17:34.246Z"
+  },
+  {
+    "file": "docs/capturas/tablero.png",
+    "url": "http://localhost:3000/scopes/1/dashboard",
+    "at": "2026-12-13T03:17:34.461Z"
+  },
+  {
+    "file": "docs/capturas/historial.png",
+    "url": "http://localhost:3000/scopes/1/history",
+    "at": "2026-12-13T03:17:34.634Z"
+  },
+  {
+    "file": "docs/capturas/administracion.png",
+    "url": "http://localhost:3000/admin",
+    "at": "2026-12-13T03:17:34.742Z"
+  }
+]

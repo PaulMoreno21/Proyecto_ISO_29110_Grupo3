@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "edition": "2011",
+  "source_url": "https://www.iso.org/standard/51153.html",
+  "source_locator": "Primaria identificada en catálogo ISO, texto íntegro oficial pendiente. Inventario secundario de 67 códigos detectado en localización académica checa 2012/13; no validado como equivalencia oficial.",
+  "full_text_verified": false,
+  "inventory_complete": false,
+  "expected_task_codes": null,
+  "minimum_items": [
+    {
+      "id": "BAS-MIN-01",
+      "requirement": "Revisar el enunciado del trabajo y acordar con el cliente las instrucciones de entrega.",
+      "item_codes": [
+        "BAS-MIN-01"
+      ]
+    },
+    {
+      "id": "BAS-MIN-02",
+      "requirement": "Preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
+      "item_codes": [
+        "BAS-MIN-02"
+      ]
+    },
+    {
+      "id": "BAS-MIN-03",
+      "requirement": "Registrar avances y actas de reuniones efectivamente realizadas.",
+      "item_codes": [
+        "BAS-MIN-03"
+      ]
+    },
+    {
+      "id": "BAS-MIN-04",
+      "requirement": "Definir y ejecutar respaldos periódicos del repositorio.",
+      "item_codes": [
+        "BAS-MIN-04"
+      ]
+    },
+    {
+      "id": "BAS-MIN-05",
+      "requirement": "Comparar avance real con lo planificado y definir acciones correctivas.",
+      "item_codes": [
+        "BAS-MIN-05"
+      ]
+    },
+    {
+      "id": "BAS-MIN-06",
+      "requirement": "Evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
+      "item_codes": [
+        "BAS-MIN-06"
+      ]
+    },
+    {
+      "id": "BAS-MIN-07",
+      "requirement": "Obtener la aceptación del cliente al cierre del proyecto.",
+      "item_codes": [
+        "BAS-MIN-07"
+      ]
+    },
+    {
+      "id": "BAS-MIN-08",
+      "requirement": "Revisar el plan del proyecto con el equipo al iniciar la implementación.",
+      "item_codes": [
+        "BAS-MIN-08"
+      ]
+    },
+    {
+      "id": "BAS-MIN-09",
+      "requirement": "Verificar los requisitos y obtener su validación por el cliente.",
+      "item_codes": [
+        "BAS-MIN-09"
+      ]
+    },
+    {
+      "id": "BAS-MIN-10",
+      "requirement": "Documentar arquitectura y diseño detallado con trazabilidad a requisitos.",
+      "item_codes": [
+        "BAS-MIN-10"
+      ]
+    },
+    {
+      "id": "BAS-MIN-11",
+      "requirement": "Construir los componentes y registrar sus pruebas unitarias.",
+      "item_codes": [
+        "BAS-MIN-11"
+      ]
+    },
+    {
+      "id": "BAS-MIN-12",
+      "requirement": "Ejecutar y documentar pruebas de integración.",
+      "item_codes": [
+        "BAS-MIN-12"
+      ]
+    },
+    {
+      "id": "BAS-MIN-13",
+      "requirement": "Entregar la configuración de software, guía de usuario y documento de mantenimiento.",
+      "item_codes": [
+        "BAS-MIN-13"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "task_code": "PM.1.1",
+      "item_codes": [
+        "GP.1.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.2",
+      "item_codes": [
+        "GP.1.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.3",
+      "item_codes": [
+        "GP.1.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.4",
+      "item_codes": [
+        "GP.1.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.5",
+      "item_codes": [
+        "GP.1.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.6",
+      "item_codes": [
+        "GP.1.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.7",
+      "item_codes": [
+        "GP.1.7"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 7",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.8",
+      "item_codes": [
+        "GP.1.8"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 8",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.9",
+      "item_codes": [
+        "GP.1.9"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 9",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.10",
+      "item_codes": [
+        "GP.1.10"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 10",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.11",
+      "item_codes": [
+        "GP.1.11"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 11",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.12",
+      "item_codes": [
+        "GP.1.12"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 12",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.13",
+      "item_codes": [
+        "GP.1.13"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 13",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.14",
+      "item_codes": [
+        "GP.1.14"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 14",
+      "verified": false
+    },
+    {
+      "task_code": "PM.1.15",
+      "item_codes": [
+        "GP.1.15"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.1, tarea 15",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.1",
+      "item_codes": [
+        "GP.2.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.2",
+      "item_codes": [
+        "GP.2.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.3",
+      "item_codes": [
+        "GP.2.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.4",
+      "item_codes": [
+        "GP.2.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.5",
+      "item_codes": [
+        "GP.2.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "PM.2.6",
+      "item_codes": [
+        "GP.2.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.2, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "PM.3.1",
+      "item_codes": [
+        "GP.3.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.3, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "PM.3.2",
+      "item_codes": [
+        "GP.3.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.3, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "PM.3.3",
+      "item_codes": [
+        "GP.3.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.3, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "PM.4.1",
+      "item_codes": [
+        "GP.4.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.4, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "PM.4.2",
+      "item_codes": [
+        "GP.4.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad PM.4, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.1.1",
+      "item_codes": [
+        "IS.1.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.1, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.1.2",
+      "item_codes": [
+        "IS.1.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.1, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.1",
+      "item_codes": [
+        "IS.2.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.2",
+      "item_codes": [
+        "IS.2.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.3",
+      "item_codes": [
+        "IS.2.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.4",
+      "item_codes": [
+        "IS.2.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.5",
+      "item_codes": [
+        "IS.2.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.6",
+      "item_codes": [
+        "IS.2.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "SI.2.7",
+      "item_codes": [
+        "IS.2.7"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.2, tarea 7",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.1",
+      "item_codes": [
+        "IS.3.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.2",
+      "item_codes": [
+        "IS.3.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.3",
+      "item_codes": [
+        "IS.3.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.4",
+      "item_codes": [
+        "IS.3.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.5",
+      "item_codes": [
+        "IS.3.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.6",
+      "item_codes": [
+        "IS.3.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.7",
+      "item_codes": [
+        "IS.3.7"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 7",
+      "verified": false
+    },
+    {
+      "task_code": "SI.3.8",
+      "item_codes": [
+        "IS.3.8"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.3, tarea 8",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.1",
+      "item_codes": [
+        "IS.4.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.2",
+      "item_codes": [
+        "IS.4.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.3",
+      "item_codes": [
+        "IS.4.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.4",
+      "item_codes": [
+        "IS.4.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.5",
+      "item_codes": [
+        "IS.4.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.6",
+      "item_codes": [
+        "IS.4.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "SI.4.7",
+      "item_codes": [
+        "IS.4.7"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.4, tarea 7",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.1",
+      "item_codes": [
+        "IS.5.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.2",
+      "item_codes": [
+        "IS.5.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.3",
+      "item_codes": [
+        "IS.5.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.4",
+      "item_codes": [
+        "IS.5.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.5",
+      "item_codes": [
+        "IS.5.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.6",
+      "item_codes": [
+        "IS.5.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 6",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.7",
+      "item_codes": [
+        "IS.5.7"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 7",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.8",
+      "item_codes": [
+        "IS.5.8"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 8",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.9",
+      "item_codes": [
+        "IS.5.9"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 9",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.10",
+      "item_codes": [
+        "IS.5.10"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 10",
+      "verified": false
+    },
+    {
+      "task_code": "SI.5.11",
+      "item_codes": [
+        "IS.5.11"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.5, tarea 11",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.1",
+      "item_codes": [
+        "IS.6.1"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 1",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.2",
+      "item_codes": [
+        "IS.6.2"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 2",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.3",
+      "item_codes": [
+        "IS.6.3"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 3",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.4",
+      "item_codes": [
+        "IS.6.4"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 4",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.5",
+      "item_codes": [
+        "IS.6.5"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 5",
+      "verified": false
+    },
+    {
+      "task_code": "SI.6.6",
+      "item_codes": [
+        "IS.6.6"
+      ],
+      "source_locator": "Fuente secundaria, actividad SI.6, tarea 6",
+      "verified": false
+    }
+  ],
+  "secondary_source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+  "secondary_inventory_codes": [
+    "PM.1.1",
+    "PM.1.2",
+    "PM.1.3",
+    "PM.1.4",
+    "PM.1.5",
+    "PM.1.6",
+    "PM.1.7",
+    "PM.1.8",
+    "PM.1.9",
+    "PM.1.10",
+    "PM.1.11",
+    "PM.1.12",
+    "PM.1.13",
+    "PM.1.14",
+    "PM.1.15",
+    "PM.2.1",
+    "PM.2.2",
+    "PM.2.3",
+    "PM.2.4",
+    "PM.2.5",
+    "PM.2.6",
+    "PM.3.1",
+    "PM.3.2",
+    "PM.3.3",
+    "PM.4.1",
+    "PM.4.2",
+    "SI.1.1",
+    "SI.1.2",
+    "SI.2.1",
+    "SI.2.2",
+    "SI.2.3",
+    "SI.2.4",
+    "SI.2.5",
+    "SI.2.6",
+    "SI.2.7",
+    "SI.3.1",
+    "SI.3.2",
+    "SI.3.3",
+    "SI.3.4",
+    "SI.3.5",
+    "SI.3.6",
+    "SI.3.7",
+    "SI.3.8",
+    "SI.4.1",
+    "SI.4.2",
+    "SI.4.3",
+    "SI.4.4",
+    "SI.4.5",
+    "SI.4.6",
+    "SI.4.7",
+    "SI.5.1",
+    "SI.5.2",
+    "SI.5.3",
+    "SI.5.4",
+    "SI.5.5",
+    "SI.5.6",
+    "SI.5.7",
+    "SI.5.8",
+    "SI.5.9",
+    "SI.5.10",
+    "SI.5.11",
+    "SI.6.1",
+    "SI.6.2",
+    "SI.6.3",
+    "SI.6.4",
+    "SI.6.5",
+    "SI.6.6"
+  ]
+}

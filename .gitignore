@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+.env
+data/
+artifacts/test-results/
+playwright-report/
+test-results/
+*.log
+*.ttf
+*.otf
+backups/
+Guia_Actividad_ISO_29110_ESPE (1).pdf

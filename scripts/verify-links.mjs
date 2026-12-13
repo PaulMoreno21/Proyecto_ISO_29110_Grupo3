@@ -1,0 +1,6 @@
+import fs from 'node:fs';
+import {ROOT} from '../src/config.mjs';
+import path from 'node:path';
+const seed=JSON.parse(fs.readFileSync(path.join(ROOT,'seed/catalog.json'))),links=seed.families.flatMap(f=>f.norms.flatMap(n=>n.links.map(l=>({norm:n.code,edition:n.edition,...l})))),results=[];
+for(const l of links){const started=Date.now();try{const r=await fetch(l.url,{redirect:'follow',signal:AbortSignal.timeout(15000),headers:{'User-Agent':'ISO-Guia-29110 academic link verification'}});const text=await r.text();const expected=l.url.match(/standard\/(\d+)/)?.[1];const identifies=text.includes('29110')||text.includes(expected);results.push({...l,http:r.status,finalUrl:r.url,contentType:r.headers.get('content-type'),status:r.status===404?'not_found':r.status===403?'blocked':r.ok&&identifies?'ok':r.ok?'unconfirmed':'error',durationMs:Date.now()-started,checkedAt:new Date().toISOString(),note:l.note+' Verificación de catálogo; no acredita texto íntegro.'});}catch(e){results.push({...l,status:'error',error:e.name,checkedAt:new Date().toISOString(),durationMs:Date.now()-started});}}
+fs.mkdirSync('artifacts/test-results',{recursive:true});fs.writeFileSync('artifacts/test-results/links.json',JSON.stringify(results,null,2));console.log(results.map(r=>({norm:r.norm,status:r.status,http:r.http})));if(results.some(r=>r.status!=='ok'))process.exitCode=1;

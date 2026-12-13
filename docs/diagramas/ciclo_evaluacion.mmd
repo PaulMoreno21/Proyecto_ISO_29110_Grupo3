@@ -1,0 +1,8 @@
+stateDiagram-v2
+ [*] --> Borrador: Copiar catálogo vigente
+ Borrador --> Borrador: Responder / adjuntar con revisión vigente
+ Borrador --> Cerrada: Conservar resultado / actor / fecha
+ Cerrada --> Correccion: Crear nueva evaluación vinculada
+ Correccion --> Correccion: Editar nueva revisión
+ Correccion --> Cerrada: Cerrar nueva evaluación
+ Cerrada --> [*]: Consultar / exportar sin alterar

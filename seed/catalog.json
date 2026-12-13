@@ -1,0 +1,2291 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {
+      "code": "ISO29110",
+      "name": "ISO/IEC 29110",
+      "description": "Perfiles de ciclo de vida para entidades muy pequeñas. Biblioteca de las catorce partes indicadas por la guía académica.",
+      "sort_order": 0,
+      "profiles": [
+        {
+          "code": "entry",
+          "name": "Entrada",
+          "description": "Perfil Entrada de la familia ISO/IEC 29110"
+        },
+        {
+          "code": "basic",
+          "name": "Básico",
+          "description": "Perfil Básico de la familia ISO/IEC 29110"
+        },
+        {
+          "code": "intermediate",
+          "name": "Intermedio",
+          "description": "Perfil Intermedio de la familia ISO/IEC 29110"
+        },
+        {
+          "code": "advanced",
+          "name": "Avanzado",
+          "description": "Perfil Avanzado de la familia ISO/IEC 29110"
+        }
+      ],
+      "norms": [
+        {
+          "code": "1-1",
+          "edition": "2024",
+          "title": "Visión general",
+          "document_type": "standard",
+          "purpose": "Explica cómo se organiza la serie y cómo reconocer el contexto de una entidad muy pequeña.",
+          "introduction": "La serie distingue documentos que orientan, especifican perfiles o apoyan la evaluación. Esta parte ayuda a elegir un recorrido adecuado al tamaño y necesidades del equipo.",
+          "audience": "todos los interesados",
+          "main_content": "Prácticas de apoyo: Identificar el tamaño y actividad de la entidad antes de seleccionar el perfil; Documentar qué interesados necesitan la guía y sus objetivos; Distinguir visión general, especificación de perfil y guía de aplicación; Seleccionar el perfil con una justificación vinculada al contexto; Relacionar cada documento utilizado con la edición que corresponde al proyecto.",
+          "access_type": "free",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/85337.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:38.861Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Identificar el tamaño y actividad de la entidad antes de seleccionar el perfil.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85337.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Documentar qué interesados necesitan la guía y sus objetivos.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85337.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Distinguir visión general, especificación de perfil y guía de aplicación.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85337.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Seleccionar el perfil con una justificación vinculada al contexto.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85337.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Relacionar cada documento utilizado con la edición que corresponde al proyecto.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85337.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "1-2",
+          "edition": "2024",
+          "title": "Vocabulario",
+          "document_type": "standard",
+          "purpose": "Establece un lenguaje común para interpretar los documentos de la familia.",
+          "introduction": "Un glosario compartido evita que el equipo use la misma palabra con sentidos incompatibles. La lista de apoyo verifica cómo se utiliza ese vocabulario en requisitos y evaluaciones.",
+          "audience": "equipos, clientes y evaluadores",
+          "main_content": "Prácticas de apoyo: Mantener un glosario del proyecto con su referencia normativa; Acordar el significado de proceso, actividad, tarea y producto de trabajo; Distinguir perfil, evaluación y certificación en documentos del proyecto; Revisar que las fichas y listas usen términos de forma consistente; Registrar cómo se resuelven las dudas terminológicas del equipo.",
+          "access_type": "free",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/85338.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:38.930Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Mantener un glosario del proyecto con su referencia normativa.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85338.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Acordar el significado de proceso, actividad, tarea y producto de trabajo.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85338.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Distinguir perfil, evaluación y certificación en documentos del proyecto.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85338.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Revisar que las fichas y listas usen términos de forma consistente.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85338.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Registrar cómo se resuelven las dudas terminológicas del equipo.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/85338.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "2-1",
+          "edition": "2015",
+          "title": "Marco y taxonomía de perfiles",
+          "document_type": "standard",
+          "purpose": "Ofrece el marco para describir y clasificar perfiles de ciclo de vida.",
+          "introduction": "Los perfiles hacen una selección coherente de prácticas para un contexto definido. Esta parte sirve para entender sus límites y las relaciones entre requisitos, características y productos esperados.",
+          "audience": "productores de normas y responsables de perfiles",
+          "main_content": "Prácticas de apoyo: Delimitar el contexto y los destinatarios del perfil utilizado; Registrar los criterios de selección de procesos para ese contexto; Identificar las características que distinguen el perfil elegido; Mantener trazabilidad entre prácticas seleccionadas y objetivos; Revisar la coherencia del perfil antes de usarlo como referencia.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/62712.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:38.982Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Delimitar el contexto y los destinatarios del perfil utilizado.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62712.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Registrar los criterios de selección de procesos para ese contexto.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62712.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Identificar las características que distinguen el perfil elegido.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62712.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Mantener trazabilidad entre prácticas seleccionadas y objetivos.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62712.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Revisar la coherencia del perfil antes de usarlo como referencia.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62712.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "3-1",
+          "edition": "2020",
+          "title": "Guía de evaluación",
+          "document_type": "technical_report",
+          "purpose": "Orienta la preparación y ejecución de evaluaciones de procesos.",
+          "introduction": "Evaluar requiere alcance, evidencia y criterios explícitos. La herramienta apoya el registro y la preparación, pero sus porcentajes académicos no reemplazan el juicio profesional de un evaluador.",
+          "audience": "evaluadores y entidades muy pequeñas",
+          "main_content": "Prácticas de apoyo: Definir alcance, procesos y participantes de la evaluación; Preparar un plan para recopilar y revisar evidencias; Asignar responsabilidades y criterios de revisión; Registrar hallazgos con relación a las evidencias examinadas; Comunicar resultados, limitaciones y acciones de seguimiento.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/71951.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:39.035Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Definir alcance, procesos y participantes de la evaluación.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/71951.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Preparar un plan para recopilar y revisar evidencias.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/71951.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Asignar responsabilidades y criterios de revisión.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/71951.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Registrar hallazgos con relación a las evidencias examinadas.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/71951.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Comunicar resultados, limitaciones y acciones de seguimiento.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/71951.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "3-2",
+          "edition": "2018 + Amd 1:2025",
+          "title": "Esquema de certificación de conformidad",
+          "document_type": "standard",
+          "purpose": "Describe el esquema de certificación y su documentación de apoyo.",
+          "introduction": "La certificación requiere un proceso formal externo a esta aplicación. La edición base se consulta junto con su enmienda de 2025, que modifica el requisito de recertificación trienal indicado en la actividad.",
+          "audience": "entidades, evaluadores y organismos de certificación",
+          "main_content": "Prácticas de apoyo: Identificar el perfil y alcance que se pretende certificar; Verificar la competencia y acreditación del organismo seleccionado; Organizar la documentación que se presentará para la auditoría; Registrar hallazgos y seguimiento sin confundir autoevaluación con certificación; Consultar conjuntamente la base de 2018 y la enmienda de 2025.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/62732.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:39.085Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            },
+            {
+              "relation_type": "amendment",
+              "title": "Enmienda 1:2025",
+              "url": "https://www.iso.org/standard/91116.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:39.133Z",
+              "check_status": "blocked",
+              "note": "Consultar junto al documento base; la guía señala cambio en la recertificación trienal. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Identificar el perfil y alcance que se pretende certificar.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62732.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Verificar la competencia y acreditación del organismo seleccionado.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62732.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Organizar la documentación que se presentará para la auditoría.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62732.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Registrar hallazgos y seguimiento sin confundir autoevaluación con certificación.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62732.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Consultar conjuntamente la base de 2018 y la enmienda de 2025.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/62732.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "4-1",
+          "edition": "2018",
+          "title": "Especificaciones de perfiles de software",
+          "document_type": "standard",
+          "purpose": "Especifica los perfiles genéricos de software y sus resultados esperados.",
+          "introduction": "Esta parte expresa qué debe cubrir el perfil; las guías de la serie 5 ayudan a llevarlo a la práctica. Los perfiles Entrada, Básico, Intermedio y Avanzado responden a diferentes situaciones de la entidad.",
+          "audience": "equipos de software y responsables de adopción",
+          "main_content": "Prácticas de apoyo: Identificar el perfil de software que corresponde al contexto; Registrar los resultados y productos esperados del perfil seleccionado; Relacionar los requisitos del perfil con prácticas del proyecto; Asignar responsables para revisar la aplicación del perfil; Justificar exclusiones sin alterar los requisitos de referencia.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/67223.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:39.183Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Identificar el perfil de software que corresponde al contexto.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/67223.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Registrar los resultados y productos esperados del perfil seleccionado.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/67223.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Relacionar los requisitos del perfil con prácticas del proyecto.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/67223.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Asignar responsables para revisar la aplicación del perfil.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/67223.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Justificar exclusiones sin alterar los requisitos de referencia.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/67223.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-1-1",
+          "edition": "2012",
+          "title": "Guía del Perfil de Entrada",
+          "document_type": "technical_report",
+          "purpose": "Apoya un comienzo gradual en la gestión e ingeniería de software.",
+          "introduction": "La adopción inicial requiere acuerdos básicos sobre alcance, responsabilidades y entregas. Se conserva la edición 2012 de la actividad y se distingue su sucesora de 2025.",
+          "audience": "equipos pequeños y emprendimientos",
+          "main_content": "Prácticas de apoyo: Acordar con el cliente el producto y las condiciones de entrega; Preparar una planificación proporcional al tamaño del proyecto; Registrar requisitos y decisiones esenciales de construcción; Verificar el producto antes de entregarlo al cliente; Conservar la configuración y aceptación de la entrega.",
+          "access_type": "unknown",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/60389.html",
+              "access_type": "unknown",
+              "checked_at": "2026-12-13T03:08:39.319Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            },
+            {
+              "relation_type": "supersedes",
+              "title": "Edición sucesora 2025 (referencia adicional)",
+              "url": "https://www.iso.org/standard/85420.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:39.362Z",
+              "check_status": "blocked",
+              "note": "No sustituye la edición exigida por la actividad. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Acordar con el cliente el producto y las condiciones de entrega.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/60389.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Preparar una planificación proporcional al tamaño del proyecto.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/60389.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Registrar requisitos y decisiones esenciales de construcción.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/60389.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Verificar el producto antes de entregarlo al cliente.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/60389.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Conservar la configuración y aceptación de la entrega.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/60389.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-1-2",
+          "edition": "2011",
+          "title": "Guía del Perfil Básico",
+          "document_type": "technical_report",
+          "purpose": "Desarrolla los procesos de Gestión del Proyecto e Implementación de Software.",
+          "introduction": "El Perfil Básico conecta gestión del proyecto e implementación de software. Se incluyen trece mínimos de la actividad y 67 entradas provisionales vinculadas al inventario de una localización académica de 2011. La traducción secundaria no acredita equivalencia oficial: códigos, formulaciones, productos y opcionalidad deben cotejarse con el original autorizado.",
+          "audience": "entidades de software que ejecutan un proyecto a la vez",
+          "main_content": "Procesos GP e IS, organizados en planificación, ejecución, control, cierre, inicio, requisitos, diseño, construcción, integración y entrega.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "basic"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/51153.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:39.412Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            },
+            {
+              "relation_type": "supersedes",
+              "title": "Edición sucesora 2025 (referencia adicional)",
+              "url": "https://www.iso.org/standard/82669.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:39.459Z",
+              "check_status": "blocked",
+              "note": "No sustituye la edición exigida por la actividad. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            },
+            {
+              "relation_type": "source",
+              "title": "Fuente académica secundaria: localización checa 2012/13",
+              "url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:54.473Z",
+              "check_status": "error",
+              "note": "PDF universitario consultado: 50 páginas, 67 códigos PM/SI. No es traducción oficial ISO; no se redistribuye en este proyecto. Consulta automática final no concluyente; conservar verificación de lectura previa."
+            }
+          ],
+          "sections": [
+            {
+              "code": "GP",
+              "parent_code": null,
+              "name": "Gestión del Proyecto",
+              "kind": "process",
+              "sort_order": 0
+            },
+            {
+              "code": "IS",
+              "parent_code": null,
+              "name": "Implementación de Software",
+              "kind": "process",
+              "sort_order": 1
+            },
+            {
+              "code": "GP.1",
+              "parent_code": "GP",
+              "name": "Planificación",
+              "kind": "activity",
+              "sort_order": 2
+            },
+            {
+              "code": "GP.2",
+              "parent_code": "GP",
+              "name": "Ejecución",
+              "kind": "activity",
+              "sort_order": 3
+            },
+            {
+              "code": "GP.3",
+              "parent_code": "GP",
+              "name": "Evaluación y control",
+              "kind": "activity",
+              "sort_order": 4
+            },
+            {
+              "code": "GP.4",
+              "parent_code": "GP",
+              "name": "Cierre",
+              "kind": "activity",
+              "sort_order": 5
+            },
+            {
+              "code": "IS.1",
+              "parent_code": "IS",
+              "name": "Inicio",
+              "kind": "activity",
+              "sort_order": 6
+            },
+            {
+              "code": "IS.2",
+              "parent_code": "IS",
+              "name": "Requisitos",
+              "kind": "activity",
+              "sort_order": 7
+            },
+            {
+              "code": "IS.3",
+              "parent_code": "IS",
+              "name": "Diseño",
+              "kind": "activity",
+              "sort_order": 8
+            },
+            {
+              "code": "IS.4",
+              "parent_code": "IS",
+              "name": "Construcción",
+              "kind": "activity",
+              "sort_order": 9
+            },
+            {
+              "code": "IS.5",
+              "parent_code": "IS",
+              "name": "Integración y pruebas",
+              "kind": "activity",
+              "sort_order": 10
+            },
+            {
+              "code": "IS.6",
+              "parent_code": "IS",
+              "name": "Entrega",
+              "kind": "activity",
+              "sort_order": 11
+            }
+          ],
+          "items": [
+            {
+              "code": "BAS-MIN-01",
+              "section_code": "GP.1",
+              "statement": "Revisar el enunciado del trabajo y acordar con el cliente las instrucciones de entrega.",
+              "expected_product": "Enunciado revisado e instrucciones de entrega",
+              "responsible_role": "GP, LT, CL",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 1. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "BAS-MIN-02",
+              "section_code": "GP.1",
+              "statement": "Preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
+              "expected_product": "Plan del proyecto con aprobación pendiente real",
+              "responsible_role": "GP",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 2. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "BAS-MIN-03",
+              "section_code": "GP.2",
+              "statement": "Registrar avances y actas de reuniones efectivamente realizadas.",
+              "expected_product": "Reportes de avance y actas reales",
+              "responsible_role": "GP, ET",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 3. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "BAS-MIN-04",
+              "section_code": "GP.2",
+              "statement": "Definir y ejecutar respaldos periódicos del repositorio.",
+              "expected_product": "Registro verificable de respaldos",
+              "responsible_role": "GP, LT",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 4. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "BAS-MIN-05",
+              "section_code": "GP.3",
+              "statement": "Comparar avance real con lo planificado y definir acciones correctivas.",
+              "expected_product": "Seguimiento y acciones correctivas",
+              "responsible_role": "GP",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 5. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 4
+            },
+            {
+              "code": "BAS-MIN-06",
+              "section_code": "GP.3",
+              "statement": "Evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
+              "expected_product": "Registro de solicitudes y decisiones reales",
+              "responsible_role": "GP, CL",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 6. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 5
+            },
+            {
+              "code": "BAS-MIN-07",
+              "section_code": "GP.4",
+              "statement": "Obtener la aceptación del cliente al cierre del proyecto.",
+              "expected_product": "Acta de aceptación con firma real pendiente",
+              "responsible_role": "GP, CL",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 7. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 6
+            },
+            {
+              "code": "BAS-MIN-08",
+              "section_code": "IS.1",
+              "statement": "Revisar el plan del proyecto con el equipo al iniciar la implementación.",
+              "expected_product": "Registro de revisión real del plan",
+              "responsible_role": "ET",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 8. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 7
+            },
+            {
+              "code": "BAS-MIN-09",
+              "section_code": "IS.2",
+              "statement": "Verificar los requisitos y obtener su validación por el cliente.",
+              "expected_product": "Especificación y validación real",
+              "responsible_role": "AN, CL",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 9. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 8
+            },
+            {
+              "code": "BAS-MIN-10",
+              "section_code": "IS.3",
+              "statement": "Documentar arquitectura y diseño detallado con trazabilidad a requisitos.",
+              "expected_product": "Diseño de software y matriz de trazabilidad",
+              "responsible_role": "DIS, LT",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 10. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 9
+            },
+            {
+              "code": "BAS-MIN-11",
+              "section_code": "IS.4",
+              "statement": "Construir los componentes y registrar sus pruebas unitarias.",
+              "expected_product": "Componentes y resultados ejecutados",
+              "responsible_role": "PR",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 11. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 10
+            },
+            {
+              "code": "BAS-MIN-12",
+              "section_code": "IS.5",
+              "statement": "Ejecutar y documentar pruebas de integración.",
+              "expected_product": "Casos, procedimientos e informe de pruebas",
+              "responsible_role": "PR, ET",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 12. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 11
+            },
+            {
+              "code": "BAS-MIN-13",
+              "section_code": "IS.6",
+              "statement": "Entregar la configuración de software, guía de usuario y documento de mantenimiento.",
+              "expected_product": "Configuración y manuales de uso/mantenimiento",
+              "responsible_role": "LT, GP",
+              "source_url": "https://www.iso.org/standard/51153.html",
+              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 13. Cotejo exhaustivo de norma pendiente.",
+              "verified": true,
+              "sort_order": 12
+            },
+            {
+              "code": "GP.1.1",
+              "section_code": "GP.1",
+              "statement": "Revisión del enunciado",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 13
+            },
+            {
+              "code": "GP.1.2",
+              "section_code": "GP.1",
+              "statement": "Acuerdo de entrega",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 14
+            },
+            {
+              "code": "GP.1.3",
+              "section_code": "GP.1",
+              "statement": "Desglose de tareas",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 15
+            },
+            {
+              "code": "GP.1.4",
+              "section_code": "GP.1",
+              "statement": "Duraciones estimadas",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 16
+            },
+            {
+              "code": "GP.1.5",
+              "section_code": "GP.1",
+              "statement": "Recursos y capacitación",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 17
+            },
+            {
+              "code": "GP.1.6",
+              "section_code": "GP.1",
+              "statement": "Roles del equipo",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 18
+            },
+            {
+              "code": "GP.1.7",
+              "section_code": "GP.1",
+              "statement": "Calendario y dependencias",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 19
+            },
+            {
+              "code": "GP.1.8",
+              "section_code": "GP.1",
+              "statement": "Esfuerzo y costos",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 20
+            },
+            {
+              "code": "GP.1.9",
+              "section_code": "GP.1",
+              "statement": "Riesgos identificados",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.9; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 21
+            },
+            {
+              "code": "GP.1.10",
+              "section_code": "GP.1",
+              "statement": "Estrategia de versiones",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.10; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 22
+            },
+            {
+              "code": "GP.1.11",
+              "section_code": "GP.1",
+              "statement": "Consolidación del plan",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.11; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 23
+            },
+            {
+              "code": "GP.1.12",
+              "section_code": "GP.1",
+              "statement": "Alcance y productos",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.12; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 24
+            },
+            {
+              "code": "GP.1.13",
+              "section_code": "GP.1",
+              "statement": "Verificación del plan",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.13; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 25
+            },
+            {
+              "code": "GP.1.14",
+              "section_code": "GP.1",
+              "statement": "Aceptación del plan",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.14; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 26
+            },
+            {
+              "code": "GP.1.15",
+              "section_code": "GP.1",
+              "statement": "Creación del repositorio",
+              "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.1.15; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 27
+            },
+            {
+              "code": "GP.2.1",
+              "section_code": "GP.2",
+              "statement": "Registro de avance",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 28
+            },
+            {
+              "code": "GP.2.2",
+              "section_code": "GP.2",
+              "statement": "Análisis de cambios",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 29
+            },
+            {
+              "code": "GP.2.3",
+              "section_code": "GP.2",
+              "statement": "Seguimiento con equipo",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 30
+            },
+            {
+              "code": "GP.2.4",
+              "section_code": "GP.2",
+              "statement": "Seguimiento con cliente",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 31
+            },
+            {
+              "code": "GP.2.5",
+              "section_code": "GP.2",
+              "statement": "Respaldo del repositorio",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 32
+            },
+            {
+              "code": "GP.2.6",
+              "section_code": "GP.2",
+              "statement": "Recuperación del repositorio",
+              "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.2.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 33
+            },
+            {
+              "code": "GP.3.1",
+              "section_code": "GP.3",
+              "statement": "Comparación con planificación",
+              "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.3.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 34
+            },
+            {
+              "code": "GP.3.2",
+              "section_code": "GP.3",
+              "statement": "Seguimiento de correcciones",
+              "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.3.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 35
+            },
+            {
+              "code": "GP.3.3",
+              "section_code": "GP.3",
+              "statement": "Cambios ante desviaciones",
+              "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.3.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 36
+            },
+            {
+              "code": "GP.4.1",
+              "section_code": "GP.4",
+              "statement": "Aceptación de entrega",
+              "expected_product": "Aceptación auténtica y repositorio actualizado.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.4.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 37
+            },
+            {
+              "code": "GP.4.2",
+              "section_code": "GP.4",
+              "statement": "Actualización del repositorio",
+              "expected_product": "Aceptación auténtica y repositorio actualizado.",
+              "responsible_role": "GP / LT / participantes que correspondan",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, PM.4.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 38
+            },
+            {
+              "code": "IS.1.1",
+              "section_code": "IS.1",
+              "statement": "Revisión del plan",
+              "expected_product": "Plan revisado y entorno de implementación disponible.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.1.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 39
+            },
+            {
+              "code": "IS.1.2",
+              "section_code": "IS.1",
+              "statement": "Preparación del entorno",
+              "expected_product": "Plan revisado y entorno de implementación disponible.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.1.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 40
+            },
+            {
+              "code": "IS.2.1",
+              "section_code": "IS.2",
+              "statement": "Asignación de análisis",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 41
+            },
+            {
+              "code": "IS.2.2",
+              "section_code": "IS.2",
+              "statement": "Especificación de requisitos",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 42
+            },
+            {
+              "code": "IS.2.3",
+              "section_code": "IS.2",
+              "statement": "Verificación de requisitos",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 43
+            },
+            {
+              "code": "IS.2.4",
+              "section_code": "IS.2",
+              "statement": "Validación con cliente",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 44
+            },
+            {
+              "code": "IS.2.5",
+              "section_code": "IS.2",
+              "statement": "Borrador de manual (según aplicabilidad)",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 45
+            },
+            {
+              "code": "IS.2.6",
+              "section_code": "IS.2",
+              "statement": "Verificación de borrador (según aplicabilidad)",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 46
+            },
+            {
+              "code": "IS.2.7",
+              "section_code": "IS.2",
+              "statement": "Configuración de requisitos",
+              "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.2.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 47
+            },
+            {
+              "code": "IS.3.1",
+              "section_code": "IS.3",
+              "statement": "Asignación de diseño",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 48
+            },
+            {
+              "code": "IS.3.2",
+              "section_code": "IS.3",
+              "statement": "Comprensión de requisitos",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 49
+            },
+            {
+              "code": "IS.3.3",
+              "section_code": "IS.3",
+              "statement": "Arquitectura y detalle",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 50
+            },
+            {
+              "code": "IS.3.4",
+              "section_code": "IS.3",
+              "statement": "Verificación del diseño",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 51
+            },
+            {
+              "code": "IS.3.5",
+              "section_code": "IS.3",
+              "statement": "Preparación de integración",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 52
+            },
+            {
+              "code": "IS.3.6",
+              "section_code": "IS.3",
+              "statement": "Verificación de casos",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 53
+            },
+            {
+              "code": "IS.3.7",
+              "section_code": "IS.3",
+              "statement": "Trazabilidad de pruebas",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 54
+            },
+            {
+              "code": "IS.3.8",
+              "section_code": "IS.3",
+              "statement": "Configuración del diseño",
+              "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.3.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 55
+            },
+            {
+              "code": "IS.4.1",
+              "section_code": "IS.4",
+              "statement": "Asignación de construcción",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 56
+            },
+            {
+              "code": "IS.4.2",
+              "section_code": "IS.4",
+              "statement": "Comprensión del diseño",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 57
+            },
+            {
+              "code": "IS.4.3",
+              "section_code": "IS.4",
+              "statement": "Construcción de componentes",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 58
+            },
+            {
+              "code": "IS.4.4",
+              "section_code": "IS.4",
+              "statement": "Pruebas unitarias",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 59
+            },
+            {
+              "code": "IS.4.5",
+              "section_code": "IS.4",
+              "statement": "Corrección de defectos",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 60
+            },
+            {
+              "code": "IS.4.6",
+              "section_code": "IS.4",
+              "statement": "Trazabilidad de componentes",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 61
+            },
+            {
+              "code": "IS.4.7",
+              "section_code": "IS.4",
+              "statement": "Configuración de componentes",
+              "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.4.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 62
+            },
+            {
+              "code": "IS.5.1",
+              "section_code": "IS.5",
+              "statement": "Asignación de integración",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 63
+            },
+            {
+              "code": "IS.5.2",
+              "section_code": "IS.5",
+              "statement": "Preparación de pruebas",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 64
+            },
+            {
+              "code": "IS.5.3",
+              "section_code": "IS.5",
+              "statement": "Integración de componentes",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 65
+            },
+            {
+              "code": "IS.5.4",
+              "section_code": "IS.5",
+              "statement": "Ejecución de pruebas",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 66
+            },
+            {
+              "code": "IS.5.5",
+              "section_code": "IS.5",
+              "statement": "Corrección y regresión",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 67
+            },
+            {
+              "code": "IS.5.6",
+              "section_code": "IS.5",
+              "statement": "Actualización de trazabilidad",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 68
+            },
+            {
+              "code": "IS.5.7",
+              "section_code": "IS.5",
+              "statement": "Guía de operación (según aplicabilidad)",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 69
+            },
+            {
+              "code": "IS.5.8",
+              "section_code": "IS.5",
+              "statement": "Verificación de operación (según aplicabilidad)",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 70
+            },
+            {
+              "code": "IS.5.9",
+              "section_code": "IS.5",
+              "statement": "Manual de usuario (según aplicabilidad)",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.9; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 71
+            },
+            {
+              "code": "IS.5.10",
+              "section_code": "IS.5",
+              "statement": "Verificación del manual (según aplicabilidad)",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.10; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 72
+            },
+            {
+              "code": "IS.5.11",
+              "section_code": "IS.5",
+              "statement": "Configuración del producto",
+              "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.5.11; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 73
+            },
+            {
+              "code": "IS.6.1",
+              "section_code": "IS.6",
+              "statement": "Asignación de entrega",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 74
+            },
+            {
+              "code": "IS.6.2",
+              "section_code": "IS.6",
+              "statement": "Revisión de configuración",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 75
+            },
+            {
+              "code": "IS.6.3",
+              "section_code": "IS.6",
+              "statement": "Documentación de mantenimiento",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 76
+            },
+            {
+              "code": "IS.6.4",
+              "section_code": "IS.6",
+              "statement": "Verificación de mantenimiento",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 77
+            },
+            {
+              "code": "IS.6.5",
+              "section_code": "IS.6",
+              "statement": "Configuración de mantenimiento",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 78
+            },
+            {
+              "code": "IS.6.6",
+              "section_code": "IS.6",
+              "statement": "Entrega acordada",
+              "expected_product": "Configuración de entrega y mantenimiento verificados.",
+              "responsible_role": "LT / rol de ingeniería correspondiente",
+              "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
+              "source_locator": "Localización académica checa 2012/13, SI.6.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "verified": false,
+              "sort_order": 79
+            }
+          ]
+        },
+        {
+          "code": "5-1-3",
+          "edition": "2017",
+          "title": "Guía del Perfil Intermedio",
+          "document_type": "technical_report",
+          "purpose": "Extiende la guía de aplicación al contexto de varios proyectos de la entidad.",
+          "introduction": "Coordinar proyectos exige visibilidad de compromisos, recursos y dependencias compartidas. Esta lista de apoyo propone verificaciones propias sobre esa coordinación sin sustituir el texto normativo.",
+          "audience": "entidades que gestionan varios proyectos",
+          "main_content": "Prácticas de apoyo: Mantener una relación actualizada de proyectos y compromisos; Coordinar recursos y responsabilidades entre proyectos; Identificar dependencias y riesgos compartidos; Consolidar información de seguimiento para decidir prioridades; Registrar lecciones y mejoras reutilizables entre proyectos.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "intermediate"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/69603.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:54.526Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Mantener una relación actualizada de proyectos y compromisos.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69603.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Coordinar recursos y responsabilidades entre proyectos.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69603.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Identificar dependencias y riesgos compartidos.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69603.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Consolidar información de seguimiento para decidir prioridades.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69603.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Registrar lecciones y mejoras reutilizables entre proyectos.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69603.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-1-4",
+          "edition": "2018",
+          "title": "Guía del Perfil Avanzado",
+          "document_type": "technical_report",
+          "purpose": "Apoya la evolución de la entidad y la sostenibilidad de sus actividades.",
+          "introduction": "El contexto avanzado incorpora una mirada más amplia que una entrega aislada. La revisión de objetivos de negocio y capacidades ayuda a sostener las prácticas y orientar su mejora.",
+          "audience": "entidades que buscan crecimiento y sostenibilidad",
+          "main_content": "Prácticas de apoyo: Relacionar objetivos de la entidad con sus iniciativas de software; Revisar capacidades y recursos para sostener compromisos; Documentar riesgos que afectan la continuidad de la actividad; Usar información de proyectos para decidir mejoras de la organización; Revisar periódicamente los resultados de las acciones de mejora.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/72898.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:54.574Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Relacionar objetivos de la entidad con sus iniciativas de software.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/72898.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Revisar capacidades y recursos para sostener compromisos.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/72898.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Documentar riesgos que afectan la continuidad de la actividad.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/72898.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Usar información de proyectos para decidir mejoras de la organización.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/72898.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Revisar periódicamente los resultados de las acciones de mejora.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/72898.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-3",
+          "edition": "2018",
+          "title": "Guía de prestación de servicios",
+          "document_type": "technical_report",
+          "purpose": "Orienta la gestión e ingeniería de servicios en entidades muy pequeñas.",
+          "introduction": "Un servicio requiere acuerdos sobre qué se presta y cómo se controla su operación. Las verificaciones se centran en compromisos, atención de incidencias y mejora documentada.",
+          "audience": "entidades que prestan servicios",
+          "main_content": "Prácticas de apoyo: Definir el alcance y destinatarios del servicio; Acordar los compromisos y responsabilidades de la prestación; Registrar solicitudes e incidencias del servicio; Revisar resultados de prestación frente a compromisos; Documentar acciones de mejora y comunicación con el cliente.",
+          "access_type": "paid",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/69049.html",
+              "access_type": "paid",
+              "checked_at": "2026-12-13T03:08:54.630Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Definir el alcance y destinatarios del servicio.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69049.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Acordar los compromisos y responsabilidades de la prestación.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69049.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Registrar solicitudes e incidencias del servicio.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69049.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Revisar resultados de prestación frente a compromisos.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69049.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Documentar acciones de mejora y comunicación con el cliente.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/69049.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-4",
+          "edition": "2025",
+          "title": "Guía de desarrollo ágil de software",
+          "document_type": "guide",
+          "purpose": "Orienta la aplicación de prácticas de desarrollo ágil en entidades muy pequeñas.",
+          "introduction": "El trabajo iterativo necesita prioridades claras, productos verificables y aprendizaje frecuente. Esta lista propone revisar esos mecanismos sin equiparar una ceremonia aislada con cumplimiento de la guía.",
+          "audience": "equipos que utilizan enfoques ágiles",
+          "main_content": "Prácticas de apoyo: Mantener y priorizar el trabajo pendiente junto con los interesados; Acordar objetivos y criterios de aceptación de cada incremento; Conservar trazabilidad de requisitos, cambios y entregas; Verificar la calidad de los incrementos antes de liberarlos; Registrar aprendizaje y acciones de mejora al revisar el trabajo.",
+          "access_type": "free",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/82668.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:54.683Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Mantener y priorizar el trabajo pendiente junto con los interesados.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/82668.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Acordar objetivos y criterios de aceptación de cada incremento.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/82668.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Conservar trazabilidad de requisitos, cambios y entregas.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/82668.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Verificar la calidad de los incrementos antes de liberarlos.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/82668.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Registrar aprendizaje y acciones de mejora al revisar el trabajo.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/82668.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-6-1",
+          "edition": "2015",
+          "title": "Guía de ingeniería de sistemas: Perfil de Entrada",
+          "document_type": "technical_report",
+          "purpose": "Orienta la gestión e ingeniería inicial de sistemas.",
+          "introduction": "El sistema puede incluir elementos de software, hardware y otras disciplinas. La guía requiere prestar atención a requisitos, interfaces y verificación del conjunto, con un esfuerzo proporcional al contexto.",
+          "audience": "equipos pequeños que desarrollan sistemas",
+          "main_content": "Prácticas de apoyo: Delimitar el sistema y sus interesados principales; Registrar requisitos del sistema y restricciones relevantes; Identificar interfaces entre elementos del sistema; Planificar la verificación de elementos y del conjunto; Conservar los productos y condiciones de entrega del sistema.",
+          "access_type": "free",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/66342.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:54.730Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Delimitar el sistema y sus interesados principales.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/66342.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Registrar requisitos del sistema y restricciones relevantes.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/66342.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Identificar interfaces entre elementos del sistema.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/66342.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Planificar la verificación de elementos y del conjunto.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/66342.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Conservar los productos y condiciones de entrega del sistema.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/66342.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "code": "5-6-2",
+          "edition": "2014",
+          "title": "Guía de ingeniería de sistemas: Perfil Básico",
+          "document_type": "technical_report",
+          "purpose": "Apoya la gestión y construcción de sistemas en el contexto del Perfil Básico.",
+          "introduction": "La planificación del sistema se relaciona con la definición de requisitos, integración y validación. La lista usa apartados genéricos para no imponer la estructura GP/IS de software a otras familias.",
+          "audience": "entidades que desarrollan sistemas",
+          "main_content": "Prácticas de apoyo: Acordar el alcance y plan del proyecto de sistemas; Registrar requisitos trazables a necesidades de los interesados; Documentar arquitectura e interfaces del sistema; Preparar integración, verificación y validación del sistema; Entregar una configuración identificada con documentación de uso.",
+          "access_type": "free",
+          "verification_status": "partial",
+          "profile_codes": [
+            "entry",
+            "basic",
+            "intermediate",
+            "advanced"
+          ],
+          "links": [
+            {
+              "relation_type": "official",
+              "title": "Ficha oficial ISO · edición de la actividad",
+              "url": "https://www.iso.org/standard/63371.html",
+              "access_type": "free",
+              "checked_at": "2026-12-13T03:08:54.781Z",
+              "check_status": "blocked",
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+            }
+          ],
+          "sections": [
+            {
+              "code": "REV",
+              "parent_code": null,
+              "name": "Revisión de aplicación",
+              "kind": "section",
+              "sort_order": 0
+            }
+          ],
+          "items": [
+            {
+              "code": "REV-01",
+              "section_code": "REV",
+              "statement": "Acordar el alcance y plan del proyecto de sistemas.",
+              "expected_product": "Registro de alcance",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/63371.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 0
+            },
+            {
+              "code": "REV-02",
+              "section_code": "REV",
+              "statement": "Registrar requisitos trazables a necesidades de los interesados.",
+              "expected_product": "Acuerdo documentado",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/63371.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 1
+            },
+            {
+              "code": "REV-03",
+              "section_code": "REV",
+              "statement": "Documentar arquitectura e interfaces del sistema.",
+              "expected_product": "Registro trazable",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/63371.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 2
+            },
+            {
+              "code": "REV-04",
+              "section_code": "REV",
+              "statement": "Preparar integración, verificación y validación del sistema.",
+              "expected_product": "Revisión documentada",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/63371.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 3
+            },
+            {
+              "code": "REV-05",
+              "section_code": "REV",
+              "statement": "Entregar una configuración identificada con documentación de uso.",
+              "expected_product": "Acción o resultado de revisión",
+              "responsible_role": "Responsable designado por la entidad",
+              "source_url": "https://www.iso.org/standard/63371.html",
+              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "verified": true,
+              "sort_order": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

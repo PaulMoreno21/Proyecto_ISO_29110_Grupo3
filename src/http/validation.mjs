@@ -1,0 +1,10 @@
+import {fail} from '../services/auth.mjs';
+export const domains={document_type:['standard','technical_report','guide','amendment'],access_type:['free','paid','restricted','unavailable','unknown'],verification_status:['unverified','partial','verified'],kind:['process','activity','section'],relation_type:['official','source','amendment','supersedes','related'],check_status:['not_checked','ok','redirect','blocked','not_found','error']};
+export function id(value,name='identificador'){if(!/^\d+$/.test(String(value))||!Number.isSafeInteger(+value)||+value<1)throw fail(400,'VALIDATION_ERROR',`${name} inválido.`);return +value;}
+export function text(value,max=160,required=false){if(value==null)value='';if(typeof value!=='string'||value.length>max||required&&!value.trim())throw fail(400,'VALIDATION_ERROR',`Texto requerido o superior al límite de ${max} caracteres.`);return value.trim();}
+export function choice(value,values){if(!values.includes(value))throw fail(400,'VALIDATION_ERROR','Opción inválida.');return value;}
+export function url(value){value=text(value,2048,true);let u;try{u=new URL(value);}catch{throw fail(400,'VALIDATION_ERROR','Enlace inválido.');}if(!['http:','https:'].includes(u.protocol)||u.username||u.password)throw fail(400,'VALIDATION_ERROR','Usa un enlace HTTP o HTTPS sin credenciales.');return value;}
+export function date(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value)||new Date(value+'T00:00:00Z').toISOString().slice(0,10)!==value)throw fail(400,'VALIDATION_ERROR','Fecha inválida.');return value;}
+export function fields(body,allowed){const unknown=Object.keys(body).filter(k=>!allowed.includes(k)&&k!=='_csrf');if(unknown.length)throw fail(400,'VALIDATION_ERROR','Campos no permitidos.');}
+export function ids(value){if(value==null)return [];return [...new Set((Array.isArray(value)?value:[value]).map(v=>id(v)))];}
+export function bool(value){if(value===true||value==='true'||value==='1'||value==='on'||value===1)return 1;if(value==null||value===false||value==='false'||value==='0'||value===0)return 0;throw fail(400,'VALIDATION_ERROR','Valor booleano inválido.');}

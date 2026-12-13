@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate,aggregate} from '../src/services/compliance.mjs';
+const cases=[['empty',{total:0},null,'Sin ítems'],['unanswered',{total:4},0,'No iniciado'],['zero answered',{total:4,NC:1},0,'En inicio'],['some NA',{total:4,NA:2},0,'En inicio'],['all NA',{total:4,NA:4},null,'No aplica'],['denominator includes unanswered',{total:10,C:1},10,'En inicio'],['half',{total:100,P:1,NC:99},.5,'En inicio'],['under40',{total:200,C:79,NC:121},39.5,'En inicio'],['40',{total:5,C:2,NC:3},40,'En progreso'],['under80',{total:200,C:159,NC:41},79.5,'En progreso'],['80',{total:5,C:4,NC:1},80,'Casi conforme'],['under100',{total:200,C:199,NC:1},99.5,'Casi conforme'],['100 evidence',{total:4,C:4},100,'Conforme'],['100 missing evidence',{total:4,C:4,fulfilledWithoutEvidence:1},100,'Pendiente de evidencias'],['NA excluded',{total:4,C:2,NA:2},100,'Conforme'],['mixed',{total:4,C:2,P:2},75,'En progreso']];
+for(const [name,input,percent,state] of cases)test(name,()=>{const r=calculate(input);assert.equal(r.percent,percent);assert.equal(r.state,state);});
+test('invalid counts rejected',()=>{for(const x of [{total:4,C:3,P:2},{total:-1},{total:1.5},{total:1,C:1,fulfilledWithoutEvidence:2}])assert.throws(()=>calculate(x));});
+test('weighted aggregation is 20 not 50',()=>{assert.equal(aggregate([calculate({total:2,C:2}),calculate({total:8,NC:8})]).percent,20);assert.equal(aggregate([]).state,'Sin evaluación');});
+test('rounding never crosses exact boundary',()=>{const r=calculate({total:100000,C:99999,NC:1});assert.equal(r.state,'Casi conforme');assert.match(r.displayPercent,/< 100/);});

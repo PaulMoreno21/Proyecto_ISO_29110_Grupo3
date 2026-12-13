@@ -1,0 +1,9 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import express from 'express';
+import {chromium} from '@playwright/test';
+import {loadConfig} from '../src/config.mjs';
+// Mermaid comes from the pinned mermaid-cli distribution; Playwright shares the
+// browser adapter already verified by the UI tests, without a separate download.
+const config=loadConfig({purpose:'documents'}),app=express();app.use('/vendor',express.static(path.join(config.root,'node_modules'),{dotfiles:'deny'}));app.get('/',(req,res)=>res.type('html').send('<!doctype html><html><body style="margin:20px;background:white"><div id="canvas"></div></body></html>'));
+const server=await new Promise(resolve=>{const s=app.listen(0,'127.0.0.1',()=>resolve(s));});let browser;try{browser=await chromium.launch({headless:true,...(config.browserPath?{executablePath:config.browserPath}:{})});const page=await browser.newPage({viewport:{width:1800,height:1400},deviceScaleFactor:1.5});await page.goto(`http://127.0.0.1:${server.address().port}`);for(const name of ['arquitectura','modelo_datos','ciclo_evaluacion']){const source=fs.readFileSync(`docs/diagramas/${name}.mmd`,'utf8');const svg=await page.evaluate(async source=>{const {default:mermaid}=await import('/vendor/mermaid/dist/mermaid.esm.min.mjs');mermaid.initialize({startOnLoad:false,theme:'neutral',securityLevel:'strict',fontFamily:'Arial',flowchart:{htmlLabels:false}});const {svg}=await mermaid.render('diagram-'+Date.now(),source);document.getElementById('canvas').innerHTML=svg;const node=document.querySelector('#canvas svg');node.style.maxWidth='1600px';node.style.width='1600px';node.style.height='auto';return node.outerHTML;},source);fs.writeFileSync(`docs/diagramas/${name}.svg`,svg);await page.locator('#canvas svg').screenshot({path:`docs/diagramas/${name}.png`});console.log(name+'.svg / .png');}}finally{await browser?.close();await new Promise(resolve=>server.close(resolve));}

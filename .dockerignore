@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+.git
+.env
+data
+artifacts
+playwright-report
+backups
+docs/egm/revision_diseno/fuentes_web

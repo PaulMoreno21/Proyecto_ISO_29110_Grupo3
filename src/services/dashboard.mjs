@@ -1,0 +1,5 @@
+import {all} from '../data/database.mjs';
+import {requireScopeAccess} from './auth.mjs';
+import {getEvaluation} from '../repositories/evaluations.mjs';
+import {fromItems,aggregate} from './compliance.mjs';
+export function summarize(db,actor,scopeId,familyId){const scope=requireScopeAccess(db,actor,scopeId);const norms=all(db,`SELECT n.* FROM norms n JOIN families f ON f.id=n.family_id WHERE n.active=1 AND f.active=1 ${familyId?'AND n.family_id=?':''} ORDER BY n.code`,...(familyId?[familyId]:[]));const results=[],gaps=[];const rows=norms.map(n=>{const latest=all(db,'SELECT id FROM evaluations WHERE scope_id=? AND norm_id=? ORDER BY created_at DESC,id DESC LIMIT 1',scopeId,n.id)[0];if(!latest)return {norm:n,evaluation:null,result:null};const e=getEvaluation(db,latest.id),result=e.closed_result?.result||fromItems(e.items);results.push(result);for(const i of e.items)if(['P','NC'].includes(i.response?.value))gaps.push({evaluationId:e.id,norm:n.code,...i});return {norm:n,evaluation:e,result};});return {scope,rows,result:aggregate(results),gaps,coverage:{evaluated:results.length,total:norms.length}};}

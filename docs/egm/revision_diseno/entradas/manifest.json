@@ -1,0 +1,62 @@
+{
+  "mode": "uninterrupted",
+  "target": "docs/designs/iso-guia-29110.md",
+  "featureRange": [
+    1,
+    493
+  ],
+  "detailedRange": [
+    494,
+    837
+  ],
+  "files": [
+    {
+      "source": "docs/designs/iso-guia-29110.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/01_iso-guia-29110.md",
+      "sha256": "2c96d73571cc35a691105998fd35f578c8ca38e40273e2f4fa5bfd312e4086cb"
+    },
+    {
+      "source": "concepts_brief.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/02_concepts_brief.md",
+      "sha256": "ad493b84363eb9ce76e55f6b308e2b4d13dbf5f4861ea4ca05296b4def553d54"
+    },
+    {
+      "source": "docs/01_matriz_trazabilidad.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/03_01_matriz_trazabilidad.md",
+      "sha256": "c3b5c9f2b9f3095a94b4ef4049b07104c1ba37518b8af98f9c4ae6d3dee833a5"
+    },
+    {
+      "source": "docs/04_reglas_calculo_propuestas.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/04_04_reglas_calculo_propuestas.md",
+      "sha256": "bc03996e003975be5823ea8f538ac62de17daa7823a7cdaafe3fdc048ad42208"
+    },
+    {
+      "source": "docs/egm/conciliacion_diseno.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/05_conciliacion_diseno.md",
+      "sha256": "87033d8a897fca60c89ea48bcac45144b1d391bd8755a77f67d4fb65732b538d"
+    },
+    {
+      "source": "docs/egm/revision_concepto.md",
+      "snapshot": "docs/egm/revision_diseno/entradas/06_revision_concepto.md",
+      "sha256": "bbf9905857f31bfee6f7d3b1def644245c776095f51a791f59033d6ee68f311f"
+    },
+    {
+      "source": "Guia_Actividad_ISO_29110_ESPE (1).pdf",
+      "snapshot": "docs/egm/revision_diseno/entradas/guia_actividad_texto.txt",
+      "source_pdf_sha256": "8e2b539f60afd74aaf0b445042510c21d8f78baffbb77ee20f6210cf69772b12",
+      "sha256": "5f2975ea18fb589cf513ec2749983f77e3812383475a51f7820dccaeb7ab107c",
+      "note": "Texto extraído del PDF aportado, doce páginas; caracteres decorativos de portada no plenamente decodificados."
+    }
+  ],
+  "external_urls_approved": [
+    "https://expressjs.com/en/guide/using-template-engines/",
+    "https://react.dev/learn/creating-a-react-app",
+    "https://nodejs.org/download/release/v24.15.0/docs/api/sqlite.html",
+    "https://expressjs.com/en/resources/middleware/session/",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "https://nodejs.org/docs/latest-v24.x/api/crypto.html#cryptoscryptpassword-salt-keylen-options-callback",
+    "https://pdfkit.org/docs/getting_started.html",
+    "https://www.sqlite.org/backup.html"
+  ],
+  "review_status": "not run; input preparation"
+}

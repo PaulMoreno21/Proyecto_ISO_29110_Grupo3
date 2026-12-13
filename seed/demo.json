@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {
+      "key": "DEMO-admin",
+      "name": "Docente demo",
+      "email": "docente@iso-guia.local",
+      "role": "admin",
+      "password_env": "DEMO_ADMIN_PASSWORD"
+    },
+    {
+      "key": "DEMO-evaluator",
+      "name": "Evaluador demo",
+      "email": "evaluador@iso-guia.local",
+      "role": "evaluator",
+      "password_env": "DEMO_EVALUATOR_PASSWORD"
+    },
+    {
+      "key": "DEMO-consultant",
+      "name": "Consultor demo",
+      "email": "consultor@iso-guia.local",
+      "role": "consultant",
+      "password_env": "DEMO_CONSULTANT_PASSWORD"
+    }
+  ],
+  "scopes": [
+    {
+      "key": "DEMO-ANDINA",
+      "type": "organization",
+      "name": "Andina Software Demo — organización ficticia",
+      "team_size": 8,
+      "target_profile": {
+        "family_code": "ISO29110",
+        "code": "basic"
+      },
+      "member_keys": [
+        "DEMO-evaluator",
+        "DEMO-consultant"
+      ]
+    },
+    {
+      "key": "DEMO-RESERVAS",
+      "type": "project",
+      "name": "Reservas Demo — proyecto ficticio",
+      "team_size": 3,
+      "target_profile": {
+        "family_code": "ISO29110",
+        "code": "entry"
+      },
+      "member_keys": [
+        "DEMO-evaluator"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "key": "DEMO-EVAL-0",
+      "scope_key": "DEMO-ANDINA",
+      "norm": {
+        "family_code": "ISO29110",
+        "code": "5-1-2",
+        "edition": "2011"
+      },
+      "evaluator_key": "DEMO-evaluator",
+      "responses": [
+        {
+          "item_code": "BAS-MIN-01",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": [
+            {
+              "type": "file",
+              "seed_file": "ejemplo_enunciado.md",
+              "description": "Evidencia ficticia identificada como ejemplo."
+            }
+          ]
+        },
+        {
+          "item_code": "BAS-MIN-02",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": [
+            {
+              "type": "file",
+              "seed_file": "ejemplo_enunciado.md",
+              "description": "Evidencia ficticia identificada como ejemplo."
+            }
+          ]
+        },
+        {
+          "item_code": "BAS-MIN-03",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-04",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-05",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-06",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-07",
+          "value": "P",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-08",
+          "value": "P",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-09",
+          "value": "P",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-10",
+          "value": "P",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-11",
+          "value": "NC",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-12",
+          "value": "NC",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-13",
+          "value": "NA",
+          "observation": "Ejemplo ficticio: exclusión justificada para el ejercicio.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "Ejemplo: preparar y revisar el producto de trabajo pendiente.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "key": "DEMO-EVAL-1",
+      "scope_key": "DEMO-RESERVAS",
+      "norm": {
+        "family_code": "ISO29110",
+        "code": "5-1-2",
+        "edition": "2011"
+      },
+      "evaluator_key": "DEMO-evaluator",
+      "responses": [
+        {
+          "item_code": "BAS-MIN-01",
+          "value": "P",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": [
+            {
+              "type": "file",
+              "seed_file": "ejemplo_enunciado.md",
+              "description": "Evidencia ficticia identificada como ejemplo."
+            }
+          ]
+        },
+        {
+          "item_code": "BAS-MIN-02",
+          "value": "NC",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": [
+            {
+              "type": "file",
+              "seed_file": "ejemplo_enunciado.md",
+              "description": "Evidencia ficticia identificada como ejemplo."
+            }
+          ]
+        },
+        {
+          "item_code": "BAS-MIN-03",
+          "value": "NC",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-04",
+          "value": "C",
+          "observation": "Ejemplo ficticio para demostrar el registro de respuesta.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        },
+        {
+          "item_code": "BAS-MIN-05",
+          "value": "NA",
+          "observation": "Ejemplo ficticio: exclusión justificada para el ejercicio.",
+          "responsible": "Responsable ficticio del ejemplo",
+          "response_date": "2026-12-12",
+          "improvement_action": "",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

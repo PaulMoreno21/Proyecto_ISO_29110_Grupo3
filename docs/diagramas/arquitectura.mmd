@@ -1,0 +1,13 @@
+flowchart TB
+ U[Administrador / Evaluador / Consultor] --> V[Vistas EJS y recursos CSS / JS]
+ V --> H[Express: rutas, validación, sesiones y CSRF]
+ H --> A[Servicios: autorización / catálogo / evaluación]
+ H --> C[Cumplimiento / tablero / reportes]
+ A --> R[Repositorios SQL parametrizados]
+ C --> R
+ R --> D[(SQLite: catálogo, usuarios, copias, respuestas, historial)]
+ A --> F[Archivos UUID / SHA-256 fuera de carpeta pública]
+ B[Comandos offline de respaldo y restauración] --> L[Exclusión por instalación]
+ L --> D
+ L --> F
+ C --> P[Reportes PDF y CSV / payload histórico]
