@@ -1,0 +1,1007 @@
+{
+ "schemaVersion": 1,
+ "description": "Autoevaluación del proyecto ISO-Guía 29110 del Grupo 3 con su propio sistema, frente al Perfil Básico. Antes: commit f1e7448 (12-dic-2026). Después: correcciones de la revisión de calidad (13-dic-2026).",
+ "repository": "https://github.com/PaulMoreno21/Proyecto_ISO_29110_Grupo3",
+ "scope": {
+  "key": "G3-PROYECTO",
+  "type": "project",
+  "name": "ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)",
+  "team_size": 3,
+  "target_profile": {
+   "family_code": "ISO29110",
+   "code": "basic"
+  },
+  "member_keys": [
+   "DEMO-evaluator",
+   "DEMO-consultant"
+  ]
+ },
+ "norm": {
+  "family_code": "ISO29110",
+  "code": "5-1-2",
+  "edition": "2011"
+ },
+ "evaluator_key": "DEMO-evaluator",
+ "before": {
+  "key": "G3-ANTES",
+  "ref": "f1e7448",
+  "response_date": "2026-12-13"
+ },
+ "after": {
+  "key": "G3-DESPUES",
+  "ref": "main",
+  "response_date": "2026-12-13"
+ },
+ "items": [
+  {
+   "code": "GP.1.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "El enunciado existía, pero contenía secciones como «Aceptación pendiente de participación real» y notas del proceso de redacción.",
+    "improvement_action": "Reescribir el enunciado sin notas de borrador.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "evidencias/enunciado_trabajo.md declara objetivo, alcance, módulos M1–M7 e instrucciones de entrega tomadas de la guía.",
+    "improvement_action": "",
+    "evidence": [
+     "evidencias/enunciado_trabajo.md"
+    ]
+   }
+  },
+  {
+   "code": "GP.1.2",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "Solo existía una plantilla de acta; no hay acuerdo de entrega registrado con el cliente.",
+    "improvement_action": "Registrar el acuerdo de entrega con el CL en un acta.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Las instrucciones de entrega están en la guía y en el enunciado, pero no hay acuerdo firmado por el CL.",
+    "improvement_action": "Firmar el acuerdo en acta_reunion_01.md con el docente.",
+    "evidence": []
+   }
+  },
+  {
+   "code": "GP.1.3",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "C",
+    "observation": "plan_proyecto.md desglosa el trabajo en cinco grupos con dependencias.",
+    "improvement_action": "",
+    "evidence": [
+     "evidencias/plan_proyecto.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.4",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Esfuerzo en rangos de horas por grupo; sin duración por tarea ni fechas reales de cierre.",
+    "improvement_action": "Registrar fechas reales en cronograma.md.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.5",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Recursos listados (equipos, Node.js, GitHub); no se documenta capacitación.",
+    "improvement_action": "Añadir la capacitación requerida al plan.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.6",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Roles definidos en asignacion_roles.md sin nombres de integrantes.",
+    "improvement_action": "Asignar un integrante a cada rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.7",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Cronograma de tres semanas (Tabla 8) con dependencias; columna de fecha real vacía.",
+    "improvement_action": "Completar fechas reales.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.8",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Esfuerzo estimado en horas; no se estima costo (proyecto académico sin presupuesto).",
+    "improvement_action": "Registrar horas reales frente a las estimadas.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.9",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Siete riesgos registrados; R1 sin responsable ni estado y responsables sin nombre.",
+    "improvement_action": "Completar R1 y asignar responsables.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.10",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "La estrategia indica Git/GitHub, pero la regla data/ de .gitignore excluía src/data: el repositorio no contenía la capa de datos.",
+    "improvement_action": "Cambiar la regla a /data/ y versionar src/data.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": ".gitignore usa /data/ y src/data queda versionado; todavía no hay ramas ni commits de los tres integrantes.",
+    "improvement_action": "Cada integrante trabaja en su rama y registra commits propios.",
+    "evidence": [
+     ".gitignore"
+    ]
+   }
+  },
+  {
+   "code": "GP.1.11",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "C",
+    "observation": "plan_proyecto.md consolida tareas, estimaciones, recursos, riesgos y estrategia de versiones.",
+    "improvement_action": "",
+    "evidence": [
+     "evidencias/plan_proyecto.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.12",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "C",
+    "observation": "El alcance y los productos constan en el informe técnico y en el enunciado.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/informe_tecnico.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.13",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "No hay registro de verificación del plan por el equipo.",
+    "improvement_action": "Revisar el plan en reunión y registrar el acta.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.14",
+   "responsible": "CL – Cliente (docente)",
+   "before": {
+    "value": "NC",
+    "observation": "La tabla de aprobación del plan no tiene firmas del GP ni del CL.",
+    "improvement_action": "Obtener la aprobación del CL.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.1.15",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "P",
+    "observation": "Repositorio creado en GitHub (commit f1e7448), pero un clon no se podía ejecutar: faltaba src/data.",
+    "improvement_action": "Versionar src/data y comprobar desde un directorio limpio.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El repositorio contiene todo el código; en un directorio limpio funcionan npm ci, db:migrate, seed:demo y start.",
+    "improvement_action": "",
+    "evidence": [
+     "src/data/migrate.mjs"
+    ]
+   }
+  },
+  {
+   "code": "GP.2.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "reporte_avance.md describía avance con textos «pendiente», sin fecha ni autor; no hay actas de reuniones realizadas.",
+    "improvement_action": "Fechar el reporte y registrar actas.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "El reporte compara plan y real e incluye los defectos corregidos; sigue sin fecha, autor ni actas reales.",
+    "improvement_action": "Completar fecha y autor; registrar las actas de las reuniones.",
+    "evidence": [
+     "evidencias/reporte_avance.md"
+    ]
+   }
+  },
+  {
+   "code": "GP.2.2",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "Los cambios se aplicaban sin solicitud de cambio registrada; solo había una plantilla.",
+    "improvement_action": "Registrar cada cambio (p. ej., unificar los ítems mínimos) como solicitud.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.2.3",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "Sin actas de seguimiento con el equipo.",
+    "improvement_action": "Registrar una reunión semanal de seguimiento.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.2.4",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "Sin registro de reuniones con el cliente.",
+    "improvement_action": "Registrar la revisión con el docente.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.2.5",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "P",
+    "observation": "Procedimiento definido en registro_respaldo.md; registro con fechas vacías y respaldo no ejecutable desde el repositorio (faltaba src/data).",
+    "improvement_action": "Versionar src/data y ejecutar un respaldo real.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "npm run backup funciona y su prueba automatizada aprueba; el registro sigue sin fecha ni responsable.",
+    "improvement_action": "Ejecutar un respaldo y registrarlo.",
+    "evidence": [
+     "evidencias/registro_respaldo.md"
+    ]
+   }
+  },
+  {
+   "code": "GP.2.6",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "La restauración no podía probarse: scripts/restore.mjs importa src/data, ausente del repositorio.",
+    "improvement_action": "Reconstruir src/data y repetir la prueba.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "tests/persistence-backup.test.mjs aprueba la restauración en destino limpio y rechaza una copia corrupta; falta registrar una restauración manual.",
+    "improvement_action": "Registrar una restauración manual en registro_respaldo.md.",
+    "evidence": [
+     "tests/persistence-backup.test.mjs"
+    ]
+   }
+  },
+  {
+   "code": "GP.3.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "El reporte compara fases planificadas y reales, sin fechas ni desviación de esfuerzo.",
+    "improvement_action": "Agregar fechas y horas reales.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.3.2",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Se registraban tres defectos de código cerrados, pero no los de configuración ni el conteo de 80 ítems.",
+    "improvement_action": "Registrar cada defecto con su corrección y verificación.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El reporte de avance y el informe de pruebas registran cada defecto con su estado antes y después; esta corrección cierra el ciclo.",
+    "improvement_action": "",
+    "evidence": [
+     "evidencias/reporte_avance.md",
+     "docs/informe_pruebas.md"
+    ]
+   }
+  },
+  {
+   "code": "GP.3.3",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Hay acciones correctivas, pero no se aprueban ni se registran como cambios.",
+    "improvement_action": "Vincular cada acción a una solicitud de cambio.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.4.1",
+   "responsible": "CL – Cliente (docente)",
+   "before": {
+    "value": "NC",
+    "observation": "El acta de aceptación solo existe como plantilla.",
+    "improvement_action": "Firmar el acta de aceptación en la defensa.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "GP.4.2",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "El repositorio publicado no reflejaba el producto: faltaba src/data y los PDF tenían textos «pendiente».",
+    "improvement_action": "Publicar el producto completo con los PDF regenerados.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Código completo y PDF regenerados listos para el commit final; falta etiquetar la versión de entrega.",
+    "improvement_action": "Crear la etiqueta v1.0 después del último push.",
+    "evidence": []
+   }
+  },
+  {
+   "code": "IS.1.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "No hay evidencia de revisión del plan con el equipo al iniciar la implementación.",
+    "improvement_action": "Registrar la revisión en un acta.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.1.2",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "package.json exigía Node >=24.15 <25 (el equipo usa 22.16: EBADENGINE) y faltaba src/data: la aplicación no arrancaba desde un clon.",
+    "improvement_action": "Ajustar engines y versionar src/data.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "engines >=22.13; con Node 22.16 en un directorio limpio se ejecutaron npm ci, db:migrate, seed:demo y start; /health responde ok.",
+    "improvement_action": "",
+    "evidence": [
+     "package.json",
+     "README.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.2.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "El rol AN está definido sin integrante asignado.",
+    "improvement_action": "Asignar el rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.2.2",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "C",
+    "observation": "docs/01_matriz_trazabilidad.md especifica RF-01 a RF-15 y RNF-01 a RNF-07.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/01_matriz_trazabilidad.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.2.3",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "P",
+    "observation": "La matriz relaciona requisitos con módulos y pruebas; no hay revisión entre pares registrada.",
+    "improvement_action": "Registrar la revisión de requisitos.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.2.4",
+   "responsible": "CL – Cliente (docente)",
+   "before": {
+    "value": "NC",
+    "observation": "validacion_requisitos.md no registra revisor ni resultado.",
+    "improvement_action": "Validar con el docente en la demostración.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.2.5",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "C",
+    "observation": "docs/manual_usuario.md contiene el borrador del manual de usuario.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/manual_usuario.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.2.6",
+   "responsible": "ET – Equipo de trabajo",
+   "before": {
+    "value": "P",
+    "observation": "Borrador sin verificación registrada; describía la cobertura del Básico como «pendiente».",
+    "improvement_action": "Verificar el manual con otro integrante.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Manual actualizado a 67 tareas sin textos pendientes; sigue sin verificación registrada.",
+    "improvement_action": "Un integrante sigue el manual y registra observaciones.",
+    "evidence": [
+     "docs/manual_usuario.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.2.7",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "C",
+    "observation": "Los requisitos están versionados en el repositorio.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/01_matriz_trazabilidad.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "El rol DIS está definido sin integrante asignado.",
+    "improvement_action": "Asignar el rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.2",
+   "responsible": "DIS – Diseñador",
+   "before": {
+    "value": "C",
+    "observation": "El diseño cubre M1–M7 según la matriz de trazabilidad.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/01_matriz_trazabilidad.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.3",
+   "responsible": "DIS – Diseñador",
+   "before": {
+    "value": "P",
+    "observation": "Arquitectura y modelo de datos documentados en docs/diagramas, pero el código de la capa de datos no estaba en el repositorio.",
+    "improvement_action": "Reconstruir la capa de datos conforme al modelo.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "src/data implementa el esquema: 20 tablas y 27 triggers de integridad, conforme al modelo de datos y a las reglas de historial.",
+    "improvement_action": "",
+    "evidence": [
+     "src/data/migrate.mjs",
+     "docs/diagramas/modelo_datos.mmd"
+    ]
+   }
+  },
+  {
+   "code": "IS.3.4",
+   "responsible": "ET – Equipo de trabajo",
+   "before": {
+    "value": "P",
+    "observation": "Revisión de código con cuatro hallazgos registrada; sin revisión formal del diseño.",
+    "improvement_action": "Registrar la revisión del diseño.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.5",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "C",
+    "observation": "tests/ define 33 casos de integración y 2 recorridos E2E.",
+    "improvement_action": "",
+    "evidence": [
+     "tests/helpers.mjs"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.6",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "P",
+    "observation": "Dos casos dependían de la posición del ítem (items[3], items[4]) y fallaban al cambiar el catálogo.",
+    "improvement_action": "Seleccionar los ítems por código.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Las pruebas seleccionan los ítems por código (GP.2.5 y GP.3.1); 33/33 aprobadas.",
+    "improvement_action": "",
+    "evidence": [
+     "tests/evidence-reports.test.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.3.7",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "C",
+    "observation": "La matriz relaciona cada RF con su archivo de prueba.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/01_matriz_trazabilidad.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.3.8",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "El diseño de datos no estaba bajo control de versiones.",
+    "improvement_action": "Versionar el esquema.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El esquema está versionado como migración 1 en src/data/migrate.mjs.",
+    "improvement_action": "",
+    "evidence": [
+     "src/data/migrate.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.4.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "El rol PR está definido sin integrantes asignados.",
+    "improvement_action": "Asignar el rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.4.2",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "C",
+    "observation": "El código separa http, services, repositories y data según la arquitectura.",
+    "improvement_action": "",
+    "evidence": [
+     "src/app.mjs"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.4.3",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "P",
+    "observation": "Componentes construidos, excepto la capa de datos ausente del repositorio.",
+    "improvement_action": "Reconstruir src/data.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Todos los componentes están en el repositorio; la capa de datos se reconstruyó a partir de las consultas del código.",
+    "improvement_action": "",
+    "evidence": [
+     "src/data/database.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.4.4",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "NC",
+    "observation": "Desde un clon, npm test: 0 de 33 (los 6 archivos fallan con ERR_MODULE_NOT_FOUND src/data/database.mjs).",
+    "improvement_action": "Reconstruir src/data y repetir la suite.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "npm test: 33 de 33 aprobadas, 0 fallos.",
+    "improvement_action": "",
+    "evidence": [
+     "tests/evaluations.test.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.4.5",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "P",
+    "observation": "Los defectos de código se corrigieron con prueba previa; los de configuración no se habían detectado.",
+    "improvement_action": "Revisar configuración e instalación.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Seis defectos corregidos con evidencia antes/después en el informe de pruebas.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/informe_pruebas.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.4.6",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "P",
+    "observation": "La matriz vincula requisitos con módulos, no con archivos de código.",
+    "improvement_action": "Añadir la columna de archivos.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.4.7",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "src/data quedó fuera de Git por la regla data/ de .gitignore.",
+    "improvement_action": "Corregir la regla.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": ".gitignore usa /data/; src/data aparece como archivo versionable.",
+    "improvement_action": "",
+    "evidence": [
+     ".gitignore"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Responsable de integración sin nombre.",
+    "improvement_action": "Asignar el rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.5.2",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "C",
+    "observation": "playwright.config.mjs y tests/ui.spec.mjs preparan los recorridos en navegador.",
+    "improvement_action": "",
+    "evidence": [
+     "playwright.config.mjs"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.5.3",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "La aplicación no arrancaba desde el repositorio (faltaba src/data).",
+    "improvement_action": "Integrar la capa de datos.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El servidor arranca; biblioteca, lista de 67 tareas y tablero responden con la demo.",
+    "improvement_action": "",
+    "evidence": [
+     "src/server.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.4",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "NC",
+    "observation": "Los recorridos E2E no se podían ejecutar desde el repositorio (0 de 2).",
+    "improvement_action": "Repetir tras integrar src/data.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "npm run test:e2e: 2 de 2 aprobados (Edge, headless).",
+    "improvement_action": "",
+    "evidence": [
+     "tests/ui.spec.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.5",
+   "responsible": "PR – Programador",
+   "before": {
+    "value": "P",
+    "observation": "Solo había pruebas de regresión para los defectos de código.",
+    "improvement_action": "Repetir la suite completa tras cada corrección.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Tras cada corrección se repitió la suite completa: 33/33 y 2/2.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/informe_pruebas.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.6",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "P",
+    "observation": "La matriz declaraba «13 mínimos + 67 entradas secundarias provisionales» (80 ítems).",
+    "improvement_action": "Actualizar la trazabilidad a 67 tareas.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "La matriz y el informe declaran 67 tareas con los 13 mínimos integrados.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/01_matriz_trazabilidad.md",
+     "seed/basic-task-index.json"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.7",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "P",
+    "observation": "manual_tecnico.md exigía Node.js 24.15 o posterior de la rama 24.",
+    "improvement_action": "Ajustar al entorno real.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El manual técnico indica Node.js 22.13 o superior (probado con 22.16 y 24.15).",
+    "improvement_action": "",
+    "evidence": [
+     "docs/manual_tecnico.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.8",
+   "responsible": "ET – Equipo de trabajo",
+   "before": {
+    "value": "NC",
+    "observation": "La guía de operación no se podía seguir desde el repositorio.",
+    "improvement_action": "Seguir el manual en un directorio limpio.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Se siguió el manual con un directorio de datos limpio: migración, carga de la demo y arranque correctos.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/manual_tecnico.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.9",
+   "responsible": "AN – Analista",
+   "before": {
+    "value": "P",
+    "observation": "El manual de usuario describía la cobertura del Básico como «pendiente».",
+    "improvement_action": "Actualizar el manual.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "El manual describe las 67 tareas y el uso de la lista sin textos pendientes.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/manual_usuario.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.5.10",
+   "responsible": "ET – Equipo de trabajo",
+   "before": {
+    "value": "NC",
+    "observation": "No hay verificación del manual por un usuario.",
+    "improvement_action": "Un usuario nuevo sigue el manual y registra observaciones.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.5.11",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "La configuración del producto en GitHub estaba incompleta.",
+    "improvement_action": "Completar la configuración.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Configuración completa en el árbol de trabajo; falta commit y etiqueta de versión.",
+    "improvement_action": "Commit, push y etiqueta v1.0.",
+    "evidence": []
+   }
+  },
+  {
+   "code": "IS.6.1",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "P",
+    "observation": "Responsable de la entrega sin nombre.",
+    "improvement_action": "Asignar el rol.",
+    "evidence": []
+   },
+   "after": null
+  },
+  {
+   "code": "IS.6.2",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "NC",
+    "observation": "La configuración del repositorio no se había revisado antes de entregar.",
+    "improvement_action": "Revisar la configuración.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "La revisión del 13-dic-2026 detectó src/data excluido, engines incompatible y archivos del proceso de redacción; todos corregidos.",
+    "improvement_action": "",
+    "evidence": [
+     "evidencias/reporte_avance.md"
+    ]
+   }
+  },
+  {
+   "code": "IS.6.3",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "C",
+    "observation": "manual_tecnico.md describe instalación, respaldo y restauración.",
+    "improvement_action": "",
+    "evidence": [
+     "docs/manual_tecnico.md"
+    ]
+   },
+   "after": null
+  },
+  {
+   "code": "IS.6.4",
+   "responsible": "ET – Equipo de trabajo",
+   "before": {
+    "value": "NC",
+    "observation": "Los procedimientos de mantenimiento no eran ejecutables desde el repositorio.",
+    "improvement_action": "Verificar respaldo y restauración.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Respaldo y restauración verificados por prueba automatizada; sin verificación manual registrada.",
+    "improvement_action": "Registrar una ejecución manual.",
+    "evidence": [
+     "tests/persistence-backup.test.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.6.5",
+   "responsible": "LT – Líder técnico",
+   "before": {
+    "value": "P",
+    "observation": "Documentación versionada, pero los scripts de mantenimiento dependían de src/data ausente.",
+    "improvement_action": "Versionar src/data.",
+    "evidence": []
+   },
+   "after": {
+    "value": "C",
+    "observation": "Scripts de mantenimiento y su capa de datos versionados juntos.",
+    "improvement_action": "",
+    "evidence": [
+     "scripts/backup.mjs"
+    ]
+   }
+  },
+  {
+   "code": "IS.6.6",
+   "responsible": "GP – Gestor del proyecto",
+   "before": {
+    "value": "NC",
+    "observation": "La configuración de software publicada estaba incompleta.",
+    "improvement_action": "Entregar la configuración completa.",
+    "evidence": []
+   },
+   "after": {
+    "value": "P",
+    "observation": "Configuración, manual de usuario y documento de mantenimiento listos; falta el acta de entrega firmada.",
+    "improvement_action": "Firmar el acta de aceptación.",
+    "evidence": [
+     "docs/manual_usuario.md",
+     "docs/manual_tecnico.md"
+    ]
+   }
+  }
+ ]
+}

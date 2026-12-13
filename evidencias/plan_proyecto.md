@@ -18,7 +18,7 @@ Las estimaciones se recalibran en cada reporte de avance comparando lo planifica
 
 ## Recursos y responsabilidades
 
-Equipo de tres integrantes (roles en asignacion_roles.md), computadoras con Node.js 24, navegador, Git y repositorio en GitHub.
+Equipo de tres integrantes (roles en asignacion_roles.md), computadoras con Node.js 22.13 o superior, navegador, Git y repositorio en GitHub.
 
 ## Calidad y versiones
 

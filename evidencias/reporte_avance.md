@@ -24,8 +24,12 @@
 | Una petición tardía podía recrear una sesión ya cerrada | Registro de sesiones revocadas y prueba de regresión | Cerrado |
 | El tablero mezclaba normas de distintas familias | Filtrar por familia antes del cálculo y prueba de regresión | Cerrado |
 | Los 13 ítems mínimos se contaban además de sus tareas equivalentes (80 ítems en lugar de 67), lo que distorsionaba el porcentaje | Integrar cada mínimo en su tarea GP/IS y registrar la correspondencia en basic-task-index.json | Cerrado |
+| El repositorio no contenía src/data (regla data/ de .gitignore): desde un clon, 0 de 33 pruebas | Corregir la regla a /data/, reconstruir y versionar la capa de datos | Cerrado: 33/33 y 2/2 |
+| package.json exigía Node.js 24 y el equipo usa 22.16 (EBADENGINE) | Requisito >=22.13; README y manual técnico actualizados | Cerrado |
+| Dos pruebas seleccionaban ítems por posición y fallaron al cambiar el catálogo | Selección por código de ítem | Cerrado |
+| La lista sintética de 300 ítems supera 2 s con cinco sesiones (Node.js 22.16) | Dividir la lista por proceso o cargar formularios bajo demanda | Abierto |
 | [otro problema del equipo] | [acción] | [estado] |
 
 ## Próximas actividades
 
-Integración final, evaluación del propio proyecto con el sistema, manuales, presentación y acta de aceptación.
+Atender las nueve respuestas NC de la autoevaluación (evaluación #4: actas, aprobación del plan, solicitudes de cambio, validación de requisitos y aceptación), corregir el defecto de rendimiento abierto, presentación y acta de aceptación.

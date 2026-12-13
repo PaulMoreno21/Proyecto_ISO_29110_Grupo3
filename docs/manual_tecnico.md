@@ -2,7 +2,7 @@
 
 ## Requisitos y estructura
 
-Utilizar Node.js 24.15.0 o posterior de la rama 24, npm y almacenamiento local con al menos 5 GiB para la demostración. La solución usa SQLite integrado en node:sqlite y un solo proceso escritor. No requiere instalar PostgreSQL, MySQL ni un contenedor separado para SQLite.
+Utilizar Node.js 22.13 o superior (probado con 22.16 y 24.15), npm y almacenamiento local con al menos 5 GiB para la demostración. La solución usa SQLite integrado en node:sqlite y un solo proceso escritor. No requiere instalar PostgreSQL, MySQL ni un contenedor separado para SQLite.
 
 El código fuente está en src; el contenido de inserción en seed; las pruebas en tests; los comandos en scripts; los editables en docs y evidencias; los productos compartibles en entregables. Datos privados y .env quedan excluidos de Git. Mantener package-lock.json y utilizar npm ci para reproducibilidad.
 

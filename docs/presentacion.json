@@ -1,154 +1,154 @@
 {
-  "schemaVersion": 1,
-  "title": "ISO-Guía 29110",
-  "team": [
-    "[Nombre 1]",
-    "[Nombre 2]",
-    "[Nombre 3]"
-  ],
-  "slides": [
-    {
-      "id": "s1",
-      "title": "ISO-Guía 29110",
-      "bullets": [
-        "Biblioteca, autoevaluación y evidencia trazable",
-        "Aseguramiento de la Calidad del Software · ESPE",
-        "Equipo: [Nombre 1], [Nombre 2], [Nombre 3]"
-      ],
-      "image": null,
-      "speaker": 1,
-      "seconds": 35,
-      "notes": "Presentar al equipo y el objetivo del sistema."
-    },
-    {
-      "id": "s2",
-      "title": "Del documento a la práctica",
-      "bullets": [
-        "14 partes de la familia en una biblioteca",
-        "Cuatro perfiles de software y guías relacionadas",
-        "Ámbitos independientes para reutilizar el sistema"
-      ],
-      "image": "docs/capturas/biblioteca.png",
-      "speaker": 1,
-      "seconds": 45,
-      "notes": "Explicar la necesidad y el alcance: 14 partes, perfiles y guías."
-    },
-    {
-      "id": "s3",
-      "title": "Una estructura que conserva contexto",
-      "bullets": [
-        "Express/EJS: presentación",
-        "Servicios: reglas, permisos e indicadores",
-        "SQLite y archivos: datos e historia"
-      ],
-      "image": "docs/diagramas/arquitectura.png",
-      "speaker": 1,
-      "seconds": 55,
-      "notes": "Mostrar capas; explicar por qué SQLite no requiere otro contenedor."
-    },
-    {
-      "id": "s4",
-      "title": "Buscar, comprender y acceder",
-      "bullets": [
-        "Biblioteca con filtros e índice",
-        "Mapa navegable y fichas propias",
-        "Enlaces oficiales con condiciones de acceso"
-      ],
-      "image": "docs/capturas/ficha.png",
-      "speaker": 2,
-      "seconds": 50,
-      "notes": "Abrir biblioteca, buscar Básico y mostrar ficha/documento externo. No descargar norma protegida."
-    },
-    {
-      "id": "s5",
-      "title": "Evaluar con evidencia",
-      "bullets": [
-        "C, P, NC y NA con responsable y fecha",
-        "Archivo o enlace por respuesta",
-        "Conflictos controlados y permisos por ámbito"
-      ],
-      "image": "docs/capturas/evaluacion.png",
-      "speaker": 2,
-      "seconds": 75,
-      "notes": "Demostrar guardado, NA justificado y adjunto de evidencia."
-    },
-    {
-      "id": "s6",
-      "title": "Indicadores que se pueden explicar",
-      "bullets": [
-        "100 × (C + 0,5 × P) / (T − NA)",
-        "Clasificación antes de redondear",
-        "Cobertura y evidencia separadas del porcentaje"
-      ],
-      "image": "docs/capturas/tablero.png",
-      "speaker": 2,
-      "seconds": 65,
-      "notes": "Explicar cero con respuestas, todos NA, intervalos y brechas."
-    },
-    {
-      "id": "s7",
-      "title": "Historial y exportación",
-      "bullets": [
-        "Cerrar conserva una evaluación inmutable",
-        "Corregir crea un borrador vinculado",
-        "PDF/CSV conservan el contexto de emisión"
-      ],
-      "image": "docs/capturas/historial.png",
-      "speaker": 3,
-      "seconds": 65,
-      "notes": "Abrir historial, explicar copia y exportar ejemplo por función real."
-    },
-    {
-      "id": "s8",
-      "title": "Calidad técnica comprobada",
-      "bullets": [
-        "Pruebas de cálculo, permisos y persistencia",
-        "Regresiones de sesiones, cargas e historia",
-        "Recorridos reales y ensayo de rendimiento local"
-      ],
-      "image": null,
-      "speaker": 3,
-      "seconds": 55,
-      "notes": "Mostrar el informe de pruebas: 33 pruebas, defectos detectados y corregidos, tiempos de carga."
-    },
-    {
-      "id": "s9",
-      "title": "Gestión con el Perfil Básico",
-      "bullets": [
-        "Enunciado, plan, roles, cronograma y riesgos",
-        "Actas, solicitudes de cambio y acta de aceptación",
-        "Uso de IA declarado en el informe"
-      ],
-      "image": null,
-      "speaker": 3,
-      "seconds": 50,
-      "notes": "Mostrar la carpeta de evidencias GP/IS del propio proyecto."
-    },
-    {
-      "id": "s10",
-      "title": "Conclusiones y trabajo futuro",
-      "bullets": [
-        "M1 a M7 implementados y probados",
-        "Cálculo según la fórmula y estados de la guía",
-        "Futuro: despliegue institucional y más normas"
-      ],
-      "image": null,
-      "speaker": 3,
-      "seconds": 45,
-      "notes": "Cerrar con los resultados y las mejoras propuestas."
-    },
-    {
-      "id": "s11",
-      "title": "Preguntas y cierre",
-      "bullets": [
-        "¿Qué se evaluó y con qué edición?",
-        "¿Qué evidencia respalda cada respuesta?",
-        "¿Qué queda por mejorar y quién lo realizará?"
-      ],
-      "image": null,
-      "speaker": 1,
-      "seconds": 60,
-      "notes": "Reservar tiempo para preguntas y mostrar inventario de archivos si se solicita."
-    }
-  ]
+ "schemaVersion": 1,
+ "title": "ISO-Guía 29110",
+ "team": [
+  "[Nombre 1]",
+  "[Nombre 2]",
+  "[Nombre 3]"
+ ],
+ "slides": [
+  {
+   "id": "s1",
+   "title": "ISO-Guía 29110",
+   "bullets": [
+    "Biblioteca, autoevaluación y evidencia trazable",
+    "Aseguramiento de la Calidad del Software · ESPE",
+    "Equipo: [Nombre 1], [Nombre 2], [Nombre 3]"
+   ],
+   "image": null,
+   "speaker": 1,
+   "seconds": 35,
+   "notes": "Presentar al equipo y el objetivo del sistema."
+  },
+  {
+   "id": "s2",
+   "title": "Del documento a la práctica",
+   "bullets": [
+    "14 partes de la familia en una biblioteca",
+    "Cuatro perfiles de software y guías relacionadas",
+    "Ámbitos independientes para reutilizar el sistema"
+   ],
+   "image": "docs/capturas/biblioteca.png",
+   "speaker": 1,
+   "seconds": 45,
+   "notes": "Explicar la necesidad y el alcance: 14 partes, perfiles y guías."
+  },
+  {
+   "id": "s3",
+   "title": "Una estructura que conserva contexto",
+   "bullets": [
+    "Express/EJS: presentación",
+    "Servicios: reglas, permisos e indicadores",
+    "SQLite y archivos: datos e historia"
+   ],
+   "image": "docs/diagramas/arquitectura.png",
+   "speaker": 1,
+   "seconds": 55,
+   "notes": "Mostrar capas; explicar por qué SQLite no requiere otro contenedor."
+  },
+  {
+   "id": "s4",
+   "title": "Buscar, comprender y acceder",
+   "bullets": [
+    "Biblioteca con filtros e índice",
+    "Mapa navegable y fichas propias",
+    "Enlaces oficiales con condiciones de acceso"
+   ],
+   "image": "docs/capturas/ficha.png",
+   "speaker": 2,
+   "seconds": 50,
+   "notes": "Abrir biblioteca, buscar Básico y mostrar ficha/documento externo. No descargar norma protegida."
+  },
+  {
+   "id": "s5",
+   "title": "Evaluar con evidencia",
+   "bullets": [
+    "C, P, NC y NA con responsable y fecha",
+    "Archivo o enlace por respuesta",
+    "Conflictos controlados y permisos por ámbito"
+   ],
+   "image": "docs/capturas/evaluacion.png",
+   "speaker": 2,
+   "seconds": 75,
+   "notes": "Demostrar guardado, NA justificado y adjunto de evidencia."
+  },
+  {
+   "id": "s6",
+   "title": "Indicadores que se pueden explicar",
+   "bullets": [
+    "100 × (C + 0,5 × P) / (T − NA)",
+    "Clasificación antes de redondear",
+    "Cobertura y evidencia separadas del porcentaje"
+   ],
+   "image": "docs/capturas/tablero.png",
+   "speaker": 2,
+   "seconds": 65,
+   "notes": "Explicar cero con respuestas, todos NA, intervalos y brechas."
+  },
+  {
+   "id": "s7",
+   "title": "Historial y exportación",
+   "bullets": [
+    "Cerrar conserva una evaluación inmutable",
+    "Corregir crea un borrador vinculado",
+    "PDF/CSV conservan el contexto de emisión"
+   ],
+   "image": "docs/capturas/historial.png",
+   "speaker": 3,
+   "seconds": 65,
+   "notes": "Abrir historial, explicar copia y exportar ejemplo por función real."
+  },
+  {
+   "id": "s8",
+   "title": "Calidad técnica comprobada",
+   "bullets": [
+    "Desde un clon: 0/33 → 33/33 pruebas y 0/2 → 2/2 recorridos",
+    "Cobertura de ramas 76 % (cálculo 100 %); 0 vulnerabilidades",
+    "RNF-04: lista de 67 ítems ≤ 1,1 s; lista de 300 ítems > 2 s (defecto abierto)"
+   ],
+   "image": null,
+   "speaker": 3,
+   "seconds": 55,
+   "notes": "Explicar que al repetir las pruebas desde un clon fallaban todas (faltaba src/data), cómo se corrigió y que la lista de 300 ítems aún supera 2 s en nuestro equipo."
+  },
+  {
+   "id": "s9",
+   "title": "Nos evaluamos con nuestro sistema",
+   "bullets": [
+    "Perfil Básico del proyecto: 41,04 % → 67,16 % (GP 36,5 → 50; IS 43,9 → 78)",
+    "5 defectos corregidos: src/data sin versionar, Node, 80 ítems, pruebas, textos",
+    "Pendiente: 9 NC de gestión (actas, aprobaciones y aceptación)"
+   ],
+   "image": "docs/capturas/ciclo_comparacion.png",
+   "speaker": 3,
+   "seconds": 50,
+   "notes": "Abrir en la aplicación Historial → Comparar de la evaluación #3 y la #4; mostrar una respuesta NC con su acción de mejora."
+  },
+  {
+   "id": "s10",
+   "title": "Conclusiones y trabajo futuro",
+   "bullets": [
+    "M1 a M7 implementados y probados",
+    "Cálculo según la fórmula y estados de la guía",
+    "Futuro: despliegue institucional y más normas"
+   ],
+   "image": null,
+   "speaker": 3,
+   "seconds": 45,
+   "notes": "Cerrar con los resultados y las mejoras propuestas."
+  },
+  {
+   "id": "s11",
+   "title": "Preguntas y cierre",
+   "bullets": [
+    "¿Qué se evaluó y con qué edición?",
+    "¿Qué evidencia respalda cada respuesta?",
+    "¿Qué queda por mejorar y quién lo realizará?"
+   ],
+   "image": null,
+   "speaker": 1,
+   "seconds": 60,
+   "notes": "Reservar tiempo para preguntas y mostrar inventario de archivos si se solicita."
+  }
+ ]
 }

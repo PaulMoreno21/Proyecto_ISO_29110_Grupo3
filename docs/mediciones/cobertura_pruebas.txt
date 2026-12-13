@@ -1,0 +1,56 @@
+start of coverage report
+-------------------------------------------------------------------------------
+file                           | line % | branch % | funcs % | uncovered lines
+-------------------------------------------------------------------------------
+scripts                        |        |          |         | 
+ bootstrap-admin.mjs           |  90.00 |    62.50 |   66.67 | 9
+ seed.mjs                      |  75.76 |    60.87 |   85.71 | 25-32
+src                            |        |          |         | 
+ app.mjs                       | 100.00 |    52.63 |   50.00 | 
+ config.mjs                    | 100.00 |    40.00 |  100.00 | 
+ data                          |        |          |         | 
+  database.mjs                 | 100.00 |    71.43 |  100.00 | 
+  installation-lock.mjs        | 100.00 |    61.11 |   83.33 | 
+  migrate.mjs                  | 100.00 |    60.00 |  100.00 | 
+ http                          |        |          |         | 
+  middleware.mjs               | 100.00 |    80.00 |   91.67 | 
+  routes                       |        |          |         | 
+   admin.mjs                   | 100.00 |    45.45 |   40.00 | 
+   auth.mjs                    | 100.00 |    68.75 |   90.91 | 
+   catalog.mjs                 | 100.00 |    60.00 |   50.00 | 
+   evaluations.mjs             | 100.00 |    78.57 |   87.50 | 
+   reports.mjs                 | 100.00 |    50.00 |  100.00 | 
+   scopes.mjs                  | 100.00 |    60.00 |   33.33 | 
+  session-store.mjs            | 100.00 |    78.57 |   63.64 | 
+  validation.mjs               | 100.00 |    67.74 |  100.00 | 
+ repositories                  |        |          |         | 
+  catalog.mjs                  | 100.00 |    76.47 |   83.33 | 
+  evaluations.mjs              | 100.00 |    90.00 |   66.67 | 
+  evidence.mjs                 | 100.00 |   100.00 |   50.00 | 
+  identity.mjs                 | 100.00 |    85.71 |   83.33 | 
+  operations.mjs               | 100.00 |   100.00 |  100.00 | 
+  reports.mjs                  | 100.00 |   100.00 |  100.00 | 
+ services                      |        |          |         | 
+  auth.mjs                     | 100.00 |    70.97 |   90.91 | 
+  backup.mjs                   | 100.00 |    63.64 |  100.00 | 
+  catalog.mjs                  |  90.00 |    82.00 |   70.00 | 17-19
+  compliance.mjs               | 100.00 |   100.00 |  100.00 | 
+  dashboard.mjs                | 100.00 |    33.33 |  100.00 | 
+  evaluations.mjs              | 100.00 |    88.46 |  100.00 | 
+  evidence.mjs                 | 100.00 |    67.74 |   85.71 | 
+  reports.mjs                  | 100.00 |    83.93 |  100.00 | 
+tests                          |        |          |         | 
+ access.test.mjs               | 100.00 |    89.47 |  100.00 | 
+ catalog.test.mjs              | 100.00 |   100.00 |  100.00 | 
+ compliance.test.mjs           | 100.00 |   100.00 |  100.00 | 
+ evaluations.test.mjs          | 100.00 |   100.00 |  100.00 | 
+ evidence-reports.test.mjs     | 100.00 |   100.00 |  100.00 | 
+ helpers.mjs                   | 100.00 |    96.00 |  100.00 | 
+ persistence-backup.test.mjs   | 100.00 |    88.89 |  100.00 | 
+-------------------------------------------------------------------------------
+all files                      |  98.66 |    76.27 |   87.04 | 
+tests 33
+pass 33
+fail 0
+duration_ms 17490.6186
+tests                          |        |          |         | 

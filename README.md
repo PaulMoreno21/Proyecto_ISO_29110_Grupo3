@@ -16,7 +16,7 @@ Aplicación web que funciona como biblioteca digital de la familia ISO/IEC 29110
 
 ## Instalación rápida
 
-Requisitos: Node.js 24 y npm.
+Requisitos: Node.js 22.13 o superior (probado con 22.16 y 24.15) y npm.
 
 ```powershell
 npm ci --ignore-scripts
@@ -45,6 +45,8 @@ Abrir **http://localhost:3000**.
 | docente@iso-guia.local | Administrador | Demo-segura-29110! |
 | evaluador@iso-guia.local | Evaluador | Demo-segura-29110! |
 | consultor@iso-guia.local | Consultor | Demo-segura-29110! |
+
+Además de dos ámbitos ficticios, `seed:demo` carga la autoevaluación del propio proyecto del Grupo 3 frente al Perfil Básico: la evaluación #3 (antes, cerrada, 41,04 %) y su corrección #4 (después, 67,16 %). Se comparan en **Organizaciones y proyectos → Historial → Comparar**. El detalle está en la sección «Autoevaluación del propio proyecto» de [docs/informe_tecnico.md](docs/informe_tecnico.md).
 
 Para una instalación limpia sin datos de demostración, usar `npm run seed:catalog` y `npm run admin:create -- --name "Administrador" --email "admin@ejemplo.org"` en lugar de `seed:demo`. El procedimiento completo (Docker Compose, variables de entorno, respaldo y restauración) está en [docs/manual_tecnico.md](docs/manual_tecnico.md).
 

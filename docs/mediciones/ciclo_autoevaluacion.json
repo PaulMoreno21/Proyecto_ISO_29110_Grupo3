@@ -1,0 +1,46 @@
+[
+  {
+    "file": "docs/capturas/ciclo_antes.png",
+    "route": "/evaluations/3",
+    "at": "2026-12-13T23:28:25.844Z"
+  },
+  {
+    "file": "docs/capturas/ciclo_despues.png",
+    "route": "/evaluations/4",
+    "at": "2026-12-13T23:28:26.141Z"
+  },
+  {
+    "file": "docs/capturas/ciclo_comparacion.png",
+    "route": "/scopes/3/compare?left=3&right=4",
+    "at": "2026-12-13T23:28:26.267Z"
+  },
+  {
+    "file": "docs/capturas/ciclo_tablero.png",
+    "route": "/scopes/3/dashboard",
+    "at": "2026-12-13T23:28:26.376Z"
+  },
+  {
+    "file": "entregables/autoevaluacion_antes.pdf",
+    "evaluationId": 3,
+    "reportId": 1,
+    "payloadSha256": "5fb3e7f6751e65cbd6f86b3d2dc01b4e6b0e3c6bbe2e7c21d6e7fa4024fe1ff1"
+  },
+  {
+    "file": "entregables/autoevaluacion_antes.csv",
+    "evaluationId": 3,
+    "reportId": 2,
+    "payloadSha256": "dae600245093472b2d716b55d6291576ad363311820cf2f76bd09dcd3e5f4ed4"
+  },
+  {
+    "file": "entregables/autoevaluacion_despues.pdf",
+    "evaluationId": 4,
+    "reportId": 3,
+    "payloadSha256": "b05142067d2f14bbf45ff706f8721b3866ccff4d2c16d6e47e6f3b85a5f7166b"
+  },
+  {
+    "file": "entregables/autoevaluacion_despues.csv",
+    "evaluationId": 4,
+    "reportId": 4,
+    "payloadSha256": "8595acb246df533a2efaea54aa10e82f8e4f00bcbcb6e2fe29ae233db6214bb0"
+  }
+]

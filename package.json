@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Biblioteca y autoevaluación de ISO/IEC 29110 para organizaciones y proyectos",
   "engines": {
-    "node": ">=24.15.0 <25"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "start": "node src/server.mjs",
