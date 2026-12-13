@@ -1,10 +1,22 @@
 # ISO-Guía 29110
 
-Aplicación web de biblioteca y autoevaluación para organizaciones y proyectos independientes. Implementa M1–M7 con Express/EJS, Node.js 24 y SQLite integrado: no requiere un servidor SQLite separado. El catálogo se amplía desde administración, sin recompilar ni cambiar código.
+Aplicación web que funciona como biblioteca digital de la familia ISO/IEC 29110 y como herramienta de autoevaluación para entidades muy pequeñas (VSE). Proyecto final del Parcial 2 de Aseguramiento de la Calidad del Software, ESPE.
 
-## Inicio local reproducible
+| Módulo | Qué hace |
+| --- | --- |
+| M1 Biblioteca | Índice de las 14 partes agrupadas por tipo, buscador por palabra clave y mapa navegable de la familia |
+| M2 Ficha | Código, edición, propósito, introducción propia, audiencia, perfiles y normas vinculadas |
+| M3 Acceso | Botón «Descargar o consultar norma» con enlace oficial y tipo de acceso (gratuito, de pago o institucional) |
+| M4 Lista de verificación | Cumple / Parcial / No cumple / No aplica, con responsable, fecha, observación, acción de mejora y evidencias |
+| M5 Tablero | Porcentaje de cumplimiento, estado de aplicación, gráficos y brechas por norma y por proceso |
+| M6 Reportes | Exportación a PDF y CSV con fecha y responsable |
+| M7 Administración | CRUD de familias, normas, apartados, ítems, usuarios y ámbitos; roles administrador, evaluador y consultor |
 
-Requisitos: Node.js **24.15.0** o posterior de la rama 24, npm y al menos 5 GiB disponibles para datos y operación de demostración. En PowerShell:
+**Tecnología:** Node.js, Express, plantillas EJS y SQLite integrado (`node:sqlite`). No requiere un servidor de base de datos aparte.
+
+## Instalación rápida
+
+Requisitos: Node.js 24 y npm.
 
 ```powershell
 npm ci --ignore-scripts
@@ -12,20 +24,7 @@ Copy-Item .env.example .env
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
-Copiar el valor generado a `SESSION_SECRET` en `.env`. Este archivo queda fuera de Git. Ajustar `APP_BASE_URL` si se cambia puerto/dominio; origen y CSRF se validan en el servidor. Las variables exportadas del proceso prevalecen sobre `.env` y las rutas relativas de configuración se resuelven desde la raíz del proyecto.
-
-```powershell
-npm run db:migrate
-npm run seed:catalog
-npm run admin:create -- --name "Administrador" --email "admin@example.org"
-npm start
-```
-
-El comando de administrador solicita contraseña oculta, de 12–128 caracteres. Solo funciona si no existe administrador activo. Para automatización admite `BOOTSTRAP_ADMIN_PASSWORD`; no usar contraseñas en argumentos ni guardar secretos en archivos compartidos. Abrir **http://localhost:3000**. Los comandos de mantenimiento se ejecutan con la aplicación detenida.
-
-## Demostración y acceso docente
-
-En una instalación separada, definir explícitamente en `.env`:
+Pegar el valor generado en `SESSION_SECRET` dentro de `.env` y definir las contraseñas de las cuentas de demostración:
 
 ```dotenv
 DEMO_ADMIN_PASSWORD=Demo-segura-29110!
@@ -39,79 +38,71 @@ npm run seed:demo
 npm start
 ```
 
-| Cuenta de ejemplo | Rol | Ámbito |
+Abrir **http://localhost:3000**.
+
+| Usuario de prueba | Rol | Contraseña |
 | --- | --- | --- |
-| docente@iso-guia.local | Administrador | Todos |
-| evaluador@iso-guia.local | Evaluador | Dos ámbitos ficticios |
-| consultor@iso-guia.local | Consultor | Andina Software Demo |
+| docente@iso-guia.local | Administrador | Demo-segura-29110! |
+| evaluador@iso-guia.local | Evaluador | Demo-segura-29110! |
+| consultor@iso-guia.local | Consultor | Demo-segura-29110! |
 
-Contraseña de las tres cuentas con la configuración anterior: **Demo-segura-29110!**. Son credenciales públicas de demostración: no cargar este conjunto en una instalación con información real. La aplicación no crea estas cuentas al arrancar. Las contraseñas se guardan como hash scrypt con sal individual, nunca en texto claro en SQLite.
+Para una instalación limpia sin datos de demostración, usar `npm run seed:catalog` y `npm run admin:create -- --name "Administrador" --email "admin@ejemplo.org"` en lugar de `seed:demo`. El procedimiento completo (Docker Compose, variables de entorno, respaldo y restauración) está en [docs/manual_tecnico.md](docs/manual_tecnico.md).
 
-## Docker Compose
+## Guía de uso
 
-SQLite es un archivo dentro del volumen `iso_data`; el contenedor ejecuta Node.js. No se agrega un contenedor de base de datos.
+1. Iniciar sesión y seleccionar una organización o proyecto en **Organizaciones y proyectos**.
+2. Buscar una norma en **Biblioteca** o **Mapa** y abrir su ficha.
+3. Pulsar **Crear nueva evaluación** (o **Abrir última evaluación**) y marcar cada ítem como C, P, NC o NA. La respuesta se guarda al instante; NA exige justificación.
+4. Abrir el detalle del ítem para registrar observación, acción de mejora y evidencias (archivo PDF/PNG/JPEG/texto de hasta 10 MiB, o enlace).
+5. Consultar el **Tablero** y las brechas, exportar a PDF/CSV y cerrar la evaluación. Para registrar mejoras, **Crear corrección** genera una nueva versión vinculada y el **Historial** permite comparar ambas.
 
-```powershell
-docker compose build
-docker compose run --rm app npm run db:migrate
-docker compose run --rm app npm run seed:catalog
-docker compose run --rm app npm run admin:create -- --name "Administrador" --email "admin@example.org"
-docker compose up -d
-docker compose ps
+El manual completo con capturas está en [docs/manual_usuario.md](docs/manual_usuario.md).
+
+## Cálculo del estado de aplicación
+
+```
+Cumplimiento (%) = 100 × (C + 0,5 × P) / (T − NA)
 ```
 
-El bootstrap necesita terminal interactiva para contraseña. Puede utilizarse `docker compose run --rm -e BOOTSTRAP_ADMIN_PASSWORD app ...` cuando la variable ya esté exportada en la terminal. Para demo, pasar con `-e` las tres variables DEMO al comando `npm run seed:demo`. Compose utiliza `.env` para interpolación; no transmite variables que no figuren en environment o `-e`.
+| Rango | Estado |
+| --- | --- |
+| Sin ítems respondidos | No iniciado |
+| 1 % a 39 % | En inicio |
+| 40 % a 79 % | En progreso |
+| 80 % a 99 % | Casi conforme |
+| 100 % con evidencia en cada ítem C | Conforme |
 
-Antes de mantenimiento: `docker compose stop`. Para ejecutar backup sobre el volumen, montar también un destino fuera de `/app/data`, por ejemplo `docker compose run --rm -v "${PWD}/backups:/backups" app npm run backup -- --output /backups/ensayo-01`. La aplicación no admite dos escritores o dos réplicas sobre el mismo volumen. La configuración Compose fue validada; la construcción/arranque del contenedor permanece pendiente porque Docker Desktop no expone el motor Linux en el entorno de desarrollo. La imagen declarada es `node:24.15.0-bookworm-slim`; verificar su descarga al realizar el ensayo de contenedor.
+T incluye los ítems sin responder. Si todos los ítems son NA el estado es «No aplica»; si se alcanza 100 % pero falta evidencia en algún ítem C, el estado es «Pendiente de evidencias». La clasificación se hace con conteos enteros antes de redondear, para que un 79,996 % no aparezca como «Casi conforme».
 
-## Uso y reglas
-
-1. Abrir Organizaciones y proyectos y seleccionar un ámbito.
-2. Buscar una norma en Biblioteca o Mapa y abrir su ficha.
-3. Crear una evaluación o abrir la última. Elegir C, P, NC o NA guarda la respuesta con JavaScript; sin JavaScript usar Guardar. NA exige justificación. Responsable y fecha son obligatorios.
-4. Abrir el detalle para observación, acción y evidencias. Máximo cinco referencias por respuesta, 10 MiB por archivo. Se admiten PDF/PNG/JPEG/texto o enlaces HTTP/HTTPS, sin consultar remotamente estos últimos desde el servidor.
-5. Consultar tablero y brechas, exportar PDF/CSV, cerrar la evaluación y crear una corrección vinculada cuando proceda. Un cierre no se reabre ni modifica.
-
-Fórmula: `100 × (C + 0.5 × P) / (T − NA)`. T incluye ítems sin respuesta. Estados: Sin ítems, No iniciado, No aplica, En inicio [0,40), En progreso [40,80), Casi conforme [80,100), Conforme al 100 % con referencias para todos los C o Pendiente de evidencias si faltan. Se clasifica por conteos enteros antes de redondear. La existencia de evidencia no acredita su suficiencia ni certificación. El tablero suma conteos de la última evaluación de cada norma dentro de la familia y ámbito seleccionados.
-
-## Pruebas y generación
+## Pruebas
 
 ```powershell
-npm test
-npm run test:e2e
+npm test               # 33 pruebas unitarias y de integración
+npm run test:e2e       # recorridos en navegador (Playwright)
 npm run test:performance
-npm run verify:content
-npm run verify:links
-npm run export:example
-npm run capture
-npm run docs:build
-npm run check:artifacts
 ```
 
-Las pruebas unitarias/integración y E2E utilizan datos temporales. E2E/capturas/diagramas necesitan Chromium o `PLAYWRIGHT_EXECUTABLE_PATH`; se probó Brave en la ruta de `.env.example`. Si no hay navegador, instalarlo expresamente con `npx playwright install chromium`. `npm ci --ignore-scripts` no descarga navegadores. `capture` y `export:example` requieren el servidor demo activo y sus variables de contraseña. `docs:build` requiere fuentes Times New Roman autorizadas indicadas en `.env`; no se distribuyen fuentes de Windows. Los PDF y PPTX se generan desde los editables de `docs/`, y la exportación de ejemplo desde HTTP real.
+Las pruebas usan datos temporales y no modifican la base de la aplicación. Resultados y defectos corregidos: [docs/informe_pruebas.md](docs/informe_pruebas.md).
 
-## Recuperación y seguridad
+## Estructura del repositorio
 
-```powershell
-# Con npm start detenido:
-npm run backup -- --output ./backups/ensayo-01
-npm run restore -- --input ./backups/ensayo-01 --target ./data-restaurada
-```
+| Carpeta | Contenido |
+| --- | --- |
+| `src/views`, `src/public` | Capa de presentación (EJS, CSS, JavaScript del navegador) |
+| `src/http` | Rutas, validación, sesiones y seguridad |
+| `src/services` | Lógica de negocio: cálculo, evaluaciones, evidencias, reportes |
+| `src/repositories`, `src/data` | Acceso a datos y migraciones SQLite |
+| `seed` | Contenido editable de normas y listas (JSON) |
+| `tests` | Pruebas automatizadas |
+| `scripts` | Migración, carga, respaldo, generación de entregables |
+| `docs` | Informe técnico, manuales, informe de pruebas, diagramas y capturas |
+| `evidencias` | Productos de trabajo del Perfil Básico (GP/IS) del propio proyecto |
+| `entregables` | PDF, PPTX, CSV y ZIP para la entrega |
 
-Los destinos deben estar vacíos y fuera del origen; se verifican manifiesto, huellas e integridad SQLite. Para usar la restauración cambiar DATA_DIR. No copiar una base abierta junto a archivos de evidencia sin detener el servicio. Una marca `.installation.lock` abandonada no se borra automáticamente: seguir el manual técnico y comprobar que todo proceso local/contenedor está detenido. Nunca retirar el bloqueo de un proceso activo.
+## Derechos de autor
 
-Sesiones persistentes: 30 minutos de inactividad, límite absoluto de ocho horas, SID regenerado en login y tombstone de revocación para impedir guardados tardíos. Usar HTTPS, COOKIE_SECURE=true y TRUST_PROXY acorde con un proxy controlado en despliegue público. No exponer directamente datos o archivos de `.env`. Cuota predeterminada de evidencias: 2 GiB, reserva de disco: 1 GiB y dos cargas concurrentes. Archivos históricos no se purgan automáticamente.
+Las normas ISO/IEC están protegidas por derechos de autor. El sistema no almacena ni redistribuye sus documentos: cada ficha enlaza a la página oficial de ISO o a la fuente gratuita correspondiente, e indica el tipo de acceso. Las introducciones y los ítems de verificación son redacción propia del equipo, con cita de la fuente.
 
-## Entregables y límites conocidos
+## Uso de inteligencia artificial
 
-Consultar `docs/inventario_entrega.md` y `entregables/README.md`. La matriz `docs/01_matriz_trazabilidad.md` relaciona requisitos/rúbrica con código, pruebas y documentos. `docs/informe_pruebas.md` identifica verificaciones ejecutadas y pendientes.
-
-La carga inicial contiene 14 partes, cuatro perfiles de software y 145 ítems propios/de apoyo: trece mínimos del Básico, 67 entradas provisionales contrastadas con fuente universitaria secundaria y cinco por cada otra parte. **La cobertura exhaustiva de tareas de la edición Básico 2011 sigue pendiente de cotejo del texto íntegro autorizado.** `verify:content` lo informa y falla intencionalmente mientras falte esa verificación. No se presenta una muestra ni la edición 2025 como prueba de completitud de 2011. No se redistribuyen normas protegidas. Las URLs y condiciones se registran con sus límites de comprobación.
-
-El equipo debe completar identidades, roles efectivos, fechas Moodle, participación auténtica en Git, validaciones de cliente, reuniones/firmas reales, prueba en otra máquina y exposición. Los registros que requieren participación son plantillas. No se ha publicado un repositorio remoto ni un despliegue público.
-
-## Organización y mantenimiento
-
-`src/views` y `src/public`: presentación; `src/http`: rutas, validación y seguridad; `src/services`: reglas; `src/repositories` y `src/data`: consultas, migración y SQLite. `seed`: contenido editable; `tests`: pruebas; `scripts`: operación y entregables; `docs` y `evidencias`: fuentes; `entregables`: PDF/PPTX/CSV/ZIP. Node 24.15.0 y npm 11.12.1 fueron utilizados en desarrollo. Versiones exactas y corrección de `image-size` se conservan en package.json/lock. `npm audit` consultado tras instalación: cero vulnerabilidades reportadas en esa consulta, sin constituir garantía permanente.
-
-IA utilizada para análisis, diseño EGM, implementación, pruebas, contenido propio y documentación. Revisiones independientes detectaron defectos corregidos; los humanos deben validar adecuación académica y contenido normativo. Detalle en `docs/declaracion_ia.md`.
+El equipo utilizó asistentes de IA en partes del análisis, la programación y la redacción. El detalle está en [docs/declaracion_ia.md](docs/declaracion_ia.md).

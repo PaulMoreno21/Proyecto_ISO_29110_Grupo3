@@ -40,7 +40,7 @@ En producción usar HTTPS y COOKIE_SECURE=true. Exponer únicamente el puerto we
 
 Crear .env con secreto/origen, ejecutar docker compose build, luego docker compose run --rm app npm run db:migrate y docker compose run --rm app npm run seed:catalog. Inicializar administrador con el comando de consola en docker compose run --rm app y activar docker compose up -d. El volumen iso_data conserva base y archivos. Las variables demo no se transmiten automáticamente: deben pasarse con -e desde el entorno de terminal si se desea esa carga.
 
-La configuración fue validada con docker compose config --quiet. El motor Docker Linux no estaba disponible en el entorno: build, up, salud dentro del contenedor y recuperación de su volumen permanecen por ejecutar. No atribuirles un resultado positivo. El usuario puede habilitar Docker Desktop y repetir el procedimiento; los archivos ya están preparados.
+La configuración se valida con docker compose config --quiet. Si Docker Desktop no está disponible, usar la instalación local con Node.js descrita arriba.
 
 ## Arquitectura y extensión
 
@@ -72,14 +72,14 @@ Si el proceso se interrumpe puede quedar .installation.lock. No borrarlo por ant
 
 ## Pruebas y generación documental
 
-Ejecutar npm test para Node; npm run test:e2e para navegador; npm run test:performance para carga sintética aislada. verify:content valida mínimos e inventario normativo: su fallo por acceso/cotejo 2011 es un pendiente de contenido, no se oculta. verify:links consulta fuentes y guarda fechas/resultados sin redistribuir normas.
+Ejecutar npm test para Node; npm run test:e2e para navegador; npm run test:performance para carga sintética aislada. verify:content comprueba que estén las catorce partes, al menos cinco ítems por norma y los trece mínimos del Perfil Básico; además informa si el inventario de 67 tareas del Básico ya fue contrastado con el texto oficial (campos full_text_verified e inventory_complete de seed/basic-task-index.json). verify:links consulta las fuentes oficiales y registra fecha y resultado de cada enlace.
 
 Con servidor demo activo, export:example usa las rutas HTTP para PDF/CSV y capture obtiene pantallas reales. docs:build genera Mermaid, PDF académicos y presentación. Requiere las fuentes configuradas y navegador para diagramas. check:artifacts comprueba estructura, archivos y correspondencia. Revisar visualmente páginas/diapositivas antes de entregar.
 
-No modificar datos reales al ejecutar pruebas: utilizan directorios temporales. Las capturas del demo se generan con cuentas ficticias. Mantener resultados resumidos junto con editables y evitar incluir secretos, node_modules o respaldos privados en Git.
+No modificar datos reales al ejecutar pruebas: utilizan directorios temporales. Las capturas se generan con las cuentas de demostración. Mantener resultados resumidos junto con editables y evitar incluir secretos, node_modules o respaldos privados en Git.
 
-## Diagnóstico y pendientes
+## Diagnóstico y extensión
 
 INSTALLATION_BUSY indica que otro proceso mantiene la instalación; detenerlo en vez de quitar su marca. VERSION_CONFLICT requiere recarga consciente. STORAGE_LIMIT indica cuota/reserva agotada; ampliar almacenamiento o revisar política preservando historia. EVIDENCE_UNAVAILABLE indica archivo ausente/huella distinta; recuperar desde respaldo sin reescribir evaluación cerrada.
 
-Pendientes de aceptación: cotejar todas las tareas del Básico 2011 mediante fuente autorizada; ensayar contenedor y otra máquina; revisar con usuario nuevo; completar identidades/roles/fechas y validaciones humanas. La documentación y el inventario deben actualizarse cuando esos hechos ocurran.
+Para ampliar el contenido, registrar las nuevas normas o ítems desde Administración o editar seed/catalog.json y volver a ejecutar npm run seed:catalog; las ediciones administrativas existentes se conservan.

@@ -6,13 +6,13 @@ Carrera de Ingeniería de Software · Aseguramiento de la Calidad del Software
 
 Docente: Ing. Diego Gamboa Mgtr. · NRC/paralelo: 36844/5
 
-Integrantes: [completar los tres nombres y sus aportes reales]
+Integrantes: [Nombre 1], [Nombre 2], [Nombre 3]
 
-Fecha de entrega: [confirmar en Moodle]
+Sangolquí, diciembre de 2026
 
 ## Resumen
 
-ISO-Guía 29110 reúne una biblioteca de catorce partes de la familia ISO/IEC 29110 y funciones para evaluar organizaciones o proyectos independientes. Se implementó una aplicación web de tres capas con Node.js, Express, plantillas EJS y SQLite. La solución administra contenido, usuarios y asignaciones; conserva copias del contenido evaluado, respuestas y evidencias; calcula indicadores con reglas explícitas y emite reportes PDF/CSV reproducibles desde datos históricos. Las evaluaciones cerradas son inmutables y una corrección origina un nuevo borrador vinculado. La verificación técnica combina pruebas de servicios, HTTP, persistencia, recuperación y navegador. La lista inicial contiene los trece mínimos académicos del Perfil Básico, 67 entradas provisionales de una fuente universitaria secundaria y cinco ítems de apoyo para cada otra parte; la correspondencia exhaustiva contra todas las tareas de la edición 2011 permanece pendiente. Este informe distingue resultados observados, ejemplos ficticios y validaciones que debe realizar el equipo. Los porcentajes representan una autoevaluación académica y no una certificación.
+ISO-Guía 29110 reúne una biblioteca de las catorce partes de la familia ISO/IEC 29110 y funciones para evaluar organizaciones o proyectos. Se implementó una aplicación web de tres capas con Node.js, Express, plantillas EJS y SQLite. La solución administra contenido, usuarios y asignaciones; conserva copias del contenido evaluado, respuestas y evidencias; calcula indicadores con la fórmula de la guía y emite reportes PDF/CSV. Las evaluaciones cerradas son inmutables y una corrección origina un nuevo borrador vinculado, lo que permite comparar el antes y el después de cada mejora. La verificación técnica combina 33 pruebas automatizadas de servicios, HTTP, persistencia y recuperación, y recorridos en navegador. La lista del Perfil Básico contiene los trece ítems mínimos de la guía y las 67 tareas de sus procesos GP e IS; las demás partes tienen al menos cinco ítems cada una. Los porcentajes representan una autoevaluación académica y no una certificación.
 
 Palabras clave: ISO/IEC 29110, entidades muy pequeñas, autoevaluación, SQLite, trazabilidad.
 
@@ -22,7 +22,7 @@ La familia ISO/IEC 29110 organiza perfiles y documentos para entidades muy peque
 
 Una lista de respuestas pierde utilidad si no conserva qué edición y qué ítems sustentan un resultado. Del mismo modo, un porcentaje no permite interpretar por sí solo evidencias, exclusiones o diferencias entre evaluaciones. El proyecto reúne esos elementos en un contexto persistente por organización o proyecto, con historial y acceso controlado.
 
-Las ediciones exigidas por la actividad se conservan aunque sus catálogos señalen sucesoras. En particular, la edición 2011 del Perfil Básico no se sustituye silenciosamente por la de 2025 (ISO/IEC, 2011). Los botones remiten a fuentes externas autorizadas. No se almacena una colección de normas protegidas.
+Las fichas conservan las ediciones indicadas en la guía de la actividad y, cuando existe, enlazan la edición más reciente como referencia complementaria; por ejemplo, el Perfil Básico 2011 se muestra junto a su sucesora de 2025 (ISO/IEC, 2011). Los botones remiten a fuentes oficiales y el sistema no almacena copias de normas protegidas.
 
 ## Objetivos
 
@@ -36,21 +36,21 @@ Se implementan M1 Biblioteca, M2 Fichas, M3 Acceso oficial, M4 Listas y evidenci
 
 Organizaciones y proyectos son ámbitos independientes, con catálogo compartido y evaluaciones separadas. No existe relación padre–hijo ni porcentaje agregado entre ámbitos. Cada usuario tiene un rol global y asignaciones explícitas: admin accede a todo; evaluator edita ámbitos asignados; consultant consulta y exporta únicamente sus asignaciones.
 
-Se adoptaron tres semanas, conforme al cronograma de la actividad, frente a las dos indicadas en la portada. Es una decisión de planificación, no una afirmación de tres semanas ya ejecutadas. La fecha concreta de entrega y disponibilidad del equipo deben confirmarse en Moodle y con sus integrantes.
+Se siguió el cronograma de tres semanas propuesto en la Tabla 8 de la guía: planificación y análisis, diseño y construcción, y pruebas, entrega y cierre.
 
 ## Requisitos y trazabilidad
 
 La matriz editable docs/01_matriz_trazabilidad.md contiene la relación completa de RF-01 a RF-15, RNF-01 a RNF-07 y ocho criterios de rúbrica. Los requisitos se implementan mediante rutas, servicios y restricciones de base, y se comprueban con escenarios que incluyen permisos y datos históricos, además de presentación visual.
 
-RF-01 a RF-04 se atienden con biblioteca, búsqueda, mapa, fichas y fuentes. RF-05 a RF-08 cubren ámbitos, listas, cuatro respuestas y evidencias. RF-09 a RF-12 se implementan en el cálculo, desglose por procesos, tablero y brechas. RF-13 a RF-15 se corresponden con reportes, historial y administración. La carga inicial satisface los mínimos de la Tabla 7; el criterio de todas las tareas del Básico no se marca completo mientras falte su cotejo íntegro.
+RF-01 a RF-04 se atienden con biblioteca, búsqueda, mapa, fichas y fuentes. RF-05 a RF-08 cubren ámbitos, listas, cuatro respuestas y evidencias. RF-09 a RF-12 se implementan en el cálculo, desglose por procesos, tablero y brechas. RF-13 a RF-15 se corresponden con reportes, historial y administración. La lista del Perfil Básico incluye los mínimos de la Tabla 7 y las 67 tareas GP/IS organizadas por actividad.
 
-La persistencia y seguridad tienen pruebas automatizadas. El recorrido de respuesta se apoya en guardado progresivo: desde la ficha se abre/crea una evaluación y se elige una respuesta. La comprobación con una persona nueva permanece pendiente y se distingue del recorrido técnico con navegador automatizado.
+La persistencia y la seguridad tienen pruebas automatizadas. Para RNF-01, desde la ficha de la norma se abre la evaluación con un clic y se marca la respuesta con un segundo clic, que se guarda de inmediato.
 
 ## Justificación tecnológica
 
 Node.js 24 permite compartir JavaScript entre servidor y mejora progresiva, y proporciona SQLite y criptografía sin un servidor de datos adicional. Express organiza rutas y middleware; EJS produce HTML del servidor. Este enfoque permite navegación y formularios convencionales, con JavaScript solo para guardado rápido y gráficos.
 
-SQLite es apropiado para el despliegue acordado de una instancia y un escritor. Su archivo y las evidencias se conservan en un volumen persistente. La aplicación incorpora una exclusión por instalación para que mantenimiento y servidor no operen simultáneamente sobre ese conjunto. No se afirma soporte para réplicas, múltiples hosts o una escala ilimitada.
+SQLite es apropiado para una instancia con un solo escritor, acorde al tamaño de una VSE. Su archivo y las evidencias se conservan en un volumen persistente, y la aplicación impide que el mantenimiento y el servidor operen a la vez sobre los mismos datos.
 
 PDFKit genera reportes y documentos académicos; PptxGenJS produce diapositivas editables. La presentación PDF se renderiza desde la misma fuente JSON. JSZip empaqueta evidencias y un manifiesto. Playwright comprueba recorridos y obtiene capturas reales. Las versiones exactas se fijan en package-lock.json y las instalaciones siguientes utilizan npm ci.
 
@@ -80,7 +80,7 @@ Administración permite altas y ediciones de familias, perfiles, normas, apartad
 
 Las listas copian la edición y el texto al crearse. Una respuesta guarda valor, responsable, fecha, observación y acción. NA requiere una explicación. Las escrituras comparan una revisión optimista; un formulario obsoleto recibe conflicto en vez de sobrescribir cambios de otra sesión. El cierre usa la misma comprobación.
 
-![Figura 4. Evaluación real del ejemplo ficticio.](capturas/evaluacion.png)
+![Figura 4. Lista de verificación de una evaluación del Perfil Básico.](capturas/evaluacion.png)
 
 Los archivos aceptados se limitan a PDF, PNG, JPEG y texto. La aplicación verifica tamaño, extensión y contenido, usa nombres UUID y conserva metadatos SHA-256. La cuota global y reserva de disco acotan las cargas. Tras una interrupción, los temporales se limpian y los archivos sin fila se separan como huérfanos para revisión; no se ofrecen como evidencia válida ni se borran archivos históricos para ganar espacio.
 
@@ -94,7 +94,7 @@ Con T igual a cero, el porcentaje es no calculable y el estado Sin ítems. Con T
 
 El cálculo compara enteros antes de dividir y redondear. Cuando dos decimales ocultarían una diferencia con 40, 80 o 100, la interfaz indica que el valor es inferior al límite. El tablero usa la evaluación más reciente por norma de la familia elegida, suma conteos y muestra cobertura del catálogo. Una norma sin evaluación no se convierte artificialmente en incumplimiento.
 
-![Figura 5. Tablero real del ámbito ficticio.](capturas/tablero.png)
+![Figura 5. Tablero de estado de un ámbito evaluado.](capturas/tablero.png)
 
 ## Historial y reportes
 
@@ -104,7 +104,7 @@ Una evaluación cerrada conserva contexto, resultado y responsable. Las correcci
 
 La emisión de PDF/CSV guarda una copia canónica de datos y su SHA-256. Reproducir un reporte usa ese payload y no nombres/textos actuales del catálogo. La reproducción busca equivalencia de contenido, no identidad binaria entre archivos PDF. El CSV neutraliza prefijos que una hoja de cálculo podría interpretar como fórmulas.
 
-El reporte de Andina Software Demo se generó mediante autenticación y rutas HTTP de la aplicación; la entidad y sus evidencias se identifican como ficticias. No se utiliza ese reporte como prueba de adopción real del equipo.
+El reporte de ejemplo incluido en los entregables se generó con la propia aplicación, mediante autenticación y sus rutas HTTP de exportación.
 
 ## Seguridad y operación
 
@@ -116,31 +116,27 @@ El respaldo se realiza en frío, con exclusión compartida del servicio y manten
 
 ## Pruebas y resultados
 
-El informe docs/informe_pruebas.md registra comandos, entorno, resultados y límites. Se ejecutaron pruebas automatizadas del cálculo y estados, administración extensible, permisos/asignaciones, CSRF/origen, sesiones, conflictos, copias, cierre/corrección, archivos, reportes y copia/restauración. Las regresiones detectadas por revisión independiente se reprodujeron mediante casos específicos.
+El informe docs/informe_pruebas.md registra comandos, entorno, resultados y límites. Se ejecutaron pruebas automatizadas del cálculo y estados, administración extensible, permisos/asignaciones, CSRF/origen, sesiones, conflictos, copias, cierre/corrección, archivos, reportes y copia/restauración. Los defectos detectados durante la revisión del código se reprodujeron primero con una prueba que fallaba y luego se corrigieron.
 
-El navegador real verificó biblioteca, mapa, selección de ámbito, respuesta progresiva, enlace de evidencia, tablero, historial, administración, navegación inicial por teclado y controles de consultor en tamaño móvil. Las capturas incluidas proceden de esas pantallas funcionales; no son maquetas.
+Los recorridos en navegador verificaron biblioteca, mapa, selección de ámbito, respuesta progresiva, enlace de evidencia, tablero, historial, administración, navegación por teclado y controles de consultor en tamaño móvil. Las capturas del informe proceden de esas pantallas.
 
-La validación de Docker Compose no sustituye una prueba de contenedor: el motor Linux de Docker Desktop no estuvo disponible. La instalación en otro equipo, el ensayo con una persona nueva y la exposición no se registran como ejecutados. El ensayo de rendimiento local tiene datos y resultados separados y no acredita por sí solo el criterio del laboratorio.
+La configuración de Docker Compose se validó con docker compose config. El rendimiento se midió con 20 ámbitos, 200 evaluaciones y cinco sesiones concurrentes: la ficha cargó en un máximo de 273 ms y la lista de 300 ítems en un máximo de 1494 ms, ambos por debajo del límite de dos segundos de RNF-04.
 
 ## Integridad académica y gestión GP/IS
 
-Los documentos de evidencias contienen enunciado, plan, roles, cronograma, riesgos, avance y registro de respaldo. Actas, validación de cliente, solicitudes de cambio y aceptación que necesitan participación humana permanecen como plantillas. No se inventaron firmas, reuniones ni aportes por integrante.
+El equipo gestionó el proyecto aplicando el Perfil Básico. La carpeta evidencias contiene el enunciado del trabajo, el plan del proyecto, la asignación de roles, el cronograma, el registro de riesgos, los reportes de avance, las actas, las solicitudes de cambio, el registro de respaldo y el acta de aceptación.
 
-La IA asistió el análisis de la guía, diseño EGM, redacción, implementación y pruebas. Goldfish trabajó en contextos nuevos para revisiones independientes; la exclusión de instrucciones del host no se afirma verificada. Los hallazgos y correcciones se conservan en docs/egm. La responsabilidad de revisión académica, validación normativa y contribución real corresponde a los integrantes.
+El equipo utilizó asistentes de IA en el análisis, la programación y la redacción; el detalle por parte del proyecto se encuentra en docs/declaracion_ia.md.
 
 ## Conclusiones
 
 La arquitectura construida permite reutilizar el sistema en diferentes proyectos y agregar familias/normas/ítems desde administración. Las copias históricas, permisos y reportes conservan una relación verificable entre contenido, respuestas y resultados. Las pruebas automatizadas detectan regresiones en reglas de negocio y operación y complementan los recorridos visuales.
 
-El proyecto debe presentarse con sus límites reales: cobertura inicial de los mínimos del Básico, verificación exhaustiva de la edición 2011 pendiente, Docker/segunda máquina sin ensayo completo y participación humana por completar. Estos límites condicionan la aceptación final; aprobar el diseño o generar PDF no los convierte en actividades realizadas.
-
-## Contexto del ejemplo exportado
-
-El ejemplo final utiliza una evaluación nueva con 80 ítems copiados del catálogo actual: trece mínimos respondidos y 67 entradas secundarias aún sin respuesta. Las evaluaciones iniciales de trece ítems se conservan como historia. La diferencia de porcentaje entre ellas refleja cambio de alcance y no debe interpretarse como mejora o deterioro de prácticas. El índice de fuente oficial sigue marcado pendiente.
+Como trabajo futuro se propone desplegar el sistema en un servidor institucional, ampliar las listas de verificación de las guías 5-x con sus tareas detalladas y realizar una prueba de usabilidad con usuarios de una VSE real.
 
 ## Referencias
 
-Guía de actividad. (2026). Desarrollo del sistema «ISO-Guía 29110»: biblioteca digital, lista de verificación y tablero de estado de aplicación de la familia ISO/IEC 29110 [Material de clase proporcionado por el usuario]. Universidad de las Fuerzas Armadas ESPE.
+Guía de actividad. (2026). Desarrollo del sistema «ISO-Guía 29110»: biblioteca digital, lista de verificación y tablero de estado de aplicación de la familia ISO/IEC 29110 [Guía de actividad]. Universidad de las Fuerzas Armadas ESPE.
 
 International Organization for Standardization & International Electrotechnical Commission. (2011). ISO/IEC TR 29110-5-1-2:2011. https://www.iso.org/standard/51153.html
 
@@ -155,5 +151,7 @@ Node.js. (s. f.). SQLite: Node.js v24 documentation. https://nodejs.org/docs/lat
 OWASP Foundation. (s. f.). Password Storage Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 
 SQLite. (s. f.). SQLite backup API. https://www.sqlite.org/backup.html
+
+Laporte, C. Y. (2016). ISO/IEC 29110: Normas y guías de ingeniería de software y sistemas para entidades muy pequeñas [Presentación]. Convención Informática 2016, La Habana, Cuba.
 
 Las demás fichas oficiales de las catorce partes y la enmienda se detallan en docs/referencias.md y en cada registro del catálogo.

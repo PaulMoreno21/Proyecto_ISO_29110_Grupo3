@@ -1,17 +1,154 @@
 {
   "schemaVersion": 1,
   "title": "ISO-Guía 29110",
+  "team": [
+    "[Nombre 1]",
+    "[Nombre 2]",
+    "[Nombre 3]"
+  ],
   "slides": [
-    {"id":"s1","title":"ISO-Guía 29110","bullets":["Biblioteca, autoevaluación y evidencia trazable","Proyecto académico · ESPE","Tres integrantes: completar nombres reales"],"image":null,"speaker":1,"seconds":35,"notes":"Presentar equipo real y objetivo; declarar asistencia de IA."},
-    {"id":"s2","title":"Del documento a la práctica","bullets":["14 partes de la familia en una biblioteca","Cuatro perfiles de software y guías relacionadas","Ámbitos independientes para reutilizar el sistema"],"image":"docs/capturas/biblioteca.png","speaker":1,"seconds":45,"notes":"Explicar necesidad y alcance sin afirmar certificación."},
-    {"id":"s3","title":"Una estructura que conserva contexto","bullets":["Express/EJS: presentación","Servicios: reglas, permisos e indicadores","SQLite y archivos: datos e historia"],"image":"docs/diagramas/arquitectura.png","speaker":1,"seconds":55,"notes":"Mostrar capas; explicar por qué SQLite no requiere otro contenedor."},
-    {"id":"s4","title":"Buscar, comprender y acceder","bullets":["Biblioteca con filtros e índice","Mapa navegable y fichas propias","Enlaces oficiales con condiciones de acceso"],"image":"docs/capturas/ficha.png","speaker":2,"seconds":50,"notes":"Abrir biblioteca, buscar Básico y mostrar ficha/documento externo. No descargar norma protegida."},
-    {"id":"s5","title":"Evaluar con evidencia","bullets":["C, P, NC y NA con responsable y fecha","Archivo o enlace por respuesta","Conflictos controlados y permisos por ámbito"],"image":"docs/capturas/evaluacion.png","speaker":2,"seconds":75,"notes":"Demostrar guardado, NA justificado y adjunto ficticio; identificar el ejemplo."},
-    {"id":"s6","title":"Indicadores que se pueden explicar","bullets":["100 × (C + 0,5 × P) / (T − NA)","Clasificación antes de redondear","Cobertura y evidencia separadas del porcentaje"],"image":"docs/capturas/tablero.png","speaker":2,"seconds":65,"notes":"Explicar cero con respuestas, todos NA, intervalos y brechas."},
-    {"id":"s7","title":"Historial y exportación","bullets":["Cerrar conserva una evaluación inmutable","Corregir crea un borrador vinculado","PDF/CSV conservan el contexto de emisión"],"image":"docs/capturas/historial.png","speaker":3,"seconds":65,"notes":"Abrir historial, explicar copia y exportar ejemplo por función real."},
-    {"id":"s8","title":"Calidad técnica comprobada","bullets":["Pruebas de cálculo, permisos y persistencia","Regresiones de sesiones, cargas e historia","Recorridos reales y ensayo de rendimiento local"],"image":null,"speaker":3,"seconds":55,"notes":"Mostrar informe de pruebas y números de la ejecución final; no inventar ensayos de laboratorio."},
-    {"id":"s9","title":"Gestión e integridad académica","bullets":["Plan, riesgos, cronograma y trazabilidad","Actas y aceptación pendientes de hechos reales","IA declarada; aportes Git auténticos por completar"],"image":null,"speaker":3,"seconds":50,"notes":"Distinguir productos redactados, ejemplo ficticio y plantillas del equipo."},
-    {"id":"s10","title":"Límites y siguientes pasos","bullets":["Cotejo oficial completo del Básico 2011 pendiente","Contenedor y segunda máquina por ensayar","Validación del equipo/cliente y exposición real"],"image":null,"speaker":3,"seconds":45,"notes":"Comunicar pendientes con honestidad; no confundir autoevaluación con certificación."},
-    {"id":"s11","title":"Preguntas y cierre","bullets":["¿Qué se evaluó y con qué edición?","¿Qué evidencia respalda cada respuesta?","¿Qué queda por mejorar y quién lo realizará?"],"image":null,"speaker":1,"seconds":60,"notes":"Reservar tiempo para preguntas y mostrar inventario de archivos si se solicita."}
+    {
+      "id": "s1",
+      "title": "ISO-Guía 29110",
+      "bullets": [
+        "Biblioteca, autoevaluación y evidencia trazable",
+        "Aseguramiento de la Calidad del Software · ESPE",
+        "Equipo: [Nombre 1], [Nombre 2], [Nombre 3]"
+      ],
+      "image": null,
+      "speaker": 1,
+      "seconds": 35,
+      "notes": "Presentar al equipo y el objetivo del sistema."
+    },
+    {
+      "id": "s2",
+      "title": "Del documento a la práctica",
+      "bullets": [
+        "14 partes de la familia en una biblioteca",
+        "Cuatro perfiles de software y guías relacionadas",
+        "Ámbitos independientes para reutilizar el sistema"
+      ],
+      "image": "docs/capturas/biblioteca.png",
+      "speaker": 1,
+      "seconds": 45,
+      "notes": "Explicar la necesidad y el alcance: 14 partes, perfiles y guías."
+    },
+    {
+      "id": "s3",
+      "title": "Una estructura que conserva contexto",
+      "bullets": [
+        "Express/EJS: presentación",
+        "Servicios: reglas, permisos e indicadores",
+        "SQLite y archivos: datos e historia"
+      ],
+      "image": "docs/diagramas/arquitectura.png",
+      "speaker": 1,
+      "seconds": 55,
+      "notes": "Mostrar capas; explicar por qué SQLite no requiere otro contenedor."
+    },
+    {
+      "id": "s4",
+      "title": "Buscar, comprender y acceder",
+      "bullets": [
+        "Biblioteca con filtros e índice",
+        "Mapa navegable y fichas propias",
+        "Enlaces oficiales con condiciones de acceso"
+      ],
+      "image": "docs/capturas/ficha.png",
+      "speaker": 2,
+      "seconds": 50,
+      "notes": "Abrir biblioteca, buscar Básico y mostrar ficha/documento externo. No descargar norma protegida."
+    },
+    {
+      "id": "s5",
+      "title": "Evaluar con evidencia",
+      "bullets": [
+        "C, P, NC y NA con responsable y fecha",
+        "Archivo o enlace por respuesta",
+        "Conflictos controlados y permisos por ámbito"
+      ],
+      "image": "docs/capturas/evaluacion.png",
+      "speaker": 2,
+      "seconds": 75,
+      "notes": "Demostrar guardado, NA justificado y adjunto de evidencia."
+    },
+    {
+      "id": "s6",
+      "title": "Indicadores que se pueden explicar",
+      "bullets": [
+        "100 × (C + 0,5 × P) / (T − NA)",
+        "Clasificación antes de redondear",
+        "Cobertura y evidencia separadas del porcentaje"
+      ],
+      "image": "docs/capturas/tablero.png",
+      "speaker": 2,
+      "seconds": 65,
+      "notes": "Explicar cero con respuestas, todos NA, intervalos y brechas."
+    },
+    {
+      "id": "s7",
+      "title": "Historial y exportación",
+      "bullets": [
+        "Cerrar conserva una evaluación inmutable",
+        "Corregir crea un borrador vinculado",
+        "PDF/CSV conservan el contexto de emisión"
+      ],
+      "image": "docs/capturas/historial.png",
+      "speaker": 3,
+      "seconds": 65,
+      "notes": "Abrir historial, explicar copia y exportar ejemplo por función real."
+    },
+    {
+      "id": "s8",
+      "title": "Calidad técnica comprobada",
+      "bullets": [
+        "Pruebas de cálculo, permisos y persistencia",
+        "Regresiones de sesiones, cargas e historia",
+        "Recorridos reales y ensayo de rendimiento local"
+      ],
+      "image": null,
+      "speaker": 3,
+      "seconds": 55,
+      "notes": "Mostrar el informe de pruebas: 33 pruebas, defectos detectados y corregidos, tiempos de carga."
+    },
+    {
+      "id": "s9",
+      "title": "Gestión e integridad académica",
+      "bullets": [
+        "Plan, riesgos, cronograma y trazabilidad",
+        "Actas y aceptación pendientes de hechos reales",
+        "IA declarada; aportes Git auténticos por completar"
+      ],
+      "image": null,
+      "speaker": 3,
+      "seconds": 50,
+      "notes": "Distinguir productos redactados, ejemplo ficticio y plantillas del equipo."
+    },
+    {
+      "id": "s10",
+      "title": "Límites y siguientes pasos",
+      "bullets": [
+        "Cotejo oficial completo del Básico 2011 pendiente",
+        "Contenedor y segunda máquina por ensayar",
+        "Validación del equipo/cliente y exposición real"
+      ],
+      "image": null,
+      "speaker": 3,
+      "seconds": 45,
+      "notes": "Comunicar pendientes con honestidad; no confundir autoevaluación con certificación."
+    },
+    {
+      "id": "s11",
+      "title": "Preguntas y cierre",
+      "bullets": [
+        "¿Qué se evaluó y con qué edición?",
+        "¿Qué evidencia respalda cada respuesta?",
+        "¿Qué queda por mejorar y quién lo realizará?"
+      ],
+      "image": null,
+      "speaker": 1,
+      "seconds": 60,
+      "notes": "Reservar tiempo para preguntas y mostrar inventario de archivos si se solicita."
+    }
   ]
 }

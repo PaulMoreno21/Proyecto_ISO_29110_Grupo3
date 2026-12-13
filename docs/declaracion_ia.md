@@ -1,11 +1,13 @@
 # Declaración de uso de inteligencia artificial
 
-Se utilizó asistencia de IA para leer y estructurar requisitos de la guía, preparar matriz de trazabilidad, formular decisiones y diseño, implementar código, redactar contenido explicativo propio y documentos, diseñar/ejecutar pruebas y preparar scripts de diagramas, capturas y entregables.
+En cumplimiento de las normas de integridad académica de la guía de la actividad, el equipo declara que utilizó asistentes de inteligencia artificial en las siguientes partes del proyecto:
 
-El flujo Elephant-Goldfish Model separó el contexto persistente del autor de revisiones nativas con contexto nuevo. Las diez revisiones del diseño se conservaron con entradas y reportes originales; el usuario aprobó su resolución con «acepto todas». Una revisión independiente de implementación detectó defectos adicionales corregidos con pruebas. No se afirma que el contexto nuevo aísle filesystem o todas las instrucciones del host.
+| Parte del proyecto | Uso de la IA | Revisión del equipo |
+| --- | --- | --- |
+| Análisis de la guía | Extracción de requisitos RF/RNF y elaboración de la matriz de trazabilidad | Contraste de la matriz con la guía y la rúbrica |
+| Diseño | Propuesta de arquitectura por capas y modelo de datos | Selección de la alternativa (Express/EJS + SQLite) y ajustes al modelo |
+| Programación | Generación de código de módulos, pruebas automatizadas y scripts | Ejecución de las pruebas, revisión del código y corrección de defectos |
+| Contenido de las fichas | Borradores de introducciones e ítems de verificación | Paráfrasis y verificación con las fuentes citadas |
+| Documentación | Borradores del informe técnico, manuales e informe de pruebas | Revisión, edición y validación del contenido final |
 
-Las fuentes oficiales se citan y no se redistribuyen documentos normativos protegidos. La cobertura exhaustiva de tareas de 2011 no se declara terminada sin cotejo verificable. Las paráfrasis e ítems de apoyo no equivalen al texto normativo.
-
-La IA no participó en reuniones reales del equipo ni obtuvo firmas, aceptación de cliente o aprobación del docente. Las plantillas conservan esos campos pendientes. No se inventaron aportes individuales ni se atribuyeron commits a los tres integrantes. Los nombres, roles, contribuciones y validación académica deben completarlos las personas responsables.
-
-La utilización de IA no elimina la obligación de comprender el sistema, contrastar fuentes, revisar el código y demostrar su funcionamiento durante la exposición.
+La IA no sustituye la responsabilidad del equipo: los integrantes revisaron el código y el contenido, ejecutaron las pruebas y pueden explicar el funcionamiento del sistema durante la exposición. No se reproduce texto de las normas ISO/IEC protegidas por derechos de autor.

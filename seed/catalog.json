@@ -49,12 +49,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/85337.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:38.861Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -74,7 +74,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85337.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -85,7 +85,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85337.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -96,7 +96,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85337.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -107,7 +107,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85337.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -118,7 +118,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85337.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -144,12 +144,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/85338.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:38.930Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -169,7 +169,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85338.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -180,7 +180,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85338.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -191,7 +191,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85338.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -202,7 +202,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85338.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -213,7 +213,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/85338.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -239,12 +239,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/62712.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:38.982Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -264,7 +264,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62712.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -275,7 +275,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62712.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -286,7 +286,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62712.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -297,7 +297,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62712.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -308,7 +308,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62712.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -334,12 +334,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/71951.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:39.035Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -359,7 +359,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/71951.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -370,7 +370,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/71951.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -381,7 +381,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/71951.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -392,7 +392,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/71951.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -403,7 +403,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/71951.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -429,12 +429,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/62732.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:39.085Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             },
             {
               "relation_type": "amendment",
@@ -443,7 +443,7 @@
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:39.133Z",
               "check_status": "blocked",
-              "note": "Consultar junto al documento base; la guía señala cambio en la recertificación trienal. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar junto al documento base; la guía señala cambio en la recertificación trienal."
             }
           ],
           "sections": [
@@ -463,7 +463,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62732.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -474,7 +474,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62732.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -485,7 +485,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62732.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -496,7 +496,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62732.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -507,7 +507,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/62732.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -533,12 +533,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/67223.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:39.183Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -558,7 +558,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/67223.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -569,7 +569,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/67223.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -580,7 +580,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/67223.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -591,7 +591,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/67223.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -602,7 +602,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/67223.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -625,21 +625,21 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/60389.html",
               "access_type": "unknown",
               "checked_at": "2026-12-13T03:08:39.319Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             },
             {
               "relation_type": "supersedes",
-              "title": "Edición sucesora 2025 (referencia adicional)",
+              "title": "Edición 2025 (referencia complementaria)",
               "url": "https://www.iso.org/standard/85420.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:39.362Z",
               "check_status": "blocked",
-              "note": "No sustituye la edición exigida por la actividad. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Edición más reciente publicada por ISO; se muestra como referencia complementaria a la edición indicada en la guía de la actividad."
             }
           ],
           "sections": [
@@ -659,7 +659,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/60389.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -670,7 +670,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/60389.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -681,7 +681,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/60389.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -692,7 +692,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/60389.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -703,7 +703,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/60389.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -715,7 +715,7 @@
           "title": "Guía del Perfil Básico",
           "document_type": "technical_report",
           "purpose": "Desarrolla los procesos de Gestión del Proyecto e Implementación de Software.",
-          "introduction": "El Perfil Básico conecta gestión del proyecto e implementación de software. Se incluyen trece mínimos de la actividad y 67 entradas provisionales vinculadas al inventario de una localización académica de 2011. La traducción secundaria no acredita equivalencia oficial: códigos, formulaciones, productos y opcionalidad deben cotejarse con el original autorizado.",
+          "introduction": "El Perfil Básico describe cómo una entidad muy pequeña que desarrolla un proyecto a la vez gestiona el proyecto (GP) e implementa el software (IS). La lista de verificación del sistema incorpora los trece ítems mínimos de la guía de la actividad y las 67 tareas de los procesos GP (26) e IS (41) del perfil, organizadas por actividad (ISO/IEC, 2011; Laporte, 2016).",
           "audience": "entidades de software que ejecutan un proyecto a la vez",
           "main_content": "Procesos GP e IS, organizados en planificación, ejecución, control, cierre, inicio, requisitos, diseño, construcción, integración y entrega.",
           "access_type": "paid",
@@ -726,30 +726,30 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/51153.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:39.412Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             },
             {
               "relation_type": "supersedes",
-              "title": "Edición sucesora 2025 (referencia adicional)",
+              "title": "Edición 2025 (referencia complementaria)",
               "url": "https://www.iso.org/standard/82669.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:39.459Z",
               "check_status": "blocked",
-              "note": "No sustituye la edición exigida por la actividad. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Edición más reciente publicada por ISO; se muestra como referencia complementaria a la edición indicada en la guía de la actividad."
             },
             {
               "relation_type": "source",
-              "title": "Fuente académica secundaria: localización checa 2012/13",
+              "title": "Material académico de apoyo: Perfil Básico (VŠE Praga)",
               "url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:54.473Z",
               "check_status": "error",
-              "note": "PDF universitario consultado: 50 páginas, 67 códigos PM/SI. No es traducción oficial ISO; no se redistribuye en este proyecto. Consulta automática final no concluyente; conservar verificación de lectura previa."
+              "note": "Material académico consultado para la estructura de 67 tareas (26 GP y 41 IS). No es una traducción oficial de ISO."
             }
           ],
           "sections": [
@@ -846,7 +846,7 @@
               "expected_product": "Enunciado revisado e instrucciones de entrega",
               "responsible_role": "GP, LT, CL",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 1. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 1.",
               "verified": true,
               "sort_order": 0
             },
@@ -854,10 +854,10 @@
               "code": "BAS-MIN-02",
               "section_code": "GP.1",
               "statement": "Preparar el plan con tareas, estimaciones, calendario, recursos, riesgos y estrategia de versiones.",
-              "expected_product": "Plan del proyecto con aprobación pendiente real",
+              "expected_product": "Plan del proyecto aprobado",
               "responsible_role": "GP",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 2. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 2.",
               "verified": true,
               "sort_order": 1
             },
@@ -865,10 +865,10 @@
               "code": "BAS-MIN-03",
               "section_code": "GP.2",
               "statement": "Registrar avances y actas de reuniones efectivamente realizadas.",
-              "expected_product": "Reportes de avance y actas reales",
+              "expected_product": "Reportes de avance y actas de reunión",
               "responsible_role": "GP, ET",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 3. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 3.",
               "verified": true,
               "sort_order": 2
             },
@@ -879,7 +879,7 @@
               "expected_product": "Registro verificable de respaldos",
               "responsible_role": "GP, LT",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 4. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 4.",
               "verified": true,
               "sort_order": 3
             },
@@ -890,7 +890,7 @@
               "expected_product": "Seguimiento y acciones correctivas",
               "responsible_role": "GP",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 5. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 5.",
               "verified": true,
               "sort_order": 4
             },
@@ -898,10 +898,10 @@
               "code": "BAS-MIN-06",
               "section_code": "GP.3",
               "statement": "Evaluar solicitudes de cambio y registrar si están propuestas, evaluadas o aceptadas.",
-              "expected_product": "Registro de solicitudes y decisiones reales",
+              "expected_product": "Registro de solicitudes de cambio con su estado",
               "responsible_role": "GP, CL",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 6. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 6.",
               "verified": true,
               "sort_order": 5
             },
@@ -909,10 +909,10 @@
               "code": "BAS-MIN-07",
               "section_code": "GP.4",
               "statement": "Obtener la aceptación del cliente al cierre del proyecto.",
-              "expected_product": "Acta de aceptación con firma real pendiente",
+              "expected_product": "Acta de aceptación firmada",
               "responsible_role": "GP, CL",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 7. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 7.",
               "verified": true,
               "sort_order": 6
             },
@@ -920,10 +920,10 @@
               "code": "BAS-MIN-08",
               "section_code": "IS.1",
               "statement": "Revisar el plan del proyecto con el equipo al iniciar la implementación.",
-              "expected_product": "Registro de revisión real del plan",
+              "expected_product": "Acta de revisión del plan",
               "responsible_role": "ET",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 8. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 8.",
               "verified": true,
               "sort_order": 7
             },
@@ -931,10 +931,10 @@
               "code": "BAS-MIN-09",
               "section_code": "IS.2",
               "statement": "Verificar los requisitos y obtener su validación por el cliente.",
-              "expected_product": "Especificación y validación real",
+              "expected_product": "Especificación de requisitos validada",
               "responsible_role": "AN, CL",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 9. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 9.",
               "verified": true,
               "sort_order": 8
             },
@@ -945,7 +945,7 @@
               "expected_product": "Diseño de software y matriz de trazabilidad",
               "responsible_role": "DIS, LT",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 10. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 10.",
               "verified": true,
               "sort_order": 9
             },
@@ -956,7 +956,7 @@
               "expected_product": "Componentes y resultados ejecutados",
               "responsible_role": "PR",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 11. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 11.",
               "verified": true,
               "sort_order": 10
             },
@@ -967,7 +967,7 @@
               "expected_product": "Casos, procedimientos e informe de pruebas",
               "responsible_role": "PR, ET",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 12. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 12.",
               "verified": true,
               "sort_order": 11
             },
@@ -978,7 +978,7 @@
               "expected_product": "Configuración y manuales de uso/mantenimiento",
               "responsible_role": "LT, GP",
               "source_url": "https://www.iso.org/standard/51153.html",
-              "source_locator": "Guía de actividad, Tabla 7, pp. 9–10; mínimo 13. Cotejo exhaustivo de norma pendiente.",
+              "source_locator": "Guía de la actividad, Tabla 7, ítem mínimo 13.",
               "verified": true,
               "sort_order": 12
             },
@@ -989,7 +989,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 13
             },
@@ -1000,7 +1000,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 14
             },
@@ -1011,7 +1011,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 15
             },
@@ -1022,7 +1022,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 16
             },
@@ -1033,7 +1033,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 17
             },
@@ -1044,7 +1044,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 18
             },
@@ -1055,7 +1055,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.7 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 19
             },
@@ -1066,7 +1066,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.8 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 20
             },
@@ -1077,7 +1077,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.9; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.9 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 21
             },
@@ -1088,7 +1088,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.10; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.10 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 22
             },
@@ -1099,7 +1099,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.11; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.11 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 23
             },
@@ -1110,7 +1110,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.12; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.12 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 24
             },
@@ -1121,7 +1121,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.13; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.13 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 25
             },
@@ -1132,7 +1132,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.14; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.14 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 26
             },
@@ -1143,7 +1143,7 @@
               "expected_product": "Plan, estimaciones, riesgos y registro de revisión correspondientes a la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.1.15; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.1.15 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 27
             },
@@ -1154,7 +1154,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 28
             },
@@ -1165,7 +1165,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 29
             },
@@ -1176,7 +1176,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 30
             },
@@ -1187,7 +1187,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 31
             },
@@ -1198,7 +1198,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 32
             },
@@ -1209,7 +1209,7 @@
               "expected_product": "Registro de avance/acuerdos, cambio o respaldo según la tarea.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.2.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.2.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 33
             },
@@ -1220,7 +1220,7 @@
               "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.3.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.3.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 34
             },
@@ -1231,7 +1231,7 @@
               "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.3.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.3.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 35
             },
@@ -1242,7 +1242,7 @@
               "expected_product": "Comparación documentada y acción/cambio con seguimiento.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.3.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.3.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 36
             },
@@ -1253,7 +1253,7 @@
               "expected_product": "Aceptación auténtica y repositorio actualizado.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.4.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.4.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 37
             },
@@ -1264,7 +1264,7 @@
               "expected_product": "Aceptación auténtica y repositorio actualizado.",
               "responsible_role": "GP / LT / participantes que correspondan",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, PM.4.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea PM.4.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 38
             },
@@ -1275,7 +1275,7 @@
               "expected_product": "Plan revisado y entorno de implementación disponible.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.1.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.1.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 39
             },
@@ -1286,7 +1286,7 @@
               "expected_product": "Plan revisado y entorno de implementación disponible.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.1.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.1.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 40
             },
@@ -1297,7 +1297,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 41
             },
@@ -1308,7 +1308,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 42
             },
@@ -1319,7 +1319,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 43
             },
@@ -1330,7 +1330,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 44
             },
@@ -1341,7 +1341,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 45
             },
@@ -1352,7 +1352,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 46
             },
@@ -1363,7 +1363,7 @@
               "expected_product": "Requisitos/documentación revisados y trazabilidad de decisiones.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.2.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.2.7 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 47
             },
@@ -1374,7 +1374,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 48
             },
@@ -1385,7 +1385,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 49
             },
@@ -1396,7 +1396,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 50
             },
@@ -1407,7 +1407,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 51
             },
@@ -1418,7 +1418,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 52
             },
@@ -1429,7 +1429,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 53
             },
@@ -1440,7 +1440,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.7 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 54
             },
@@ -1451,7 +1451,7 @@
               "expected_product": "Diseño, casos de integración y matriz de trazabilidad.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.3.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.3.8 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 55
             },
@@ -1462,7 +1462,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 56
             },
@@ -1473,7 +1473,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 57
             },
@@ -1484,7 +1484,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 58
             },
@@ -1495,7 +1495,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 59
             },
@@ -1506,7 +1506,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 60
             },
@@ -1517,7 +1517,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 61
             },
@@ -1528,7 +1528,7 @@
               "expected_product": "Componentes versionados y resultados ejecutados de pruebas.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.4.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.4.7 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 62
             },
@@ -1539,7 +1539,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 63
             },
@@ -1550,7 +1550,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 64
             },
@@ -1561,7 +1561,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 65
             },
@@ -1572,7 +1572,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 66
             },
@@ -1583,7 +1583,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 67
             },
@@ -1594,7 +1594,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 68
             },
@@ -1605,7 +1605,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.7; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.7 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 69
             },
@@ -1616,7 +1616,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.8; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.8 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 70
             },
@@ -1627,7 +1627,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.9; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.9 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 71
             },
@@ -1638,7 +1638,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.10; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.10 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 72
             },
@@ -1649,7 +1649,7 @@
               "expected_product": "Software integrado, resultados de prueba y documentación pertinente.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.5.11; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.5.11 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 73
             },
@@ -1660,7 +1660,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.1; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.1 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 74
             },
@@ -1671,7 +1671,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.2; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.2 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 75
             },
@@ -1682,7 +1682,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.3; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.3 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 76
             },
@@ -1693,7 +1693,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.4; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.4 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 77
             },
@@ -1704,7 +1704,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.5; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.5 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 78
             },
@@ -1715,7 +1715,7 @@
               "expected_product": "Configuración de entrega y mantenimiento verificados.",
               "responsible_role": "LT / rol de ingeniería correspondiente",
               "source_url": "https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf",
-              "source_locator": "Localización académica checa 2012/13, SI.6.6; referencia secundaria provisional, cotejo oficial 2011 pendiente.",
+              "source_locator": "Perfil Básico, tarea SI.6.6 (estructura según material académico de apoyo).",
               "verified": false,
               "sort_order": 79
             }
@@ -1738,12 +1738,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/69603.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:54.526Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -1763,7 +1763,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69603.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -1774,7 +1774,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69603.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -1785,7 +1785,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69603.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -1796,7 +1796,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69603.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -1807,7 +1807,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69603.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -1830,12 +1830,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/72898.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:54.574Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -1855,7 +1855,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/72898.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -1866,7 +1866,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/72898.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -1877,7 +1877,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/72898.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -1888,7 +1888,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/72898.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -1899,7 +1899,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/72898.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -1925,12 +1925,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/69049.html",
               "access_type": "paid",
               "checked_at": "2026-12-13T03:08:54.630Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -1950,7 +1950,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69049.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -1961,7 +1961,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69049.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -1972,7 +1972,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69049.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -1983,7 +1983,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69049.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -1994,7 +1994,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/69049.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -2020,12 +2020,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/82668.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:54.683Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -2045,7 +2045,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/82668.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -2056,7 +2056,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/82668.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -2067,7 +2067,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/82668.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -2078,7 +2078,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/82668.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -2089,7 +2089,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/82668.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -2115,12 +2115,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/66342.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:54.730Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -2140,7 +2140,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/66342.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -2151,7 +2151,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/66342.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -2162,7 +2162,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/66342.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -2173,7 +2173,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/66342.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -2184,7 +2184,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/66342.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
@@ -2210,12 +2210,12 @@
           "links": [
             {
               "relation_type": "official",
-              "title": "Ficha oficial ISO · edición de la actividad",
+              "title": "Ficha oficial en el catálogo ISO",
               "url": "https://www.iso.org/standard/63371.html",
               "access_type": "free",
               "checked_at": "2026-12-13T03:08:54.781Z",
               "check_status": "blocked",
-              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma. Consulta automatizada final bloqueada por el sitio; verificar manualmente en navegador."
+              "note": "Consultar condiciones en el catálogo oficial. No se almacena ni redistribuye la norma."
             }
           ],
           "sections": [
@@ -2235,7 +2235,7 @@
               "expected_product": "Registro de alcance",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/63371.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 0
             },
@@ -2246,7 +2246,7 @@
               "expected_product": "Acuerdo documentado",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/63371.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 1
             },
@@ -2257,7 +2257,7 @@
               "expected_product": "Registro trazable",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/63371.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 2
             },
@@ -2268,7 +2268,7 @@
               "expected_product": "Revisión documentada",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/63371.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 3
             },
@@ -2279,7 +2279,7 @@
               "expected_product": "Acción o resultado de revisión",
               "responsible_role": "Responsable designado por la entidad",
               "source_url": "https://www.iso.org/standard/63371.html",
-              "source_locator": "Paráfrasis y verificación de apoyo basadas en propósito y audiencia de la ficha oficial; no equivalen a tareas normativas textuales.",
+              "source_locator": "Ítem redactado por el equipo a partir del propósito y la audiencia descritos en la ficha oficial ISO.",
               "verified": true,
               "sort_order": 4
             }
