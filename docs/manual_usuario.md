@@ -1,93 +1,165 @@
 # Manual de usuario — ISO-Guía 29110
 
-## Propósito y acceso
+## Para qué sirve esta aplicación
 
-La aplicación permite consultar normas y registrar autoevaluaciones por organización o proyecto. Cada ámbito conserva sus respuestas e historial. El porcentaje es una convención académica y no sustituye una certificación formal.
+ISO-Guía 29110 le ayuda a conocer la familia de normas ISO/IEC 29110 y a revisar qué tanto las aplica una organización o un proyecto. Puede consultar una biblioteca con las catorce partes de la familia, evaluar las prácticas ítem por ítem, adjuntar evidencias y ver el resultado en un tablero. Cada organización o proyecto guarda sus propias respuestas y su historial.
 
-Abrir la URL facilitada por el administrador. En la instalación local preparada es http://localhost:3000. Ingresar correo y contraseña. No compartir una cuenta cuando se necesite identificar quién realizó cada operación.
+Tenga en cuenta que el porcentaje que calcula la aplicación es una autoevaluación académica: sirve para saber dónde está y qué falta, pero no reemplaza una certificación formal.
+
+## Cómo entrar
+
+Abra en el navegador la dirección que le dio el administrador. Si la aplicación está instalada en su propio equipo, la dirección es http://localhost:3000. Escriba su correo y su contraseña y pulse Iniciar sesión.
 
 ![Pantalla de inicio de sesión.](capturas/login.png)
 
-Las cuentas de demostración son docente@iso-guia.local (admin), evaluador@iso-guia.local (evaluator) y consultor@iso-guia.local (consultant). La contraseña pública de ejemplo es Demo-segura-29110! cuando se carga explícitamente la configuración demo. Son cuentas de prueba para la demostración.
+Para la demostración hay tres cuentas de prueba, todas con la contraseña Demo-segura-29110!:
+
+| Cuenta | Rol | Qué puede hacer |
+| --- | --- | --- |
+| docente@iso-guia.local | Administrador | Todo: contenido, usuarios, ámbitos y evaluaciones |
+| evaluador@iso-guia.local | Evaluador | Responder y modificar las evaluaciones de los ámbitos asignados |
+| consultor@iso-guia.local | Consultor | Consultar y exportar, sin modificar |
+
+Le recomendamos que cada persona use su propia cuenta: así el sistema registra correctamente quién respondió o modificó cada cosa.
+
+Si al ingresar aparece un error de origen (ORIGIN_INVALID), revise que esté usando exactamente la dirección configurada; por ejemplo, localhost y 127.0.0.1 no son lo mismo para el navegador.
 
 ## Roles y ámbitos
 
-Administrador administra contenido, usuarios y ámbitos y puede evaluar todos. Evaluador consulta y modifica los ámbitos que le asignaron. Consultor solo consulta y exporta sus asignaciones. Si un ámbito no aparece, pedir al administrador que revise la asignación; escribir su URL no concede permiso.
+En la aplicación, un ámbito es una organización o un proyecto que se evalúa. El administrador crea los ámbitos y asigna a cada usuario los que le corresponden.
 
-En Organizaciones y proyectos seleccionar el ámbito antes de evaluar. El encabezado de evaluación identifica siempre organización/proyecto, norma, edición y número. Cambiar de ámbito no traslada respuestas entre proyectos.
+- El administrador gestiona el contenido, los usuarios y los ámbitos, y puede evaluar cualquiera.
+- El evaluador consulta y modifica solo los ámbitos que le asignaron.
+- El consultor solo puede consultar y exportar los ámbitos asignados.
 
-## Biblioteca, índice y mapa
+Si un ámbito no le aparece, pida al administrador que revise sus asignaciones. Escribir la dirección de un ámbito en el navegador no da permiso para verlo.
 
-La biblioteca agrupa documentos por tipo y permite filtrar familia y perfil. El buscador consulta código, título y contenido explicativo. El enlace Ver ficha abre propósito, introducción, audiencia y referencias. Limpiar restablece los filtros.
+Antes de evaluar, entre a Organizaciones y proyectos y seleccione el ámbito con el que va a trabajar. En la parte superior de cada evaluación verá siempre la organización o proyecto, la norma, la edición y el número de evaluación, para que no haya confusiones. Cambiar de ámbito no mueve respuestas de un proyecto a otro.
+
+## Buscar una norma: biblioteca y mapa
+
+La biblioteca muestra las catorce partes agrupadas por tipo de documento. Puede escribir en el buscador un código, una palabra del título o del contenido (por ejemplo «Básico») y filtrar por familia, tipo o perfil. El botón Limpiar quita los filtros. Para ver el detalle de una norma, pulse Ver ficha.
 
 ![Biblioteca con buscador y filtros.](capturas/biblioteca.png)
 
-El mapa organiza enlaces por conceptos/perfiles, evaluación/certificación y guías. Puede recorrerse con Tab y Enter. Los enlaces de norma abren la misma ficha que la biblioteca.
+El mapa presenta la familia de forma visual, agrupada en tres bloques: conceptos y perfiles, evaluación y certificación, y guías. Cada enlace abre la misma ficha que la biblioteca. También puede recorrer el mapa con el teclado (Tab para avanzar y Enter para abrir).
 
 ![Mapa navegable.](capturas/mapa.png)
 
-## Ficha y acceso al documento oficial
+## La ficha de una norma
 
-La ficha conserva la edición de la actividad y puede enlazar una sucesora separada. Cada enlace de la ficha abre una fuente externa: el botón dice «Descargar o consultar» cuando el acceso es gratuito y «Consultar en la fuente» cuando es de pago. Junto al botón se indican el tipo de acceso, el resultado de la comprobación y su fecha. Además de la ficha de iso.org, cada norma enlaza su ficha verificada en IEC Webstore, que muestra la edición vigente y el precio. La aplicación no incluye copias de normas protegidas por derechos de autor.
+La ficha explica, con redacción propia, para qué sirve la norma, a quién va dirigida y qué contiene, y muestra los perfiles relacionados. Al final están los enlaces a las fuentes oficiales.
+
+El texto del botón le indica qué esperar:
+
+- «Descargar o consultar» aparece cuando la norma es gratuita.
+- «Consultar en la fuente» aparece cuando la norma es de pago.
+
+Junto a cada enlace se indica el tipo de acceso, el resultado de la última verificación y su fecha. Además del enlace a iso.org, cada norma tiene un enlace a su ficha en la tienda oficial de IEC, donde se ve la edición vigente y el precio. La aplicación no incluye copias de las normas, porque están protegidas por derechos de autor.
 
 ![Ficha del Perfil Básico.](capturas/ficha.png)
 
-El Perfil Básico contiene sus 67 tareas GP/IS organizadas por actividad; los 13 ítems mínimos de la guía están integrados en las tareas equivalentes.
+La lista del Perfil Básico tiene sus 67 tareas, organizadas por proceso y actividad. Los 13 ítems mínimos que menciona la guía del curso están dentro de las tareas equivalentes, para no contarlos dos veces.
 
 ## Crear y responder una evaluación
 
-Con ámbito seleccionado, pulsar Crear nueva evaluación para copiar el catálogo vigente o Abrir última evaluación para continuar/consultar la existente. Desde la ficha bastan dos clics para responder un ítem: abrir la evaluación y elegir la respuesta.
+Con el ámbito ya seleccionado, abra la ficha de la norma y elija una opción:
 
-Seleccionar Cumple, Parcial, No cumple o No aplica. Con JavaScript, la selección guarda de inmediato y confirma debajo de la respuesta; sin JavaScript, usar Guardar respuesta y detalle. Responsable y fecha son obligatorios y se proponen inicialmente a partir del usuario y fecha actual. Revisarlos antes de guardar.
+- Crear nueva evaluación: copia la lista vigente y empieza desde cero.
+- Abrir última evaluación: continúa la que ya existe.
 
-NA exige explicación. Abrir Responsable, fecha, observación y acción de mejora para escribirla. Si falta, el sistema muestra el detalle y solicita justificar. Para Parcial/No cumple registrar una acción concreta y responsable; el tablero presenta esas brechas.
+Desde la ficha solo necesita dos clics para responder un ítem: uno para abrir la evaluación y otro para elegir la respuesta.
+
+Cada ítem se responde con una de cuatro opciones: Cumple (C), Parcial (P), No cumple (NC) o No aplica (NA). Al elegirla, la respuesta se guarda sola y aparece una confirmación debajo. Si el navegador tiene JavaScript desactivado, use el botón Guardar respuesta y detalle.
+
+El sistema propone como responsable al usuario actual y como fecha la de hoy; revíselos antes de guardar si la respuesta corresponde a otra persona o a otra fecha.
+
+Algunas respuestas piden más información:
+
+- No aplica exige explicar por qué. Si falta la justificación, el sistema abre el detalle y se la pide.
+- En Parcial y No cumple conviene escribir una acción de mejora concreta y quién la hará. Esas brechas aparecerán después en el tablero.
+
+Cada ítem muestra también el producto de trabajo que lo respalda y el rol orientativo. Por ejemplo: «Producto: Registro de riesgos… · Rol orientativo: GP, LT».
 
 ![Lista de verificación.](capturas/evaluacion.png)
 
-Si otra sesión ya cambió la evaluación, la operación recibe conflicto. Recargar, revisar cambios y volver a editar conscientemente. El sistema no sobrescribe automáticamente ni reintenta una respuesta obsoleta.
+Si otra persona modificó la misma evaluación mientras usted la tenía abierta, el sistema muestra un aviso de conflicto y no guarda su cambio. Recargue la página, revise lo que cambió y vuelva a responder. Así nadie borra sin querer el trabajo de otro.
 
-## Evidencias
+## Adjuntar evidencias
 
-Guardar primero una respuesta. Si se acaba de responder mediante guardado rápido, recargar para actualizar la sección de evidencias y el conjunto de indicadores. Abrir Evidencias y adjuntar archivo o enlace con descripción.
+Una evidencia es lo que demuestra una respuesta: un documento, una captura o un enlace. Para adjuntarla:
 
-Se permiten cinco referencias por respuesta y archivos de hasta 10 MiB en PDF, PNG, JPEG o texto plano. HTML/SVG/ejecutables se rechazan. Un enlace debe usar HTTP o HTTPS y no es consultado automáticamente por el servidor. La aplicación registra la referencia; una persona debe revisar si el contenido es pertinente y suficiente.
+1. Guarde primero la respuesta del ítem. Si acaba de responder con el guardado rápido, recargue la página para que aparezca la sección de evidencias.
+2. Abra Evidencias en ese ítem.
+3. Adjunte un archivo o escriba un enlace, con una breve descripción.
 
-Retirar referencia solo está disponible en borrador. Una corrección puede compartir un archivo con la evaluación anterior; retirarlo de un borrador no borra el histórico. Si falta espacio o un archivo no está disponible, el sistema muestra un mensaje; en ese caso contactar al administrador.
+Cada respuesta admite hasta cinco evidencias. Los archivos pueden ser PDF, PNG, JPEG o texto plano, de hasta 10 MiB; por seguridad se rechazan HTML, SVG y ejecutables. Los enlaces deben empezar por http o https.
 
-## Interpretar el tablero
+La aplicación guarda la evidencia, pero no puede saber si es suficiente: eso lo decide la persona que evalúa.
 
-El tablero se consulta por ámbito y familia. Usa la evaluación más reciente de cada norma, no suma versiones históricas de la misma. Muestra cumplimiento ponderado, cobertura de normas, ítems sin respuesta y brechas Parcial/No cumple.
+Las evidencias solo se pueden retirar mientras la evaluación está en borrador. Si una corrección comparte un archivo con la evaluación anterior, retirarlo de la corrección no lo borra de la anterior. Si aparece un mensaje de falta de espacio o de archivo no disponible, comuníquese con el administrador.
+
+## Leer el tablero
+
+El tablero resume el estado de un ámbito para una familia de normas. Toma la evaluación más reciente de cada norma (no suma versiones antiguas) y muestra el porcentaje de cumplimiento, cuántas normas se han evaluado, los ítems sin responder y la lista de brechas, es decir, los ítems en Parcial o No cumple.
 
 ![Tablero de estado.](capturas/tablero.png)
 
-Los ítems sin responder siguen contando en T. NA se excluye del denominador. Sin respuestas corresponde No iniciado; todos NA significa No aplica, sin porcentaje. Con respuestas y 0 % se muestra En inicio. Entre 40 y menos de 80 corresponde En progreso; desde 80 y menos de 100, Casi conforme. El 100 % exige referencias para cada C para mostrar Conforme; de otro modo muestra Pendiente de evidencias.
+El porcentaje se calcula así:
 
-La cobertura de catálogo informa cuántas normas se evaluaron. Un porcentaje elevado sobre una sola norma no significa que se revisó toda la familia. El cálculo académico tampoco sustituye una auditoría.
+Cumplimiento (%) = 100 × (C + 0,5 × P) / (T − NA)
 
-## Cierre, corrección e historial
+T es el total de ítems e incluye los que todavía no se responden; los NA se restan del total. Los estados son:
 
-Cerrar evaluación conserva contenido, respuestas y resultado, incluso si existen preguntas pendientes. No equivale a aceptación del cliente. Una cerrada puede consultarse/exportarse, pero no reabrirse. Crear corrección inicia un nuevo borrador vinculado con las mismas copias y respuestas; crear nueva evaluación desde ficha toma el catálogo actual.
+| Resultado | Estado |
+| --- | --- |
+| Sin respuestas | No iniciado |
+| Menos de 40 % | En inicio |
+| De 40 % a menos de 80 % | En progreso |
+| De 80 % a menos de 100 % | Casi conforme |
+| 100 % con evidencia en cada ítem C | Conforme |
+| 100 % pero falta evidencia en algún C | Pendiente de evidencias |
+| Todos los ítems NA | No aplica (sin porcentaje) |
 
-Historial permite abrir versiones y comparar dos evaluaciones de la misma norma/ámbito. Si cambian texto o alcance, se advierte que la variación numérica no demuestra mejora por sí sola.
+Un porcentaje alto en una sola norma no significa que se haya revisado toda la familia; para eso fíjese en la cobertura.
+
+## Cerrar, corregir y comparar
+
+Cuando termine una evaluación, pulse Cerrar evaluación. El sistema guarda el contenido, las respuestas y el resultado tal como están, aunque queden ítems sin responder. Una evaluación cerrada se puede consultar y exportar, pero ya no se puede modificar. Cerrarla tampoco equivale a la aceptación del cliente.
+
+Para registrar mejoras sobre una evaluación cerrada, pulse Crear corrección. Se crea un borrador nuevo, vinculado a la anterior y con sus mismas respuestas, sobre el cual puede trabajar. En cambio, si crea una evaluación nueva desde la ficha, esta toma la lista vigente del catálogo.
+
+En Organizaciones y proyectos → Historial puede abrir las versiones y comparar dos evaluaciones de la misma norma y del mismo ámbito. Si entre una y otra cambió el texto o el alcance, el sistema lo advierte, porque entonces la diferencia en el porcentaje no prueba por sí sola una mejora.
 
 ![Historial de evaluaciones.](capturas/historial.png)
 
-## Exportar PDF o CSV
+En la demostración puede ver un caso real: nuestra autoevaluación del proyecto (evaluación #3, antes) y su corrección (evaluación #4, después).
 
-Abrir la evaluación y pulsar Exportar PDF o Exportar CSV. El reporte incluye ámbito, norma/edición, ciclo, fecha/responsable, resultado, respuestas, brechas y evidencias referenciadas. El CSV puede abrirse en una hoja de cálculo; conserva Unicode y protege prefijos de fórmulas. Los reportes emitidos se conservan como datos históricos.
+## Exportar a PDF o CSV
 
-La carpeta entregables contiene un reporte de ejemplo exportado por el propio sistema.
+Dentro de la evaluación, pulse Exportar PDF o Exportar CSV. El reporte incluye el ámbito, la norma y su edición, la fecha, el responsable, el resultado, las respuestas, las brechas y las evidencias. El CSV se abre en cualquier hoja de cálculo y respeta las tildes y la ñ. Cada reporte emitido queda guardado y no cambia aunque después se modifique el catálogo.
+
+En la carpeta entregables hay un reporte de ejemplo generado con la propia aplicación.
 
 ## Administración
 
-Crear primero una familia y perfiles, luego normas, apartados, ítems y enlaces. Una norma puede asociarse con varios perfiles de su misma familia. Los apartados admiten jerarquía sin ciclos; cada ítem pertenece a un apartado de su norma. El catálogo admite una familia ajena a ISO/IEC 29110 sin cambiar código.
+Esta sección es solo para el administrador. Para cargar contenido nuevo, siga este orden: primero la familia y sus perfiles, luego las normas y, dentro de cada norma, sus apartados, ítems y enlaces. Una norma puede pertenecer a varios perfiles de su misma familia, y cada ítem pertenece a un apartado de su norma. Se puede agregar incluso una familia de normas distinta de ISO/IEC 29110 sin cambiar el código.
 
 ![Administración.](capturas/administracion.png)
 
-Archivar contenido evita su uso nuevo sin reescribir evaluaciones antiguas. Los registros con dependencias no se eliminan de forma destructiva. Usuarios y ámbitos con historial se desactivan/archivan. Siempre debe quedar un administrador activo.
+Para no perder historial, la aplicación no borra contenido que ya se usó en evaluaciones: en su lugar se archiva y deja de ofrecerse para evaluaciones nuevas. Lo mismo pasa con usuarios y ámbitos, que se desactivan. Siempre debe quedar al menos un administrador activo.
 
-## Problemas frecuentes y accesibilidad
+## Problemas frecuentes
 
-Si vence la sesión, iniciar sesión de nuevo; el máximo es ocho horas aunque haya actividad. Si el formulario vence o falla CSRF, recargar. Si hay conflicto de edición, revisar la versión nueva. Si el ámbito no aparece, revisar asignaciones. Si falta disco o se rechaza un archivo, consultar el mensaje y al administrador.
+| Situación | Qué hacer |
+| --- | --- |
+| La sesión se cerró | Vuelva a ingresar. La sesión dura 30 minutos sin actividad y como máximo 8 horas |
+| Error al enviar un formulario | Recargue la página e inténtelo otra vez |
+| Aviso de conflicto | Otra persona cambió la evaluación: recargue y revise antes de responder |
+| No aparece un ámbito | Pida al administrador que revise sus asignaciones |
+| Se rechazó un archivo | Revise el formato y el tamaño (PDF, PNG, JPEG o texto, hasta 10 MiB) |
+| Falta espacio para evidencias | Comuníquese con el administrador |
 
-Usar Tab/Shift+Tab para navegar y Enter/Espacio para activar controles. El foco tiene contorno visible. El enlace Ir al contenido aparece al enfocar. El mapa y porcentajes incluyen textos; la información no depende únicamente de color. La vista se adapta a una pantalla estrecha y permite desplazamiento horizontal en tablas.
+## Accesibilidad
+
+Toda la aplicación se puede usar con el teclado: Tab y Shift+Tab para moverse, y Enter o Espacio para activar. El elemento seleccionado siempre se ve resaltado, y al presionar Tab por primera vez aparece el enlace Ir al contenido. Los estados y porcentajes se muestran también con texto, no solo con colores, y la vista se adapta a pantallas pequeñas.

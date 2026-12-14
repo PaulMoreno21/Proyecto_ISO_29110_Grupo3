@@ -1,29 +1,74 @@
-# Guion de exposición y demostración — diez minutos
+# Guion de exposición y defensa — diez minutos
 
-La fuente editable de las diapositivas es presentacion.json. Los tiempos suman 600 segundos.
+En la defensa hay que explicar todo el proyecto, pero sobre todo la aplicación funcionando, y también cómo gestionamos el trabajo. Por eso la mayor parte del tiempo es demostración en vivo. Las diapositivas salen de docs/presentacion.json y suman exactamente 600 segundos.
 
-| Minuto aproximado | Integrante | Acción |
-| --- | --- | --- |
-| 0:00–2:15 | [Nombre 1] | Problema, alcance, familia ISO/IEC 29110 y arquitectura del sistema. |
-| 2:15–5:25 | [Nombre 2] | Demo: biblioteca → ficha del Perfil Básico → ámbito → respuesta, justificación y evidencia → tablero y fórmula. |
-| 5:25–9:00 | [Nombre 3] | Historial, corrección y comparación antes/después; exportación; pruebas y evidencias GP/IS. |
-| 9:00–10:00 | Todo el equipo | Preguntas y cierre. |
+| Tiempo | Quién | Qué se presenta | Diapositivas |
+| --- | --- | --- | --- |
+| 0:00–2:45 | [Nombre 1] | Problema, alcance, arquitectura y cómo gestionamos el proyecto | s1, s2, s3, s3b |
+| 2:45–5:55 | [Nombre 2] | Demostración: biblioteca, ficha, evaluación con evidencia y tablero | s4, s5, s6 |
+| 5:55–9:15 | [Nombre 3] | Historial y comparación, exportación, pruebas, autoevaluación y conclusiones | s7, s8, s9, s10 |
+| 9:15–10:00 | Todo el equipo | Preguntas y cierre | s11 |
 
-## Preparación antes de exponer
+## Antes de exponer
 
-Ejecutar npm ci, cargar la demostración (npm run db:migrate y npm run seed:demo) y comprobar el inicio de sesión docente, la exportación y el navegador. Tener abiertos la biblioteca, el informe de pruebas y la carpeta entregables. No proyectar el archivo .env. Si se va a probar el cierre o la corrección, hacerlo sobre una evaluación distinta de la que se usará para comparar.
+- Instalar y cargar la demostración con npm ci --ignore-scripts y npm run setup; arrancar con npm start.
+- Entrar una vez con docente@iso-guia.local (contraseña Demo-segura-29110!) y comprobar que se puede exportar un PDF.
+- Tener abiertas tres pestañas: la biblioteca, la evaluación #4 y el historial del ámbito del Grupo 3. Tener a mano la carpeta evidencias y el informe de pruebas.
+- No proyectar el archivo .env.
+- Si se va a probar el cierre o una corrección, hacerlo sobre una evaluación distinta de la #3 y la #4, que se usan para comparar.
+- Ensayar al menos una vez con cronómetro.
 
-## Recorrido
+## Qué decir en cada parte
+
+### 1. Presentación del problema (Integrante 1)
+
+Idea central: «Las normas ISO/IEC 29110 están hechas para equipos pequeños como el nuestro, pero leerlas no dice si un proyecto las aplica. Construimos una herramienta que las reúne y permite evaluarse con evidencias».
+
+- Alcance: las 14 partes de la familia, los 7 módulos de la guía y el Perfil Básico completo, con 67 tareas.
+- Arquitectura: tres capas (vistas, servicios y datos) y SQLite, que viene dentro de Node.js y no necesita otro servidor.
+
+### 2. Cómo gestionamos el proyecto (Integrante 1)
+
+Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras propias palabras:
+
+- Aplicamos el Perfil Básico a nuestro propio trabajo: GP para planificar y controlar, IS para construir y probar.
+- Roles: [quién fue GP, LT, AN, DIS y PR]. El docente es el cliente.
+- Planificación: enunciado, plan, cronograma de 3 semanas y registro de 7 riesgos (carpeta evidencias).
+- Seguimiento: reporte de avance, registro de defectos (15, de los cuales 14 están cerrados), commits de cada integrante en GitHub y pruebas antes de integrar.
+- Comunicación: [cómo se comunicaron y cada cuánto se reunieron].
+- Un problema real: [contar uno que les haya pasado y cómo lo resolvieron. Por ejemplo, que el proyecto no se podía instalar desde GitHub porque faltaba la carpeta src/data, y cómo lo descubrieron y lo corrigieron].
+
+### 3. Demostración de la aplicación (Integrante 2)
 
 1. Entrar con docente@iso-guia.local y seleccionar el ámbito en Organizaciones y proyectos.
-2. Buscar «Perfil Básico» en la biblioteca, abrir la ficha y mostrar edición, fuentes y botón de acceso.
-3. Abrir la última evaluación, marcar Parcial en un ítem y registrar la acción de mejora en el detalle. Mostrar que NA exige justificación.
-4. Adjuntar una evidencia (por ejemplo seed/evidence/ejemplo_prueba.md).
-5. Abrir el tablero: explicar numerador, denominador, estado y lista de brechas.
-6. Abrir el historial y comparar dos evaluaciones: mostrar las brechas cerradas entre la primera y la corrección.
-7. Exportar PDF/CSV y abrir el resultado.
-8. Mostrar administración y cómo se agrega otra familia de normas sin modificar código.
+2. En la biblioteca, buscar «Básico» y abrir la ficha. Mostrar la edición, el texto propio, los enlaces y el botón «Consultar en la fuente». Explicar que no guardamos copias de normas de pago.
+3. Abrir la última evaluación y marcar un ítem como Parcial. Mostrar que se guarda solo, abrir el detalle y escribir una acción de mejora.
+4. Marcar un ítem como No aplica para mostrar que el sistema pide justificación.
+5. Adjuntar una evidencia (por ejemplo, seed/evidence/ejemplo_prueba.md) y señalar el producto y el rol que indica cada ítem.
+6. Abrir el tablero: explicar la fórmula 100 × (C + 0,5 × P) / (T − NA), el estado y la lista de brechas.
 
-## Preguntas a preparar
+### 4. Historial, pruebas y autoevaluación (Integrante 3)
 
-¿Por qué T incluye los ítems sin respuesta? ¿Por qué si todo es NA no se muestra 100 %? ¿Qué diferencia hay entre tener evidencia y que sea suficiente? ¿Cómo se conserva un reporte si cambia el catálogo? ¿Cómo se protege la descarga de evidencias? ¿Cómo se respaldan y recuperan los datos? ¿Por qué SQLite y no un servidor de base de datos?
+1. En Historial, comparar la evaluación #3 (antes, 41,04 %) con la #4 (después, 67,16 %) y mostrar un ítem que pasó de No cumple a Cumple.
+2. Explicar que una evaluación cerrada ya no se puede modificar, y que para corregirla se crea una versión nueva vinculada.
+3. Exportar el PDF y abrirlo.
+4. Pruebas: 33 automatizadas y 2 recorridos en el navegador. Desde un clon pasamos de 0/33 a 33/33. Además probamos la instalación desde cero, el respaldo y Docker.
+5. Lo que falta: 9 prácticas de gestión en No cumple (actas, aprobaciones y aceptación) y el defecto de rendimiento con listas de 300 ítems.
+6. Si hay tiempo, mostrar en Administración cómo se agrega una norma sin tocar el código.
+
+## Preguntas probables y cómo responderlas
+
+| Pregunta | Respuesta corta |
+| --- | --- |
+| ¿Por qué T incluye los ítems sin responder? | Porque si no, una evaluación con una sola respuesta «Cumple» daría 100 % |
+| ¿Por qué si todo es NA no sale 100 %? | Porque no hay nada que medir: el denominador sería cero y el estado es «No aplica» |
+| ¿Tener evidencia significa que se cumple? | No. El sistema guarda la evidencia, pero decidir si es suficiente le corresponde a quien evalúa |
+| ¿Qué pasa con un reporte si cambia el catálogo? | No cambia: el reporte guarda una copia de sus datos y su huella SHA-256 |
+| ¿Se puede modificar una evaluación cerrada? | No; la base de datos lo impide con triggers. Se crea una corrección vinculada |
+| ¿Por qué SQLite y no MySQL? | Una empresa pequeña tiene pocos usuarios a la vez y le conviene una instalación sin servidor de base de datos |
+| ¿Cómo protegen las evidencias? | Se valida el tipo de archivo, se guarda con nombre aleatorio y solo se descarga con permiso |
+| ¿Cómo respaldan los datos? | Con npm run backup y npm run restore; lo probamos el 13-dic-2026 con una restauración real |
+| ¿Cómo midieron la calidad? | Con 13 métricas con fórmula y meta, medidas antes y después (informe técnico) |
+| ¿Cómo se organizaron? | [Respuesta del equipo: roles, reuniones y reparto de tareas] |
+| ¿Qué hizo cada integrante? | [Cada uno explica su parte y la relaciona con sus commits] |
+| ¿Usaron inteligencia artificial? | Sí, y lo declaramos en el informe (docs/declaracion_ia.md): para código, pruebas y borradores. Nosotros revisamos, probamos y decidimos |

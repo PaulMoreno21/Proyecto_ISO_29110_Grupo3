@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:58:49.675Z",
+  "at": "2026-12-14T20:51:05.624Z",
   "font": "Times New Roman",
   "fontSize": 12,
   "lineSpacingPoints": 18,
@@ -8,24 +8,23 @@
     {
       "file": "entregables/informe_tecnico.pdf",
       "source": "docs/informe_tecnico.md",
-      "pages": 20
+      "pages": 23
     },
     {
       "file": "entregables/manual_usuario.pdf",
       "source": "docs/manual_usuario.md",
-      "pages": 9
+      "pages": 13
     },
     {
       "file": "entregables/manual_tecnico.pdf",
       "source": "docs/manual_tecnico.md",
-      "pages": 6
+      "pages": 9
     },
     {
       "file": "entregables/informe_pruebas.pdf",
       "source": "docs/informe_pruebas.md",
-      "pages": 6
+      "pages": 8
     }
   ],
-  "slides": 11,
-  "technicalReportUpdatedAt": "2026-12-14T19:15:24.800Z"
+  "slides": 12
 }

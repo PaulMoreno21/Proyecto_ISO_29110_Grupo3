@@ -34,6 +34,8 @@ Producto de trabajo de IS.4.5 (corrección de defectos) e IS.5.5 (corrección y 
 | DEF-11 | Revisión de entregables, 13-dic-2026 | Media | Enunciado, manuales y PDF contenían textos «pendiente» y notas del proceso de redacción | Los documentos se generaron a partir de borradores sin depurar | Documentos reescritos y PDF regenerados | Búsqueda de «pendiente» en los PDF: solo la frase técnica «ocho pendientes» de la cola de contraseñas | Cerrado |
 | DEF-12 | Carga de datos, 13-dic-2026 | Baja | seed:demo se detenía con EVALUATION_CLOSED al cargar la autoevaluación del proyecto | El script asignaba la clave de la evaluación después de cerrarla, y el trigger de inmutabilidad lo impidió | scripts/seed.mjs: clave asignada antes del cierre; carga completa en una transacción | seed:demo carga las evaluaciones #3 y #4; una segunda ejecución no duplica datos | Cerrado |
 | DEF-13 | Ensayo de rendimiento, 13-dic-2026 | Media | npm run test:performance con 300 ítems y 5 sesiones: lista con mediana 2026,53 ms y máximo 2296,62 ms (límite RNF-04: 2000 ms) | El HTML de la lista pesa 489 KB y el navegador tarda en procesarlo (el servidor lo genera en unos 30 ms) | Se probó content-visibility en CSS: mediana 2532,05 ms, revertido. Propuesto: dividir la lista por proceso o cargar los formularios de evidencia bajo demanda | Lista real de 67 ítems: máximo 1095,88 ms (cumple). Lista de 300 ítems: máximo 2340,54 ms (no cumple) | Abierto |
+| DEF-14 | Prueba de instalación, 13-dic-2026 | Baja | Ante errores esperados (restaurar sobre una carpeta con datos, copia alterada), backup y restore mostraban la traza interna de Node.js en lugar de un mensaje legible | Los scripts de mantenimiento no capturaban los errores | scripts/cli-errors.mjs incluido en backup, restore, migrate, seed, unlock y setup: una línea «Error: …»; traza completa con DEBUG=1 | restore sobre carpeta con datos: «Error: Destino debe estar vacío»; copia alterada: «Error: Respaldo incompleto o corrupto»; ambos con código 1 | Cerrado |
+| DEF-15 | Prueba de instalación, 13-dic-2026 | Baja | En un equipo sin Brave, los recorridos de navegador fallaban hasta editar .env a mano | .env.example traía fija la ruta de Brave | .env.example con PLAYWRIGHT_EXECUTABLE_PATH vacío; npm run setup detecta Edge, Chrome o Brave y desactiva rutas inexistentes | Copia vacía: setup detectó Edge; npx playwright test: 2 aprobados | Cerrado |
 
 DEF-12 muestra que las protecciones del historial funcionan: el trigger de la base rechazó modificar una evaluación cerrada, incluso desde un script de mantenimiento.
 
@@ -41,14 +43,14 @@ DEF-12 muestra que las protecciones del historial funcionan: el trigger de la ba
 
 | Indicador | Valor |
 | --- | --- |
-| Defectos registrados | 13 |
-| Cerrados / abiertos | 12 / 1 (92 % cerrados) |
-| Por severidad: alta / media / baja | 5 / 6 / 2 |
-| Detectados en desarrollo / en la revisión del 13-dic-2026 | 5 / 8 |
-| Cerrados con prueba automatizada de regresión | 8 de 12 (DEF-06, DEF-08, DEF-11 y DEF-12 se verifican con comandos de comprobación) |
+| Defectos registrados | 15 |
+| Cerrados / abiertos | 14 / 1 (93 % cerrados) |
+| Por severidad: alta / media / baja | 5 / 6 / 4 |
+| Detectados en desarrollo / en la revisión del 13-dic-2026 | 5 / 10 |
+| Cerrados con prueba automatizada de regresión | 8 de 14 (DEF-06, DEF-08, DEF-11, DEF-12, DEF-14 y DEF-15 se verifican con comandos de comprobación) |
 | Defectos de alta severidad abiertos | 0 |
 
-En el informe técnico (sección «Autoevaluación del propio proyecto»), D1 corresponde a DEF-07, D2 a DEF-08, D3 a DEF-06, D4 a DEF-09, D5 a DEF-11 y D6 a DEF-13. DEF-10 y DEF-12 surgieron durante las propias correcciones.
+En el informe técnico (sección «Autoevaluación del propio proyecto»), D1 corresponde a DEF-07, D2 a DEF-08, D3 a DEF-06, D4 a DEF-09, D5 a DEF-11 y D6 a DEF-13. DEF-10 y DEF-12 surgieron durante las propias correcciones. DEF-14 y DEF-15 se detectaron en la prueba de instalación registrada en prueba_instalacion.md.
 
 | Registrado por | Rol | Fecha |
 | --- | --- | --- |

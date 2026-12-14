@@ -1,85 +1,167 @@
 # Manual técnico de instalación y operación
 
-## Requisitos y estructura
+Este manual está dirigido a quien instala, mantiene o amplía ISO-Guía 29110. Explica qué se necesita, cómo instalar la aplicación en un equipo o en Docker, cómo configurarla, respaldarla y resolver los problemas más comunes. Todos los comandos se ejecutan en una terminal abierta en la carpeta raíz del proyecto.
 
-Utilizar Node.js 22.13 o superior (probado con 22.16 y 24.15), npm y almacenamiento local con al menos 5 GiB para la demostración. La solución usa SQLite integrado en node:sqlite y un solo proceso escritor. No requiere instalar PostgreSQL, MySQL ni un contenedor separado para SQLite.
+## Requisitos y estructura del proyecto
 
-El código fuente está en src; el contenido de inserción en seed; las pruebas en tests; los comandos en scripts; los editables en docs y evidencias; los productos compartibles en entregables. Datos privados y .env quedan excluidos de Git. Mantener package-lock.json y utilizar npm ci para reproducibilidad.
+Se necesita Node.js 22.13 o superior (la aplicación se probó con las versiones 22.16 y 24.15), npm y al menos 5 GiB de espacio libre para la demostración. La base de datos es SQLite, que viene incluida en Node.js, así que no hace falta instalar PostgreSQL, MySQL ni un contenedor de base de datos. Para Docker se necesita además Docker Desktop.
 
-## Instalación local
+Las carpetas del proyecto son:
 
-1. Copiar/clonar el proyecto y abrir terminal en su raíz.
-2. Ejecutar npm ci --ignore-scripts. No se descargan navegadores automáticamente.
-3. Copiar .env.example a .env. Generar SESSION_SECRET mediante crypto.randomBytes(32) y pegar el valor sin publicarlo.
-4. Definir DATA_DIR y APP_BASE_URL; el valor predeterminado de base es http://localhost:3000.
-5. Ejecutar npm run db:migrate y npm run seed:catalog con el servicio detenido.
-6. Ejecutar npm run admin:create -- --name "Administrador" --email "admin@example.org". Introducir contraseña oculta de 12–128 caracteres. El comando no vuelve a crear un administrador cuando ya existe uno activo.
-7. Ejecutar npm start y abrir /health y /login. Crear usuarios, ámbitos y asignaciones desde administración.
+| Carpeta | Contenido |
+| --- | --- |
+| src | Código de la aplicación: rutas, servicios, datos y vistas |
+| seed | Catálogo de normas, demostración y autoevaluación del grupo |
+| scripts | Comandos de instalación, mantenimiento y generación de documentos |
+| tests | Pruebas automatizadas y recorridos en el navegador |
+| docs y evidencias | Documentos editables y productos de trabajo del Perfil Básico |
+| entregables | PDF, presentación y archivos listos para entregar |
 
-Para demo definir las tres variables DEMO_*_PASSWORD y ejecutar npm run seed:demo explícitamente en una instalación separada. Las cuentas y contraseña de ejemplo están en README. Repetir la carga no debe revertir cambios administrativos; el catálogo existente se preserva.
+El archivo .env y la carpeta data (con la base y las evidencias) no se suben a Git, porque contienen secretos y datos privados. El archivo package-lock.json sí se versiona, para que npm ci instale exactamente las mismas versiones en todos los equipos.
+
+## Instalación rápida (demostración)
+
+Son tres comandos:
+
+```
+npm ci --ignore-scripts
+npm run setup
+npm start
+```
+
+Luego se abre http://localhost:3000 en el navegador.
+
+El comando setup hace por nosotros lo que antes había que hacer a mano:
+
+1. Crea .env a partir de .env.example (si ya existe, lo conserva).
+2. Genera una clave de sesión aleatoria (SESSION_SECRET) y completa las contraseñas de las cuentas de demostración.
+3. Desactiva rutas de navegador o tipografías que no existen en el equipo y busca Edge, Chrome o Brave para las pruebas.
+4. Crea la base de datos (db:migrate) y carga la demostración (seed:demo).
+
+Se puede ejecutar varias veces sin duplicar datos ni cambiar una clave ya definida. Con npm run setup -- --sin-demo carga solo el catálogo de normas, sin cuentas de prueba.
+
+Es importante entrar siempre con la misma dirección configurada en APP_BASE_URL. Para el navegador, localhost y 127.0.0.1 son orígenes distintos; si se usa el otro, el formulario de inicio de sesión responde ORIGIN_INVALID.
+
+## Instalación paso a paso (instalación real)
+
+Para una instalación real, sin cuentas de demostración:
+
+1. Clonar o copiar el proyecto y abrir una terminal en su raíz.
+2. Ejecutar npm ci --ignore-scripts. Este comando no descarga navegadores.
+3. Copiar .env.example como .env.
+4. Generar una clave con node -e "console.log(require('crypto').randomBytes(32).toString('hex'))" y pegarla en SESSION_SECRET. Esta clave no se debe compartir ni publicar.
+5. Revisar DATA_DIR (carpeta de datos) y APP_BASE_URL (dirección de acceso; por defecto http://localhost:3000).
+6. Con la aplicación detenida, ejecutar npm run db:migrate y npm run seed:catalog.
+7. Crear el administrador con npm run admin:create -- --name "Administrador" --email "admin@ejemplo.org". El comando pide la contraseña sin mostrarla (de 12 a 128 caracteres) y no crea un segundo administrador si ya hay uno activo.
+8. Ejecutar npm start, comprobar que /health responde y entrar por /login. Desde Administración se crean los usuarios, los ámbitos y las asignaciones.
+
+Si se quiere la demostración, se definen las tres variables DEMO_*_PASSWORD y se ejecuta npm run seed:demo, de preferencia en una instalación separada de la real. Volver a cargar el catálogo no deshace los cambios que haya hecho el administrador.
 
 ## Configuración
 
-Todos los procesos cargan .env de la raíz con la API nativa de Node. El entorno exportado prevalece sobre el archivo. Los requisitos se validan según propósito: servidor necesita secreto; mantenimiento no exige fuentes tipográficas; documentos necesitan las tres variantes autorizadas de Times New Roman. Las rutas relativas de configuración se interpretan desde la raíz, no desde el directorio actual del invocador. Los argumentos de backup/restore se resuelven respecto de la terminal; ejecutar los comandos documentados desde la raíz.
+Todos los comandos leen el archivo .env de la raíz. Si una variable ya está definida en la terminal, esa tiene prioridad. Las rutas relativas se interpretan desde la raíz del proyecto, así que conviene ejecutar siempre los comandos desde ahí.
 
-| Variable | Uso |
+| Variable | Para qué sirve |
 | --- | --- |
-| PORT / APP_BASE_URL | Puerto interno local y origen válido de solicitudes |
-| DATA_DIR | Base iso-guia.sqlite, uploads, tmp, reports y logs |
-| SESSION_SECRET | Secreto aleatorio, al menos 32 bytes; nunca publicar |
-| COOKIE_SECURE / TRUST_PROXY | Cookies HTTPS y número de proxies controlados |
-| EVIDENCE_QUOTA_BYTES | Cuota acumulada de evidencias, 2147483648 predeterminada |
-| MIN_FREE_DISK_BYTES | Reserva de disco, 1073741824 predeterminada |
-| MAX_CONCURRENT_UPLOADS | Máximo de cargas físicas simultáneas, dos |
-| DOCUMENT_FONT_REGULAR/BOLD/ITALIC | Rutas a fuentes Times New Roman con licencia |
-| PLAYWRIGHT_EXECUTABLE_PATH | Navegador para pruebas/capturas; Brave fue utilizado |
+| PORT / APP_BASE_URL | Puerto de la aplicación y dirección desde la que se aceptan solicitudes |
+| DATA_DIR | Carpeta con la base iso-guia.sqlite, las evidencias, los reportes y los registros |
+| SESSION_SECRET | Clave aleatoria de al menos 32 bytes; nunca se publica |
+| COOKIE_SECURE / TRUST_PROXY | Cookies solo por HTTPS y número de proxies de confianza delante de la aplicación |
+| EVIDENCE_QUOTA_BYTES | Espacio total para evidencias (por defecto 2 GiB) |
+| MIN_FREE_DISK_BYTES | Espacio libre mínimo que se reserva en el disco (por defecto 1 GiB) |
+| MAX_CONCURRENT_UPLOADS | Cargas de archivos simultáneas (por defecto 2) |
+| DOCUMENT_FONT_REGULAR / BOLD / ITALIC | Tipografías Times New Roman para generar los documentos PDF |
+| PLAYWRIGHT_EXECUTABLE_PATH | Navegador para las pruebas y capturas; npm run setup lo detecta si está vacío |
 
-En producción usar HTTPS y COOKIE_SECURE=true. Exponer únicamente el puerto web tras un proxy de confianza. No servir DATA_DIR como carpeta estática. Los nombres físicos de evidencia son UUID y se descargan únicamente tras autorización.
+Cada comando valida solo lo que necesita: el servidor exige la clave de sesión, los comandos de mantenimiento no piden tipografías y la generación de documentos sí las exige.
 
-## Despliegue con Docker Compose
+En un servidor real se debe usar HTTPS con COOKIE_SECURE=true, exponer solo el puerto web detrás de un proxy de confianza y nunca publicar la carpeta DATA_DIR. Las evidencias se guardan con nombres aleatorios y solo se descargan después de comprobar los permisos.
 
-Crear .env con secreto/origen, ejecutar docker compose build, luego docker compose run --rm app npm run db:migrate y docker compose run --rm app npm run seed:catalog. Inicializar administrador con el comando de consola en docker compose run --rm app y activar docker compose up -d. El volumen iso_data conserva base y archivos. Las variables demo no se transmiten automáticamente: deben pasarse con -e desde el entorno de terminal si se desea esa carga.
+## Instalación con Docker Compose
 
-La configuración se valida con docker compose config --quiet. Si Docker Desktop no está disponible, usar la instalación local con Node.js descrita arriba.
+Con Docker la aplicación corre dentro de un contenedor y SQLite funciona dentro de él, sin otro servicio. Pasos:
 
-## Arquitectura y extensión
+1. Abrir Docker Desktop y tener un .env con SESSION_SECRET (npm run setup lo genera).
+2. Construir la imagen con docker compose build. La imagen parte de node:24.15.0-bookworm-slim, instala solo las dependencias de producción y ejecuta la aplicación con un usuario sin privilegios (node).
+3. Crear la base: docker compose run --rm app npm run db:migrate.
+4. Cargar el contenido. Para una instalación real: docker compose run --rm app npm run seed:catalog y luego docker compose run --rm app npm run admin:create -- --name "Administrador" --email "admin@ejemplo.org". Para la demostración, en cambio: docker compose run --rm -e DEMO_ADMIN_PASSWORD -e DEMO_EVALUATOR_PASSWORD -e DEMO_CONSULTANT_PASSWORD app npm run seed:demo, con esas variables definidas antes en la terminal. Se pasan con -e porque Compose no envía al contenedor todas las variables del .env.
+5. Iniciar con docker compose up -d. Con docker compose ps se ve el estado, que pasa a «healthy» cuando la aplicación responde en /health.
 
-Las vistas no consultan SQL. Las rutas validan contratos y llaman servicios; los servicios aplican permisos, cálculo, transacciones y copias; repositorios/datos ejecutan SQL parametrizado y migraciones. El módulo compliance contiene reglas puras. Las pruebas usan inyección de base, configuración y reloj.
+Los datos se guardan en el volumen iso_data, montado en /app/data, y son independientes de la carpeta data de la instalación local. docker compose down detiene el servicio sin borrar los datos; docker compose down -v sí borra el volumen. Las migraciones y cargas se hacen con el servicio detenido (docker compose stop), porque comparten el bloqueo de instalación con el servidor. Para ver los registros se usa docker compose logs --tail=100 app.
+
+Prueba registrada el 13-dic-2026 con Docker 29.8.1 en Windows 11: la imagen (241 MB) se construyó en 34 s; la migración y la demostración se cargaron dentro del contenedor; el estado llegó a «healthy» en menos de 10 s; se inició sesión como docente@iso-guia.local y se emitió un reporte PDF de 71 KB desde el navegador. Después de docker compose down y up, la base conservaba 3 usuarios, 4 evaluaciones y el reporte emitido. El detalle está en evidencias/prueba_instalacion.md.
+
+## Publicación en un servidor
+
+La aplicación se puede publicar en cualquier servidor o plataforma que ejecute contenedores Docker y ofrezca almacenamiento persistente montado en /app/data. Sin ese almacenamiento, la base SQLite y las evidencias se perderían en cada reinicio, por eso no sirven los planes gratuitos con disco temporal.
+
+1. Crear el servicio a partir del repositorio de GitHub, usando el Dockerfile de la raíz.
+2. Montar un disco persistente en /app/data.
+3. Definir las variables: NODE_ENV=production, un SESSION_SECRET nuevo (no el de desarrollo), APP_BASE_URL con la dirección pública https, COOKIE_SECURE=true y TRUST_PROXY=1 si la plataforma pone un proxy delante.
+4. Ejecutar una vez npm run db:migrate y npm run seed:catalog desde la consola de la plataforma, crear el administrador y reiniciar el servicio.
+5. Comprobar /health y el inicio de sesión, y anotar la dirección pública en el README.
+
+La cuenta en la plataforma de publicación debe crearla el equipo; esta versión no incluye un despliegue público.
+
+## Cómo está construida y cómo ampliarla
+
+El código está organizado en capas. Las vistas solo muestran datos y nunca consultan la base directamente. Las rutas validan lo que llega y llaman a los servicios. Los servicios aplican los permisos, el cálculo, las transacciones y las copias de cada evaluación. Por último, la capa de datos ejecuta SQL con parámetros y las migraciones. El cálculo del cumplimiento está en src/services/compliance.mjs y no depende de nada más, lo que facilita probarlo.
 
 ![Arquitectura implementada.](diagramas/arquitectura.png)
 
-Agregar familias, perfiles, normas, apartados, ítems y enlaces desde Administración. No cambiar código para contenido compatible con la fórmula aprobada. Agregar una fórmula distinta sí requiere desarrollo y validación. La relación norma–perfil se mantiene desde el formulario de norma; se verifica misma familia.
+Para agregar normas, perfiles o ítems no hace falta programar: se hace desde Administración, o editando seed/catalog.json y ejecutando npm run seed:catalog (lo que ya existe se conserva). Solo si se quisiera una fórmula de cálculo distinta habría que modificar el código y volver a validarlo.
 
-La migración inicial registra esquema 1, claves, índices, dominios y triggers históricos. Una actualización futura debe incorporar una migración nueva respaldada y no alterar el script ya aplicado en instalaciones reales.
+La migración inicial crea el esquema versión 1, con sus claves, índices, restricciones y triggers. Si en el futuro se cambia la base, se debe agregar una migración nueva, y no modificar la que ya se aplicó en instalaciones reales.
 
 ## Sesiones, permisos y archivos
 
-Usuarios tienen rol global y membresías de ámbito. Consultores no escriben respuestas aunque manipulen URL o formulario. Las cargas y operaciones que esperan un hash vuelven a comprobar identidad/permisos al confirmar. La desactivación o cambio de contraseña revoca el acceso.
+Cada usuario tiene un rol general (administrador, evaluador o consultor) y una lista de ámbitos asignados. Un consultor no puede escribir respuestas aunque modifique la dirección o el formulario. Al terminar operaciones largas, como subir un archivo, el sistema vuelve a comprobar que el usuario sigue activo y con permiso. Desactivar un usuario o cambiar su contraseña corta su acceso.
 
-Express-session utiliza SQLite, idle de 30 minutos y máximo absoluto de ocho horas. Registros de revocación impiden recrear SID por peticiones tardías. No reemplazar el almacén por MemoryStore en una instalación persistente. Si se rota SESSION_SECRET, las cookies previas dejan de validarse.
+Las sesiones se guardan en SQLite: se cierran tras 30 minutos sin actividad y duran como máximo 8 horas. Un registro de sesiones revocadas evita que una petición tardía reviva una sesión cerrada. Si se cambia SESSION_SECRET, todas las sesiones abiertas dejan de valer.
 
-Scrypt usa N=131072, r=8, p=1 y maxmem=256 MiB, dos derivaciones activas y ocho en cola. Presupuestar memoria para esos límites además del proceso y las cargas. No bajar parámetros silenciosamente ante fallos de memoria.
+Las contraseñas se protegen con scrypt (N=131072, r=8, p=1), que usa bastante memoria a propósito para dificultar los ataques. Por eso la aplicación calcula como máximo dos a la vez y deja ocho en espera, y conviene que el servidor tenga memoria suficiente para eso.
 
-Uploads admite cinco referencias por respuesta y 10 MiB por archivo. Se valida contenido y extensión, se sincroniza temporal y se confirma movimiento/SQLite con compensación ante fallos ordinarios. El arranque mueve archivos huérfanos a revisión y elimina temporales abandonados. Huérfanos cuentan en cuota. Retirar referencias no purga archivos físicos; diseñar una política de retención antes de una operación prolongada.
+Cada respuesta admite hasta cinco evidencias de hasta 10 MiB. El sistema valida el contenido real y la extensión del archivo, lo guarda primero como temporal y solo lo confirma cuando la base registró sus datos; si algo falla en medio, deshace el paso. Al arrancar, limpia los temporales abandonados y aparta los archivos sin registro para revisarlos (cuentan en la cuota). Retirar una evidencia no borra el archivo físico; para una operación de largo plazo habría que definir una política de retención.
 
 ## Respaldo, restauración y bloqueo
 
-Detener el servicio antes de npm run backup -- --output RUTA_FUERA_DEL_ORIGEN. El comando adquiere el mismo bloqueo de instalación, cierra SQLite tras checkpoint y copia base/evidencias/reportes/logs. El manifiesto lista rutas, tamaños, SHA-256, versión de app y esquema. Mantener el respaldo fuera del directorio vivo y con permisos restrictivos: puede contener evidencias privadas.
+Para respaldar, primero se detiene la aplicación y luego se ejecuta npm run backup -- --output RUTA, con una ruta fuera de la carpeta de datos. El comando copia la base, las evidencias, los reportes y los registros, y crea un manifiesto con el tamaño y la huella SHA-256 de cada archivo. El respaldo puede contener evidencias privadas, así que debe guardarse en un lugar protegido.
 
-Restaurar con npm run restore -- --input RESPALDO --target DESTINO_LIMPIO. No sobreescribe una instalación no vacía. Valida rutas, huellas, compatibilidad e integridad; limpia sesiones de la copia restaurada. Cambiar DATA_DIR hacia la instalación recuperada solo después de verificarla.
+Para restaurar se usa npm run restore -- --input RESPALDO --target CARPETA_VACÍA. El comando nunca sobrescribe una instalación con datos: valida las huellas y la integridad, y limpia las sesiones de la copia. Después de verificar la copia restaurada, se cambia DATA_DIR para apuntar a ella.
 
-Si el proceso se interrumpe puede quedar .installation.lock. No borrarlo por antigüedad. Detener todos los procesos locales/contenedores que monten el volumen, comprobar que el PID registrado terminó y esperar más de 15 segundos sin heartbeat. Para el mismo host usar npm run maintenance:unlock -- --confirm-service-stopped --token TOKEN_DEL_OWNER. Si host/PID no puede verificarse desde ese espacio de procesos, el comando falla cerrado. La recuperación manual debe realizarse con todos los procesos detenidos, revisar owner.json, retirar solo los archivos conocidos de la marca y el directorio vacío; nunca ejecutar borrado recursivo sobre DATA_DIR. Una restauración fallida conserva marca de incompleto y requiere inspección antes de arrancar.
+Probamos este procedimiento el 13-dic-2026: el respaldo (5 archivos, 476 KB) se restauró con los mismos datos en todas las tablas, y se rechazaron tanto la restauración sobre una carpeta con datos como una copia alterada (evidencias/prueba_instalacion.md).
 
-## Pruebas y generación documental
+Los comandos de mantenimiento (backup, restore, migrate, seed, unlock y setup) muestran los errores esperados en una sola línea, por ejemplo «Error: Destino debe estar vacío». Con DEBUG=1 muestran el detalle técnico completo.
 
-Ejecutar npm test para Node; npm run test:e2e para navegador; npm run test:performance para carga sintética aislada. verify:content comprueba que estén las catorce partes, al menos cinco ítems por norma y los trece mínimos del Perfil Básico; además informa si el inventario de 67 tareas del Básico ya fue contrastado con el texto oficial (campos full_text_verified e inventory_complete de seed/basic-task-index.json). verify:links consulta las fuentes oficiales y registra fecha y resultado de cada enlace.
+Mientras la aplicación o un comando de mantenimiento trabajan, existe una marca de bloqueo (.installation.lock) que impide que dos procesos usen los mismos datos a la vez. Si el proceso se cierra de golpe, la marca puede quedar. En ese caso:
 
-Con servidor demo activo, export:example usa las rutas HTTP para PDF/CSV y capture obtiene pantallas reales. docs:build genera Mermaid, PDF académicos y presentación. Requiere las fuentes configuradas y navegador para diagramas. check:artifacts comprueba estructura, archivos y correspondencia. Revisar visualmente páginas/diapositivas antes de entregar.
+1. Detener todos los procesos o contenedores que usen esa carpeta de datos y comprobar que el proceso indicado en owner.json terminó.
+2. Esperar más de 15 segundos.
+3. Ejecutar npm run maintenance:unlock -- --confirm-service-stopped --token TOKEN, con el token que figura en owner.json.
 
-No modificar datos reales al ejecutar pruebas: utilizan directorios temporales. Las capturas se generan con las cuentas de demostración. Mantener resultados resumidos junto con editables y evitar incluir secretos, node_modules o respaldos privados en Git.
+Si no se puede verificar el proceso desde ese equipo, el comando se niega a continuar por seguridad. Nunca se debe borrar la carpeta de datos completa para quitar la marca. Una restauración fallida deja una marca de incompleta y hay que revisarla antes de arrancar.
 
-## Diagnóstico y extensión
+## Pruebas y generación de documentos
 
-INSTALLATION_BUSY indica que otro proceso mantiene la instalación; detenerlo en vez de quitar su marca. VERSION_CONFLICT requiere recarga consciente. STORAGE_LIMIT indica cuota/reserva agotada; ampliar almacenamiento o revisar política preservando historia. EVIDENCE_UNAVAILABLE indica archivo ausente/huella distinta; recuperar desde respaldo sin reescribir evaluación cerrada.
+| Comando | Qué hace |
+| --- | --- |
+| npm test | Ejecuta las 33 pruebas automatizadas |
+| npm run test:e2e | Recorre la aplicación en el navegador (2 recorridos) |
+| npm run test:performance | Mide tiempos de carga con datos sintéticos |
+| npm run verify:content | Comprueba las 14 partes, los ítems por norma y los 13 mínimos del Perfil Básico, e informa si las 67 tareas ya se cotejaron con el texto oficial |
+| npm run verify:links | Consulta las fuentes oficiales y registra la fecha y el resultado |
+| npm run docs:build | Genera los diagramas, los PDF y la presentación (requiere las tipografías y un navegador) |
+| npm run check:artifacts | Revisa que los entregables estén completos |
 
-Para ampliar el contenido, registrar las nuevas normas o ítems desde Administración o editar seed/catalog.json y volver a ejecutar npm run seed:catalog; las ediciones administrativas existentes se conservan.
+Con la aplicación de demostración en marcha, npm run export:example genera el reporte de ejemplo usando la propia aplicación y npm run capture toma las capturas de pantalla. Las pruebas trabajan en carpetas temporales, así que no tocan los datos reales. Antes de entregar conviene revisar a simple vista las páginas y las diapositivas generadas.
+
+## Mensajes de error frecuentes
+
+| Mensaje | Qué significa y qué hacer |
+| --- | --- |
+| INSTALLATION_BUSY | Otro proceso está usando la instalación. Detenerlo en lugar de quitar su marca |
+| ORIGIN_INVALID | Se entró por una dirección distinta de APP_BASE_URL. Usar la misma dirección |
+| VERSION_CONFLICT | Otra persona cambió la evaluación. Recargar y revisar antes de volver a guardar |
+| STORAGE_LIMIT | Se agotó la cuota o la reserva de disco. Ampliar el almacenamiento sin borrar historial |
+| EVIDENCE_UNAVAILABLE | Falta un archivo o su huella no coincide. Recuperarlo desde un respaldo |
+| No existe dockerDesktopLinuxEngine | Docker Desktop no está iniciado. Abrirlo y comprobar que use contenedores Linux |

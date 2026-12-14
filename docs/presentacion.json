@@ -43,8 +43,21 @@
    ],
    "image": "docs/diagramas/arquitectura.png",
    "speaker": 1,
-   "seconds": 55,
+   "seconds": 40,
    "notes": "Mostrar capas; explicar por qué SQLite no requiere otro contenedor."
+  },
+  {
+   "id": "s3b",
+   "title": "Cómo gestionamos el proyecto",
+   "bullets": [
+    "Perfil Básico aplicado a nosotros: GP para planificar y controlar, IS para construir y probar",
+    "Roles GP, LT, AN, DIS, PR; el docente como cliente. Plan, cronograma y 7 riesgos",
+    "Seguimiento con reporte de avance, registro de 15 defectos y commits en GitHub"
+   ],
+   "image": null,
+   "speaker": 1,
+   "seconds": 45,
+   "notes": "Contar cómo se repartieron los roles y el trabajo, cómo se comunicaron y qué registros llevan (carpeta evidencias). Mencionar un problema real que tuvieron y cómo lo resolvieron. Enlazar con la autoevaluación que se muestra al final."
   },
   {
    "id": "s4",
@@ -134,7 +147,7 @@
    ],
    "image": null,
    "speaker": 3,
-   "seconds": 45,
+   "seconds": 30,
    "notes": "Cerrar con los resultados y las mejoras propuestas."
   },
   {
@@ -147,7 +160,7 @@
    ],
    "image": null,
    "speaker": 1,
-   "seconds": 60,
+   "seconds": 45,
    "notes": "Reservar tiempo para preguntas y mostrar inventario de archivos si se solicita."
   }
  ]

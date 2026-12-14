@@ -16,7 +16,20 @@ Aplicación web que funciona como biblioteca digital de la familia ISO/IEC 29110
 
 ## Instalación rápida
 
-Requisitos: Node.js 22.13 o superior (probado con 22.16 y 24.15) y npm.
+Requisitos: Node.js 22.13 o superior (probado con 22.16 y 24.15) y npm. Tres comandos:
+
+```powershell
+npm ci --ignore-scripts
+npm run setup
+npm start
+```
+
+`npm run setup` crea `.env` desde `.env.example`, genera un `SESSION_SECRET` aleatorio, define las contraseñas de las cuentas de demostración, detecta un navegador para las pruebas (Edge, Chrome o Brave), instala el esquema y carga la demostración. Se puede repetir sin duplicar datos y no cambia un `.env` ya configurado. Con `npm run setup -- --sin-demo` se carga solo el catálogo.
+
+El 13-dic-2026 se probó desde una copia vacía del repositorio: `npm ci` tardó 36 s y `npm run setup` 10 s (detalle en [evidencias/prueba_instalacion.md](evidencias/prueba_instalacion.md)).
+
+<details>
+<summary>Instalación paso a paso (sin <code>setup</code>)</summary>
 
 ```powershell
 npm ci --ignore-scripts
@@ -37,6 +50,8 @@ npm run db:migrate
 npm run seed:demo
 npm start
 ```
+
+</details>
 
 Abrir **http://localhost:3000**.
 
@@ -100,6 +115,8 @@ docker compose down               # Retirar contenedor y red, conservando el vol
 SQLite funciona dentro del contenedor de la aplicación, sin otro servicio de base de datos. El volumen persistente `iso_data` se monta en `/app/data` y conserva la base y las evidencias. Estos datos son independientes de la carpeta `data` utilizada por la instalación local. No utilizar `docker compose down -v` si se desean conservar: esa opción elimina el volumen.
 
 Si aparece `INSTALLATION_BUSY`, comprobar que el servicio esté detenido antes del mantenimiento. Si quedó una marca tras un cierre inesperado, seguir la recuperación segura del [manual técnico](docs/manual_tecnico.md#respaldo-restauración-y-bloqueo). Si Docker informa que no existe `dockerDesktopLinuxEngine`, iniciar Docker Desktop y comprobar que el motor Linux esté disponible.
+
+Este procedimiento se probó el 13-dic-2026 con Docker 29.8.1: la imagen (241 MB) se construyó en 34 s, el contenedor quedó en estado «healthy», se inició sesión y se emitió un reporte PDF desde el navegador, y los datos se conservaron después de `docker compose down` y `docker compose up -d`. El registro está en [evidencias/prueba_instalacion.md](evidencias/prueba_instalacion.md).
 
 ## Guía de uso
 

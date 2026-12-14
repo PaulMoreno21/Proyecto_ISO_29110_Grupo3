@@ -9,6 +9,7 @@
   },
   "scripts": {
     "start": "node src/server.mjs",
+    "setup": "node scripts/setup.mjs",
     "db:migrate": "node scripts/migrate.mjs",
     "admin:create": "node scripts/bootstrap-admin.mjs",
     "maintenance:unlock": "node scripts/unlock.mjs",

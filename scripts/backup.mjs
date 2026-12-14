@@ -1,3 +1,4 @@
+import './cli-errors.mjs';
 import {parseArgs} from 'node:util';
 import {loadConfig} from '../src/config.mjs';
 import {backup} from '../src/services/backup.mjs';

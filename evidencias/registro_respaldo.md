@@ -15,3 +15,6 @@ El repositorio de código se respalda en GitHub con cada push. La prueba automat
 | --- | --- | --- | --- | --- |
 | [fecha] | [Nombre] | Código | GitHub (push a main) | — |
 | [fecha] | [Nombre] | Base de datos | ./backups/[fecha] | [Sí / No] |
+| 13-dic-2026 | Prueba asistida por IA; revisa [Nombre] | Base de datos y evidencias (5 archivos, 476 KB) | Carpeta temporal respaldo-2026-12-13 | Sí: mismos conteos en 7 tablas, integrity_check ok, servidor /health ok. Copia alterada y destino no vacío rechazados |
+
+El detalle de la prueba del 13-dic-2026 está en [prueba_instalacion.md](prueba_instalacion.md).

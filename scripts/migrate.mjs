@@ -1,3 +1,4 @@
+import './cli-errors.mjs';
 import {loadConfig} from '../src/config.mjs';
 import {acquireInstallationLock} from '../src/data/installation-lock.mjs';
 import {openDatabase} from '../src/data/database.mjs';
