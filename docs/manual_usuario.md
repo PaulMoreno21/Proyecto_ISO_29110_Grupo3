@@ -28,7 +28,7 @@ El mapa organiza enlaces por conceptos/perfiles, evaluación/certificación y gu
 
 ## Ficha y acceso al documento oficial
 
-La ficha conserva la edición de la actividad y puede enlazar una sucesora separada. Descargar o consultar norma abre una fuente externa: junto al botón se indica si el acceso es gratuito, de pago o institucional. La aplicación no incluye copias de normas protegidas por derechos de autor.
+La ficha conserva la edición de la actividad y puede enlazar una sucesora separada. Cada enlace de la ficha abre una fuente externa: el botón dice «Descargar o consultar» cuando el acceso es gratuito y «Consultar en la fuente» cuando es de pago. Junto al botón se indican el tipo de acceso, el resultado de la comprobación y su fecha. Además de la ficha de iso.org, cada norma enlaza su ficha verificada en IEC Webstore, que muestra la edición vigente y el precio. La aplicación no incluye copias de normas protegidas por derechos de autor.
 
 ![Ficha del Perfil Básico.](capturas/ficha.png)
 

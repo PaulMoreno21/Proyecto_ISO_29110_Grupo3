@@ -48,8 +48,36 @@ OWASP Foundation. (s. f.). Password Storage Cheat Sheet. https://cheatsheetserie
 
 SQLite. (s. f.). SQLite Backup API. https://www.sqlite.org/backup.html
 
-## Estado de acceso observado
+## Verificación manual de enlaces y tipos de acceso (13-dic-2026)
 
-Los catálogos fueron identificados mediante navegación web. La repetición HTTP automatizada final devolvió 403 para las fichas ISO y timeout para la fuente universitaria; esos resultados no demuestran enlaces inexistentes. La fuente universitaria sí se pudo consultar por solicitud local con mayor tiempo de conexión. Guardar ambos resultados y repetir en un navegador antes de entregar. Los tipos free/paid/unknown describen condiciones observadas previamente en las fichas y se deben confirmar al usar cada botón. No confundir un HTTP 200 de HTML de licencia con un PDF/ZIP de norma.
+Método. La verificación automática (npm run verify:links) no puede confirmar las fichas de iso.org: el sitio responde a los clientes automatizados con una verificación anti-bots (HTTP 403), y ese resultado no demuestra que el enlace no exista. Por eso cada publicación se verificó a mano en un navegador, en IEC Webstore, la tienda oficial que también comercializa las normas ISO/IEC del comité JTC 1. Se buscó «29110», incluyendo las publicaciones reemplazadas, y se registraron la edición, el estado y el precio publicados. El tipo de acceso se deduce del precio: CHF 0 es gratuito y un precio mayor que cero es de pago. El antiguo sitio de normas gratuitas de ISO (standards.iso.org/ittf/PubliclyAvailableStandards) está cerrado e indica que esas normas se obtienen ahora sin costo en las tiendas de ISO e IEC.
 
-La ficha oficial del Perfil Básico 2011 y su edición sucesora de 2025 se enlazan desde el sistema.
+| Parte | Edición verificada | Estado | Precio (CHF) | Acceso | Ficha IEC Webstore |
+| --- | --- | --- | --- | --- | --- |
+| 29110-1-1 | 2024, ed. 1.0 | Vigente | 0 | Gratuito | publication/95156 |
+| 29110-1-2 | 2024, ed. 1.0 | Vigente | 0 | Gratuito | publication/95155 |
+| 29110-2-1 | 2015, ed. 1.0 + Amd 1:2022 | Vigente | 159 (+18 la enmienda) | De pago | publication/23686 y 75210 |
+| TR 29110-3-1 | 2020, ed. 2.0 | Vigente | 227 | De pago | publication/66949 |
+| 29110-3-2 | 2018, ed. 1.0 + Amd 1:2025 | Vigente | 135 (+18 la enmienda) | De pago | publication/63070 y 109498 |
+| 29110-4-1 | 2018, ed. 2.0 | Vigente | 100 | De pago | publication/63001 |
+| TR 29110-5-1-1 | 2012, ed. 1.0 | Reemplazada el 18-feb-2025 por 29110-5-1-1:2025 | 67 (2025: 0) | De pago (2025: gratuita) | publication/11346 (2025: 105847) |
+| TR 29110-5-1-2 | 2011, ed. 1.0 | Reemplazada el 18-feb-2025 por 29110-5-1-2:2025 | 67 (2025: 0) | De pago (2025: gratuita) | publication/11347 (2025: 105848) |
+| TR 29110-5-1-3 | 2017, ed. 1.0 | Vigente | 204 | De pago | publication/60040 |
+| TR 29110-5-1-4 | 2018, ed. 1.0 | Vigente | 227 | De pago | publication/63071 |
+| TR 29110-5-3 | 2018, ed. 1.0 | Vigente | 159 | De pago | publication/62619 |
+| 29110-5-4 | 2025, ed. 1.0 | Vigente | 0 | Gratuito | publication/109918 |
+| TR 29110-5-6-1 | 2015, ed. 1.0 | Vigente | 0 | Gratuito | publication/23861 |
+| TR 29110-5-6-2 | 2014, ed. 1.0 | Vigente | 0 | Gratuito | publication/11348 |
+
+Todas las fichas IEC tienen la dirección base https://webstore.iec.ch/en/publication/ seguida del número de la tabla.
+
+Hallazgos de la verificación:
+
+1. Las ediciones de los perfiles de Entrada (2012) y Básico (2011) que pide la guía de la actividad fueron retiradas el 18-feb-2025 y reemplazadas por ediciones 2025, que son gratuitas. El sistema conserva la edición de la actividad y enlaza la sucesora como referencia complementaria.
+2. La enmienda 1:2025 de 29110-3-2 se titula «Removal of requirement for 3-year recertification», es decir, elimina el requisito de recertificación cada tres años.
+3. La parte 29110-2-1 tiene una enmienda 1:2022 («Update of references and editorial improvements») que no figuraba en el catálogo inicial; se agregó como enlace de enmienda.
+4. El tipo de acceso de 29110-5-1-1:2012, antes «por confirmar», se corrigió a «de pago» (CHF 67).
+5. El PDF académico de VŠE Praga abre en el navegador (50 páginas); el error automático anterior se debió al tiempo de espera.
+6. La familia vigente tiene 26 publicaciones en IEC Webstore; además de las 14 partes de la Tabla 6 existen, por ejemplo, 29110-2-2, 3-3, 3-4, 4-2, 4-3, 5-2-1, 5-5, 5-6-3, 5-6-4 y 7-1. El administrador puede agregarlas desde el sistema.
+
+Cada ficha del sistema muestra estos datos: el enlace oficial de iso.org, la ficha verificada de IEC Webstore, el tipo de acceso y la fecha de comprobación. Los precios pueden cambiar, por lo que se recomienda repetir la verificación antes de la defensa y registrar la fecha.

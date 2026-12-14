@@ -2,41 +2,41 @@
   {
     "file": "docs/capturas/login.png",
     "url": "http://localhost:3123/login",
-    "at": "2026-12-13T23:44:21.707Z"
+    "at": "2026-12-14T01:58:14.916Z"
   },
   {
     "file": "docs/capturas/biblioteca.png",
     "url": "http://localhost:3123/library",
-    "at": "2026-12-13T23:44:22.980Z"
+    "at": "2026-12-14T01:58:16.065Z"
   },
   {
     "file": "docs/capturas/mapa.png",
     "url": "http://localhost:3123/map",
-    "at": "2026-12-13T23:44:23.201Z"
+    "at": "2026-12-14T01:58:16.305Z"
   },
   {
     "file": "docs/capturas/ficha.png",
     "url": "http://localhost:3123/norms/8",
-    "at": "2026-12-13T23:44:23.632Z"
+    "at": "2026-12-14T01:58:16.751Z"
   },
   {
     "file": "docs/capturas/evaluacion.png",
     "url": "http://localhost:3123/evaluations/1",
-    "at": "2026-12-13T23:44:24.068Z"
+    "at": "2026-12-14T01:58:17.160Z"
   },
   {
     "file": "docs/capturas/tablero.png",
     "url": "http://localhost:3123/scopes/1/dashboard",
-    "at": "2026-12-13T23:44:24.302Z"
+    "at": "2026-12-14T01:58:17.522Z"
   },
   {
     "file": "docs/capturas/historial.png",
     "url": "http://localhost:3123/scopes/1/history",
-    "at": "2026-12-13T23:44:24.487Z"
+    "at": "2026-12-14T01:58:17.728Z"
   },
   {
     "file": "docs/capturas/administracion.png",
     "url": "http://localhost:3123/admin",
-    "at": "2026-12-13T23:44:24.596Z"
+    "at": "2026-12-14T01:58:17.862Z"
   }
 ]

@@ -72,13 +72,13 @@ Claves foráneas, restricciones de dominio e índices impiden relaciones incompa
 
 ## Implementación de los módulos
 
-La biblioteca permite buscar por código, título y contenido, filtrar familia/tipo/perfil y abrir fichas. El mapa utiliza enlaces textuales distribuidos gráficamente por propósito, con navegación de teclado. La ficha presenta propósito, introducción, audiencia, contenido, perfiles y enlaces externos con notas de acceso y verificación.
+La biblioteca permite buscar por código, título y contenido, filtrar familia/tipo/perfil y abrir fichas. El mapa utiliza enlaces textuales distribuidos gráficamente por propósito, con navegación de teclado. La ficha presenta propósito, introducción, audiencia, contenido, perfiles y enlaces externos con notas de acceso y verificación. Los enlaces se verificaron a mano el 13-dic-2026 en IEC Webstore, porque iso.org bloquea la verificación automática. De las 14 partes, 5 son gratuitas y 9 de pago. Las ediciones 2011 y 2012 de los perfiles Básico y de Entrada fueron reemplazadas en 2025 por ediciones gratuitas, que la ficha enlaza como referencia complementaria. El detalle está en docs/referencias.md.
 
 ![Figura 3. Biblioteca real con las catorce partes cargadas.](capturas/biblioteca.png)
 
 Administración permite altas y ediciones de familias, perfiles, normas, apartados, ítems y enlaces, además de usuarios y ámbitos. Las relaciones norma–perfil se editan en la norma y se validan dentro de su familia. Cambiar de norma un apartado con hijos se rechaza para conservar la jerarquía. Las semillas son de inserción: una nueva ejecución conserva cambios y archivos administrativos.
 
-Las listas copian la edición y el texto al crearse. Una respuesta guarda valor, responsable, fecha, observación y acción. NA requiere una explicación. Las escrituras comparan una revisión optimista; un formulario obsoleto recibe conflicto en vez de sobrescribir cambios de otra sesión. El cierre usa la misma comprobación.
+Cada ítem de las listas indica el producto de trabajo que lo evidencia y el rol responsable. Por ejemplo, GP.1.9 pide un «Registro de riesgos: descripción, probabilidad, impacto, respuesta y responsable» a cargo de GP y LT, e IS.3.7 pide un «Registro de trazabilidad: requisitos → elementos de diseño → casos de prueba» a cargo de DIS. En el Perfil Básico los roles son los de la guía: GP, LT, AN, DIS, PR, CL y ET. En las otras partes se usan los roles propios de su contexto, como evaluador, dirección de la entidad o gestor del servicio. Las listas copian la edición y el texto al crearse. Una respuesta guarda valor, responsable, fecha, observación y acción. NA requiere una explicación. Las escrituras comparan una revisión optimista; un formulario obsoleto recibe conflicto en vez de sobrescribir cambios de otra sesión. El cierre usa la misma comprobación.
 
 ![Figura 4. Lista de verificación de una evaluación del Perfil Básico.](capturas/evaluacion.png)
 
