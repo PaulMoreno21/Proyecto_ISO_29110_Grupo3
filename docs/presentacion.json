@@ -2,9 +2,10 @@
  "schemaVersion": 1,
  "title": "ISO-Guía 29110",
  "team": [
-  "[Nombre 1]",
-  "[Nombre 2]",
-  "[Nombre 3]"
+  "Anabel Dávila",
+  "Paul Moreno",
+  "Diana Guerra",
+  "Simone Medina"
  ],
  "slides": [
   {
@@ -13,7 +14,7 @@
    "bullets": [
     "Biblioteca, autoevaluación y evidencia trazable",
     "Aseguramiento de la Calidad del Software · ESPE",
-    "Equipo: [Nombre 1], [Nombre 2], [Nombre 3]"
+    "Anabel Dávila, Paul Moreno, Diana Guerra, Simone Medina"
    ],
    "image": null,
    "speaker": 1,
@@ -51,13 +52,13 @@
    "title": "Cómo gestionamos el proyecto",
    "bullets": [
     "Perfil Básico aplicado a nosotros: GP para planificar y controlar, IS para construir y probar",
-    "Roles GP, LT, AN, DIS, PR; el docente como cliente. Plan, cronograma y 7 riesgos",
+    "Roles: GP Anabel, LT Paul, AN Simone, DIS Diana; los cuatro programamos. Cliente: el docente",
     "Seguimiento con reporte de avance, registro de 15 defectos y commits en GitHub"
    ],
    "image": null,
    "speaker": 1,
    "seconds": 45,
-   "notes": "Contar cómo se repartieron los roles y el trabajo, cómo se comunicaron y qué registros llevan (carpeta evidencias). Mencionar un problema real que tuvieron y cómo lo resolvieron. Enlazar con la autoevaluación que se muestra al final."
+   "notes": "Contar el reparto de roles, la comunicación (WhatsApp, reuniones virtuales y GitHub) y el problema de src/data que encontramos al clonar el repositorio y cómo lo resolvimos."
   },
   {
    "id": "s4",
@@ -94,7 +95,7 @@
     "Cobertura y evidencia separadas del porcentaje"
    ],
    "image": "docs/capturas/tablero.png",
-   "speaker": 2,
+   "speaker": 3,
    "seconds": 65,
    "notes": "Explicar cero con respuestas, todos NA, intervalos y brechas."
   },
@@ -120,7 +121,7 @@
     "RNF-04: lista de 67 ítems ≤ 1,1 s; lista de 300 ítems > 2 s (defecto abierto)"
    ],
    "image": null,
-   "speaker": 3,
+   "speaker": 4,
    "seconds": 55,
    "notes": "Explicar que al repetir las pruebas desde un clon fallaban todas (faltaba src/data), cómo se corrigió y que la lista de 300 ítems aún supera 2 s en nuestro equipo."
   },
@@ -133,7 +134,7 @@
     "Pendiente: 9 NC de gestión (actas, aprobaciones y aceptación)"
    ],
    "image": "docs/capturas/ciclo_comparacion.png",
-   "speaker": 3,
+   "speaker": 4,
    "seconds": 50,
    "notes": "Abrir en la aplicación Historial → Comparar de la evaluación #3 y la #4; mostrar una respuesta NC con su acción de mejora."
   },
@@ -146,7 +147,7 @@
     "Futuro: despliegue institucional y más normas"
    ],
    "image": null,
-   "speaker": 3,
+   "speaker": 4,
    "seconds": 30,
    "notes": "Cerrar con los resultados y las mejoras propuestas."
   },

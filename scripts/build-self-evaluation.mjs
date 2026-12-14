@@ -80,7 +80,7 @@ const out={
   schemaVersion:1,
   description:'Autoevaluación del proyecto ISO-Guía 29110 del Grupo 3 con su propio sistema, frente al Perfil Básico. Antes: commit f1e7448 (12-dic-2026). Después: correcciones de la revisión de calidad (13-dic-2026).',
   repository:'https://github.com/PaulMoreno21/Proyecto_ISO_29110_Grupo3',
-  scope:{key:'G3-PROYECTO',type:'project',name:'ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)',team_size:3,target_profile:{family_code:'ISO29110',code:'basic'},member_keys:['DEMO-evaluator','DEMO-consultant']},
+  scope:{key:'G3-PROYECTO',type:'project',name:'ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)',team_size:4,target_profile:{family_code:'ISO29110',code:'basic'},member_keys:['DEMO-evaluator','DEMO-consultant']},
   norm:{family_code:'ISO29110',code:'5-1-2',edition:'2011'},
   evaluator_key:'DEMO-evaluator',
   before:{key:'G3-ANTES',ref:'f1e7448',response_date:'2026-12-13'},

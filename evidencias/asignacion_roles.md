@@ -4,12 +4,12 @@ Roles del Perfil Básico de ISO/IEC 29110 (nota de la Tabla 7 de la guía). Una 
 
 | Rol | Responsabilidad | Integrante |
 | --- | --- | --- |
-| GP, Gestor del proyecto | Plan, riesgos, seguimiento, reportes de avance y cierre | [Nombre] |
-| LT, Líder técnico | Arquitectura, control de versiones e integración | [Nombre] |
-| AN, Analista | Requisitos y matriz de trazabilidad | [Nombre] |
-| DIS, Diseñador | Modelo de datos e interfaz | [Nombre] |
-| PR, Programador | Construcción y pruebas | [Nombres] |
+| GP, Gestor del proyecto | Plan, riesgos, seguimiento, reportes de avance y cierre | Anabel Dávila |
+| LT, Líder técnico | Arquitectura, control de versiones e integración | Paul Moreno |
+| AN, Analista | Requisitos y matriz de trazabilidad | Simone Medina |
+| DIS, Diseñador | Modelo de datos e interfaz | Diana Guerra |
+| PR, Programador | Construcción y pruebas | Anabel Dávila, Paul Moreno, Diana Guerra, Simone Medina |
 | CL, Cliente | Validación de requisitos y aceptación | Ing. Diego Gamboa Mgtr. (docente) |
-| ET, Equipo de trabajo | Colaboración y revisión | [Nombre 1], [Nombre 2], [Nombre 3] |
+| ET, Equipo de trabajo | Colaboración y revisión | Anabel Dávila, Paul Moreno, Diana Guerra, Simone Medina |
 
 Fecha de acuerdo: [fecha]

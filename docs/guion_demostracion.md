@@ -4,10 +4,13 @@ En la defensa hay que explicar todo el proyecto, pero sobre todo la aplicación 
 
 | Tiempo | Quién | Qué se presenta | Diapositivas |
 | --- | --- | --- | --- |
-| 0:00–2:45 | [Nombre 1] | Problema, alcance, arquitectura y cómo gestionamos el proyecto | s1, s2, s3, s3b |
-| 2:45–5:55 | [Nombre 2] | Demostración: biblioteca, ficha, evaluación con evidencia y tablero | s4, s5, s6 |
-| 5:55–9:15 | [Nombre 3] | Historial y comparación, exportación, pruebas, autoevaluación y conclusiones | s7, s8, s9, s10 |
+| 0:00–2:45 | Anabel Dávila (GP) | Problema, alcance, arquitectura y cómo gestionamos el proyecto | s1, s2, s3, s3b |
+| 2:45–4:50 | Paul Moreno (LT) | Demostración: biblioteca, ficha y evaluación con evidencia | s4, s5 |
+| 4:50–7:00 | Diana Guerra (DIS) | Tablero, historial, corrección y exportación | s6, s7 |
+| 7:00–9:15 | Simone Medina (AN) | Pruebas, autoevaluación antes/después y conclusiones | s8, s9, s10 |
 | 9:15–10:00 | Todo el equipo | Preguntas y cierre | s11 |
+
+La guía pide que cada integrante participe en la exposición y demuestre su aporte con commits; con este reparto hablan los cuatro.
 
 ## Antes de exponer
 
@@ -20,25 +23,25 @@ En la defensa hay que explicar todo el proyecto, pero sobre todo la aplicación 
 
 ## Qué decir en cada parte
 
-### 1. Presentación del problema (Integrante 1)
+### 1. Presentación del problema (Anabel)
 
 Idea central: «Las normas ISO/IEC 29110 están hechas para equipos pequeños como el nuestro, pero leerlas no dice si un proyecto las aplica. Construimos una herramienta que las reúne y permite evaluarse con evidencias».
 
 - Alcance: las 14 partes de la familia, los 7 módulos de la guía y el Perfil Básico completo, con 67 tareas.
 - Arquitectura: tres capas (vistas, servicios y datos) y SQLite, que viene dentro de Node.js y no necesita otro servidor.
 
-### 2. Cómo gestionamos el proyecto (Integrante 1)
+### 2. Cómo gestionamos el proyecto (Anabel)
 
 Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras propias palabras:
 
 - Aplicamos el Perfil Básico a nuestro propio trabajo: GP para planificar y controlar, IS para construir y probar.
-- Roles: [quién fue GP, LT, AN, DIS y PR]. El docente es el cliente.
+- Roles: Anabel Dávila (GP), Paul Moreno (LT), Simone Medina (AN) y Diana Guerra (DIS); los cuatro programamos (PR). El docente es el cliente.
 - Planificación: enunciado, plan, cronograma de 3 semanas y registro de 7 riesgos (carpeta evidencias).
 - Seguimiento: reporte de avance, registro de defectos (15, de los cuales 14 están cerrados), commits de cada integrante en GitHub y pruebas antes de integrar.
-- Comunicación: [cómo se comunicaron y cada cuánto se reunieron].
-- Un problema real: [contar uno que les haya pasado y cómo lo resolvieron. Por ejemplo, que el proyecto no se podía instalar desde GitHub porque faltaba la carpeta src/data, y cómo lo descubrieron y lo corrigieron].
+- Comunicación: grupo de WhatsApp para el día a día, reuniones virtuales para planificar y revisar, y GitHub para integrar el trabajo.
+- Un problema real: al clonar el repositorio en limpio, las 33 pruebas fallaban porque la regla data/ del .gitignore también excluía src/data. Cambiamos la regla a /data/, subimos la capa de datos y pasamos de 0/33 a 33/33.
 
-### 3. Demostración de la aplicación (Integrante 2)
+### 3. Demostración de la aplicación (Paul, pasos 1 a 5; Diana, paso 6)
 
 1. Entrar con docente@iso-guia.local y seleccionar el ámbito en Organizaciones y proyectos.
 2. En la biblioteca, buscar «Básico» y abrir la ficha. Mostrar la edición, el texto propio, los enlaces y el botón «Consultar en la fuente». Explicar que no guardamos copias de normas de pago.
@@ -47,7 +50,7 @@ Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras pro
 5. Adjuntar una evidencia (por ejemplo, seed/evidence/ejemplo_prueba.md) y señalar el producto y el rol que indica cada ítem.
 6. Abrir el tablero: explicar la fórmula 100 × (C + 0,5 × P) / (T − NA), el estado y la lista de brechas.
 
-### 4. Historial, pruebas y autoevaluación (Integrante 3)
+### 4. Historial, pruebas y autoevaluación (Diana, pasos 1 a 3; Simone, pasos 4 a 6)
 
 1. En Historial, comparar la evaluación #3 (antes, 41,04 %) con la #4 (después, 67,16 %) y mostrar un ítem que pasó de No cumple a Cumple.
 2. Explicar que una evaluación cerrada ya no se puede modificar, y que para corregirla se crea una versión nueva vinculada.
@@ -69,6 +72,6 @@ Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras pro
 | ¿Cómo protegen las evidencias? | Se valida el tipo de archivo, se guarda con nombre aleatorio y solo se descarga con permiso |
 | ¿Cómo respaldan los datos? | Con npm run backup y npm run restore; lo probamos el 13-dic-2026 con una restauración real |
 | ¿Cómo midieron la calidad? | Con 13 métricas con fórmula y meta, medidas antes y después (informe técnico) |
-| ¿Cómo se organizaron? | [Respuesta del equipo: roles, reuniones y reparto de tareas] |
-| ¿Qué hizo cada integrante? | [Cada uno explica su parte y la relaciona con sus commits] |
+| ¿Cómo se organizaron? | Con los roles del Perfil Básico, un grupo de WhatsApp, reuniones virtuales y GitHub; el seguimiento está en la carpeta evidencias |
+| ¿Qué hizo cada integrante? | Cada uno explica su parte señalando sus commits: Paul (repositorio y Docker), Anabel (plan, datos, autoevaluación e instalación), Diana (defectos y fichas), Simone (productos por ítem y enlaces) |
 | ¿Usaron inteligencia artificial? | Sí, y lo declaramos en el informe (docs/declaracion_ia.md): para código, pruebas y borradores. Nosotros revisamos, probamos y decidimos |

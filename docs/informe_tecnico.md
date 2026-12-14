@@ -6,7 +6,7 @@ Carrera de Ingeniería de Software · Aseguramiento de la Calidad del Software
 
 Docente: Ing. Diego Gamboa Mgtr. · NRC/paralelo: 36844/5
 
-Integrantes: [Nombre 1], [Nombre 2], [Nombre 3]
+Integrantes: Anabel Dávila, Paul Moreno, Diana Guerra y Simone Medina
 
 Sangolquí, diciembre de 2026
 
@@ -138,7 +138,7 @@ En rendimiento, medimos con 20 ámbitos, 200 evaluaciones y cinco usuarios a la 
 
 ## Autoevaluación del propio proyecto: ciclo antes/después
 
-Quisimos comprobar que la herramienta detecta problemas reales y permite medir su corrección, así que la usamos con nuestro propio proyecto. Creamos el ámbito «ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)», de tipo proyecto, con tres integrantes y el Perfil Básico como objetivo, y evaluamos las 67 tareas GP/IS. Estos datos se cargan con npm run seed:demo, así que el docente puede revisar ambas evaluaciones en la aplicación.
+Quisimos comprobar que la herramienta detecta problemas reales y permite medir su corrección, así que la usamos con nuestro propio proyecto. Creamos el ámbito «ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)», de tipo proyecto, con cuatro integrantes y el Perfil Básico como objetivo, y evaluamos las 67 tareas GP/IS. Estos datos se cargan con npm run seed:demo, así que el docente puede revisar ambas evaluaciones en la aplicación.
 
 Seguimos cinco pasos:
 
@@ -199,7 +199,7 @@ La métrica M11 contradice una medición anterior (máximo de 1494 ms con Node.j
 
 Además de construir la aplicación, la actividad nos pedía gestionar el trabajo con el Perfil Básico. Lo aplicamos con sus dos procesos: Gestión del Proyecto (GP), para planificar y controlar, e Implementación de Software (IS), para construir y probar.
 
-Roles. Repartimos los roles de la guía entre los tres integrantes (evidencias/asignacion_roles.md): Gestor del proyecto, Líder técnico, Analista, Diseñador y Programadores. El docente cumple el rol de Cliente, porque es quien valida los requisitos y acepta el producto. Una misma persona puede tener varios roles, algo normal en un equipo de tres.
+Roles. Repartimos los roles de la guía entre los cuatro integrantes (evidencias/asignacion_roles.md). Anabel Dávila fue la Gestora del proyecto; Paul Moreno, el Líder técnico; Simone Medina, la Analista; y Diana Guerra, la Diseñadora. Los cuatro participamos como Programadores. El docente cumple el rol de Cliente, porque es quien valida los requisitos y acepta el producto. En un equipo pequeño es normal que una misma persona tenga varios roles.
 
 Planificación (GP.1). Al inicio redactamos el enunciado del trabajo, el plan con las tareas y sus estimaciones, el cronograma de tres semanas y el registro de riesgos (siete riesgos, entre ellos no poder acceder al texto completo de las normas de pago y que la instalación fallara en otro equipo).
 
@@ -213,7 +213,16 @@ Cierre (GP.4). El proyecto se cierra con el acta de aceptación del cliente y el
 
 La autoevaluación descrita antes fue, en la práctica, nuestra forma de controlar la gestión: nos mostró con números qué faltaba. Los resultados muestran que lo que más nos costó fue mantener al día los registros de gestión (actas, solicitudes de cambio y validaciones): ahí están las nueve respuestas «No cumple» que quedan.
 
-[Completar por el equipo: una o dos situaciones reales de cómo se repartieron las tareas, cómo se comunicaron (por ejemplo, reuniones o grupo de mensajería) y cómo resolvieron algún problema concreto.]
+Comunicación. Nos coordinamos por un grupo de WhatsApp para el día a día, hicimos reuniones virtuales para planificar y revisar avances, y usamos GitHub para integrar el trabajo. Cada cambio importante se subía como un commit con un mensaje que describe lo que aporta, así que el historial del repositorio muestra quién hizo qué.
+
+Reparto del trabajo. Según el historial de commits:
+
+- Paul Moreno creó el repositorio con la primera versión del sistema (12-dic-2026) y después amplió las instrucciones de instalación con Docker en el README.
+- Anabel Dávila subió el plan del proyecto, la capa de datos (src/data), la lista de las 67 tareas del Perfil Básico, el ciclo de autoevaluación con las métricas de calidad y, al final, la instalación con npm run setup, las pruebas de respaldo y de Docker y la revisión de la documentación.
+- Diana Guerra subió el registro de defectos con su antes y después y las introducciones ampliadas de las catorce fichas.
+- Simone Medina subió el producto y el rol de cada ítem de las listas y la verificación manual de los enlaces y tipos de acceso.
+
+Un problema real. Al clonar el repositorio en un equipo limpio para revisarlo, ninguna de las 33 pruebas pasaba: todas fallaban con ERR_MODULE_NOT_FOUND. Revisando la causa encontramos que la regla data/ del archivo .gitignore, pensada para no subir la base de datos, también excluía la carpeta src/data con el código de la capa de datos. En la computadora donde se programó todo funcionaba, por eso no lo habíamos notado. Cambiamos la regla a /data/, reconstruimos y subimos la capa de datos, y repetimos las pruebas desde un clon nuevo: 33 de 33. Desde entonces, cada medición la hacemos a partir de un clon limpio (defecto DEF-07).
 
 ## Uso de inteligencia artificial
 
@@ -226,7 +235,12 @@ Como pide la guía, declaramos que usamos un asistente de inteligencia artificia
 - Las protecciones del historial deben estar en la base de datos y no solo en la interfaz; así frenaron incluso nuestros propios errores.
 - La parte de gestión exige constancia: los registros se hacen mientras se trabaja, no al final.
 
-[Completar por el equipo: un aprendizaje personal de cada integrante.]
+Cada integrante se queda además con un aprendizaje ligado a su parte del trabajo:
+
+- Anabel Dávila (gestión y autoevaluación): medir el proyecto con nuestra propia herramienta mostró con números lo que faltaba, sobre todo en los registros de gestión.
+- Paul Moreno (repositorio e instalación): unas instrucciones de instalación solo sirven si alguien las sigue desde cero; probarlas en limpio reveló pasos que faltaban.
+- Diana Guerra (defectos): registrar cada defecto con su causa y su verificación evita corregir el síntoma y repetir el mismo error.
+- Simone Medina (contenido y fuentes): las normas cambian; al verificar los enlaces encontramos que las ediciones 2011 y 2012 habían sido reemplazadas en 2025.
 
 ## Conclusiones
 

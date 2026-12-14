@@ -6,7 +6,7 @@
 | Versión entregada | [tag o commit] |
 | Fecha | [fecha] |
 | Cliente | Ing. Diego Gamboa Mgtr. |
-| Equipo | [Nombre 1], [Nombre 2], [Nombre 3] |
+| Equipo | Anabel Dávila, Paul Moreno, Diana Guerra, Simone Medina |
 
 ## Productos entregados
 
