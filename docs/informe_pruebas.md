@@ -33,7 +33,7 @@ Una revisión del código fuente (src, tests y scripts) detectó cuatro escenari
 
 ## Defectos detectados al repetir las pruebas desde un clon
 
-La repetición desde un clon limpio reveló defectos que no aparecían en la copia local de desarrollo. Cada uno se reprodujo, se corrigió y se verificó con el mismo comando.
+La repetición desde un clon limpio reveló defectos que no aparecían en la copia local de desarrollo. Cada uno se reprodujo, se corrigió y se verificó con el mismo comando. El registro completo de los 13 defectos del proyecto, con severidad, causa raíz y estado, está en evidencias/registro_defectos.md: 12 cerrados y 1 abierto, sin defectos de severidad alta abiertos.
 
 | N.º | Antes (comando y resultado) | Corrección | Después |
 | --- | --- | --- | --- |

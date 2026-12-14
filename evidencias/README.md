@@ -14,5 +14,6 @@ Productos de trabajo generados al gestionar el propio proyecto con el Perfil Bá
 | GP.2 Ejecución | Registro de respaldo del repositorio | registro_respaldo.md |
 | GP.3 Evaluación y control | Solicitudes de cambio | solicitud_cambio_01.md |
 | IS.2 Requisitos | Validación de requisitos | validacion_requisitos.md |
+| IS.4 / IS.5 Construcción, integración y pruebas | Registro de defectos (antes/después) | registro_defectos.md |
 | IS.5 Integración y pruebas | Informe de pruebas | ../docs/informe_pruebas.md |
 | GP.4 Cierre | Acta de aceptación | acta_aceptacion.md |

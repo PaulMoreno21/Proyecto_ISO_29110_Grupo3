@@ -53,7 +53,7 @@ const R=[
 ['IS.4.2','PR','C','El código separa http, services, repositories y data según la arquitectura.','',null],
 ['IS.4.3','PR','P','Componentes construidos, excepto la capa de datos ausente del repositorio.','Reconstruir src/data.','C','Todos los componentes están en el repositorio; la capa de datos se reconstruyó a partir de las consultas del código.','',['src/data/database.mjs']],
 ['IS.4.4','PR','NC','Desde un clon, npm test: 0 de 33 (los 6 archivos fallan con ERR_MODULE_NOT_FOUND src/data/database.mjs).','Reconstruir src/data y repetir la suite.','C','npm test: 33 de 33 aprobadas, 0 fallos.','',['tests/evaluations.test.mjs']],
-['IS.4.5','PR','P','Los defectos de código se corrigieron con prueba previa; los de configuración no se habían detectado.','Revisar configuración e instalación.','C','Seis defectos corregidos con evidencia antes/después en el informe de pruebas.','',['docs/informe_pruebas.md']],
+['IS.4.5','PR','P','Los defectos de código se corrigieron con prueba previa; los de configuración no se habían detectado.','Revisar configuración e instalación.','C','evidencias/registro_defectos.md registra 13 defectos con severidad, causa, antes y después: 12 cerrados y 1 abierto.','',['evidencias/registro_defectos.md','docs/informe_pruebas.md']],
 ['IS.4.6','AN','P','La matriz vincula requisitos con módulos, no con archivos de código.','Añadir la columna de archivos.',null],
 ['IS.4.7','LT','NC','src/data quedó fuera de Git por la regla data/ de .gitignore.','Corregir la regla.','C','.gitignore usa /data/; src/data aparece como archivo versionable.','',['.gitignore']],
 ['IS.5.1','GP','P','Responsable de integración sin nombre.','Asignar el rol.',null],

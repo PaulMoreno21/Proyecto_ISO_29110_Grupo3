@@ -692,9 +692,10 @@
    },
    "after": {
     "value": "C",
-    "observation": "Seis defectos corregidos con evidencia antes/después en el informe de pruebas.",
+    "observation": "evidencias/registro_defectos.md registra 13 defectos con severidad, causa, antes y después: 12 cerrados y 1 abierto.",
     "improvement_action": "",
     "evidence": [
+     "evidencias/registro_defectos.md",
      "docs/informe_pruebas.md"
     ]
    }
