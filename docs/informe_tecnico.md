@@ -185,7 +185,7 @@ La métrica M11 contradice el resultado registrado anteriormente (máximo 1494 m
 
 El equipo gestionó el proyecto aplicando el Perfil Básico. La carpeta evidencias contiene el enunciado del trabajo, el plan del proyecto, la asignación de roles, el cronograma, el registro de riesgos, los reportes de avance, las actas, las solicitudes de cambio, el registro de respaldo y el acta de aceptación.
 
-El equipo utilizó asistentes de IA en el análisis, la programación y la redacción; el detalle por parte del proyecto se encuentra en docs/declaracion_ia.md.
+Uso de IA: Se utilizó asistencia de inteligencia artificial para proponer soluciones técnicas, generar partes del código y apoyar la preparación de pruebas. La validación final corresponde al equipo.
 
 ## Conclusiones
 
