@@ -14,6 +14,14 @@ Aplicación web que funciona como biblioteca digital de la familia ISO/IEC 29110
 
 **Tecnología:** Node.js, Express, plantillas EJS y SQLite integrado (`node:sqlite`). No requiere un servidor de base de datos aparte.
 
+## Instalador para Windows (sin Docker ni Node.js preinstalado)
+
+Descargar o copiar [ISO-Guia-29110-Windows-x64.zip](entregables/ISO-Guia-29110-Windows-x64.zip), **extraer todo** y ejecutar `Instalar.cmd`. El paquete incluye Node.js y las dependencias, crea los datos de demostración y agrega accesos para **Iniciar** y **Detener ISO-Guia 29110**. No requiere internet durante la instalación ni permisos de administrador; requiere Windows 10/11 x64, navegador y 5 GiB libres. Es un paquete ZIP con instalación asistida, no un MSI/EXE firmado.
+
+La aplicación abre `http://127.0.0.1:3000/login`. Los datos se conservan en `%LOCALAPPDATA%\ISO-Guia-29110\datos`, independientes de los del repositorio y de Docker. La cuenta docente inicial es `docente@iso-guia.local` / `Demo-segura-29110!`. Detener con el acceso correspondiente antes de actualizar; una reinstalación conserva configuración y datos y genera un respaldo previo.
+
+Instrucciones, recuperación y reconstrucción: [docs/instalador_windows.md](docs/instalador_windows.md). Para generar el paquete desde el código fuente: `npm run installer:windows`.
+
 ## Instalación rápida
 
 Requisitos: Node.js 22.13 o superior (probado con 22.16 y 24.15) y npm. Tres comandos:

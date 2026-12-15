@@ -8,6 +8,8 @@
     "node": ">=22.13.0"
   },
   "scripts": {
+    "installer:windows": "node scripts/build-windows-installer.mjs",
+    "test:installer:windows": "node scripts/test-windows-installer.mjs",
     "start": "node src/server.mjs",
     "setup": "node scripts/setup.mjs",
     "db:migrate": "node scripts/migrate.mjs",

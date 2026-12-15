@@ -2,6 +2,16 @@
 
 Este manual está dirigido a quien instala, mantiene o amplía ISO-Guía 29110. Explica qué se necesita, cómo instalar la aplicación en un equipo o en Docker, cómo configurarla, respaldarla y resolver los problemas más comunes. Todos los comandos se ejecutan en una terminal abierta en la carpeta raíz del proyecto.
 
+## Instalador para Windows sin Docker
+
+Para entregar el sistema al docente sin instalar herramientas de desarrollo, utilizar `entregables/ISO-Guia-29110-Windows-x64.zip`. Extraer todo y ejecutar `Instalar.cmd`. Incluye Node.js, SQLite y las dependencias de producción; funciona sin conexión para las operaciones locales. Requiere Windows 10/11 x64, navegador y 5 GiB libres. Es un ZIP con instalación asistida, no un MSI/EXE firmado.
+
+Se instala por usuario en `%LOCALAPPDATA%\ISO-Guia-29110`, sin permisos de administrador. Los accesos **Iniciar ISO-Guia 29110** y **Detener ISO-Guia 29110** controlan el servidor local; cerrar el navegador no lo detiene. Dirección inicial: `http://127.0.0.1:3000/login`. Cuenta docente: `docente@iso-guia.local`, contraseña inicial `Demo-segura-29110!`.
+
+La carpeta `datos` conserva SQLite y evidencias; `app/.env` conserva la configuración. Una reinstalación requiere el sistema detenido, crea un respaldo previo y no recarga respuestas de demostración sobre datos existentes. No hay reversión automática si falla una actualización. El procedimiento completo, las fuentes de construcción y la recuperación de bloqueos están en [instalador_windows.md](instalador_windows.md).
+
+Las instrucciones de Node.js y Docker de las secciones siguientes son alternativas para ejecutar el código fuente; no son requisitos adicionales del paquete para Windows.
+
 ## Requisitos y estructura del proyecto
 
 Se necesita Node.js 22.13 o superior (la aplicación se probó con las versiones 22.16 y 24.15), npm y al menos 5 GiB de espacio libre para la demostración. La base de datos es SQLite, que viene incluida en Node.js, así que no hace falta instalar PostgreSQL, MySQL ni un contenedor de base de datos. Para Docker se necesita además Docker Desktop.

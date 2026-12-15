@@ -18,13 +18,19 @@
     {
       "file": "entregables/manual_tecnico.pdf",
       "source": "docs/manual_tecnico.md",
-      "pages": 9
+      "pages": 10
     },
     {
       "file": "entregables/informe_pruebas.pdf",
       "source": "docs/informe_pruebas.md",
       "pages": 8
+    },
+    {
+      "file": "entregables/instalador_windows.pdf",
+      "source": "docs/instalador_windows.md",
+      "pages": 3
     }
   ],
-  "slides": 12
+  "slides": 12,
+  "installerManualUpdatedAt": "2026-12-15T05:44:02.843Z"
 }

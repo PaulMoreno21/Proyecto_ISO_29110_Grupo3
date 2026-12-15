@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-15T05:47:36.367Z",
+  "platform": "win32",
+  "node": "v24.15.0",
+  "work": "\\installers\\test-UDvRov",
+  "results": [
+    {
+      "name": "Instalación desde ZIP, sin Node/npm en PATH y en ruta con espacios y tilde",
+      "result": "PASS"
+    },
+    {
+      "name": "Solo dependencias de producción; licencia de Node.js incluida",
+      "result": "PASS"
+    },
+    {
+      "name": "Inicio local, health y segundo inicio sin duplicar servidor",
+      "result": "PASS"
+    },
+    {
+      "name": "Actualización rechazada mientras la aplicación está en ejecución",
+      "result": "PASS"
+    },
+    {
+      "name": "Inicio de sesión real del docente con validación de origen y CSRF",
+      "result": "PASS"
+    },
+    {
+      "name": "Detención controlada libera SQLite",
+      "result": "PASS"
+    },
+    {
+      "name": "Reinstalación conserva configuración, cambios y evaluaciones; genera respaldo íntegro",
+      "result": "PASS"
+    },
+    {
+      "name": "Reinicio posterior a actualización",
+      "result": "PASS"
+    },
+    {
+      "name": "Paquete alterado rechazado antes de escribir el destino",
+      "result": "PASS"
+    }
+  ],
+  "pending": [
+    "Instalación por el docente en otro equipo Windows",
+    "Creación y apertura visual de accesos de escritorio y menú Inicio en otra sesión de Windows"
+  ],
+  "artifact": "entregables/ISO-Guia-29110-Windows-x64.zip",
+  "sha256": "4e5212c9047d7f0d59cf52813850a59633f30ea275cd69c8bdeca53bede18bee",
+  "bytes": 38788143,
+  "applicationTests": {
+    "command": "npm test",
+    "passed": 33,
+    "failed": 0
+  }
+}
