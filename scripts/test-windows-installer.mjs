@@ -38,7 +38,7 @@ try{
   const server=net.createServer();await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const port=server.address().port;await new Promise(resolve=>server.close(resolve));
   const envFile=path.join(target,'app/.env');
-  const original=fs.readFileSync(envFile,'utf8').replace('PORT=3000',`PORT=${port}`).replace('http://127.0.0.1:3000',`http://127.0.0.1:${port}`);
+  const original=fs.readFileSync(envFile,'utf8').replace(/^PORT=.*$/m,`PORT=${port}`).replace(/^APP_BASE_URL=.*$/m,`APP_BASE_URL=http://127.0.0.1:${port}`);
   fs.writeFileSync(envFile,original);
   control('start');started=true;
   const base=`http://127.0.0.1:${port}`;
@@ -68,6 +68,17 @@ try{
   record('Reinstalación conserva configuración, cambios y evaluaciones; genera respaldo íntegro');
   control('start');started=true;assert.equal((await fetch(base+'/health',{headers:{Connection:'close'}})).status,200);control('stop');started=false;
   record('Reinicio posterior a actualización');
+  const blocked=net.createServer();await new Promise(resolve=>blocked.listen(port,'127.0.0.1',resolve));
+  try{
+    control('start');started=true;
+    const current=JSON.parse(fs.readFileSync(path.join(target,'control.json')));
+    assert.notEqual(current.url,base);
+    assert.equal((await fetch(current.url+'/health',{headers:{Connection:'close'}})).status,200);
+    assert.ok(fs.readFileSync(envFile,'utf8').includes('APP_BASE_URL='+current.url));
+    control('stop');started=false;
+  }finally{await new Promise(resolve=>blocked.close(resolve));}
+  record('Puerto ocupado: selección automática y URL persistida sin editar archivos manualmente');
+
   const source=path.join(bundle,'app/src/server.mjs');const bytes=fs.readFileSync(source);fs.appendFileSync(source,'\n// cambio de prueba\n');
   const rejected=run(path.join(bundle,'runtime/node.exe'),[path.join(bundle,'install.mjs'),'--target',path.join(work,'no-instalar'),'--no-shortcuts'],false);
   assert.match(rejected.stderr,/alterado/);fs.writeFileSync(source,bytes);

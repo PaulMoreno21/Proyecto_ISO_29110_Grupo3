@@ -18,7 +18,7 @@ Aplicación web que funciona como biblioteca digital de la familia ISO/IEC 29110
 
 Descargar o copiar [ISO-Guia-29110-Windows-x64.zip](entregables/ISO-Guia-29110-Windows-x64.zip), **extraer todo** y ejecutar `Instalar.cmd`. El paquete incluye Node.js y las dependencias, crea los datos de demostración y agrega accesos para **Iniciar** y **Detener ISO-Guia 29110**. No requiere internet durante la instalación ni permisos de administrador; requiere Windows 10/11 x64, navegador y 5 GiB libres. Es un paquete ZIP con instalación asistida, no un MSI/EXE firmado.
 
-La aplicación abre `http://127.0.0.1:3000/login`. Los datos se conservan en `%LOCALAPPDATA%\ISO-Guia-29110\datos`, independientes de los del repositorio y de Docker. La cuenta docente inicial es `docente@iso-guia.local` / `Demo-segura-29110!`. Detener con el acceso correspondiente antes de actualizar; una reinstalación conserva configuración y datos y genera un respaldo previo.
+La aplicación abre la dirección local que configura el instalador. Se intenta el puerto 3000 y se selecciona otro automáticamente si está ocupado o reservado por Windows; el acceso Iniciar abre la dirección correcta. Los datos se conservan en `%LOCALAPPDATA%\ISO-Guia-29110\datos`, independientes de los del repositorio y de Docker. La cuenta docente inicial es `docente@iso-guia.local` / `Demo-segura-29110!`. Detener con el acceso correspondiente antes de actualizar; una reinstalación conserva configuración y datos y genera un respaldo previo.
 
 Instrucciones, recuperación y reconstrucción: [docs/instalador_windows.md](docs/instalador_windows.md). Para generar el paquete desde el código fuente: `npm run installer:windows`.
 
@@ -127,6 +127,8 @@ Si aparece `INSTALLATION_BUSY`, comprobar que el servicio esté detenido antes d
 Este procedimiento se probó el 13-dic-2026 con Docker 29.8.1: la imagen (241 MB) se construyó en 34 s, el contenedor quedó en estado «healthy», se inició sesión y se emitió un reporte PDF desde el navegador, y los datos se conservaron después de `docker compose down` y `docker compose up -d`. El registro está en [evidencias/prueba_instalacion.md](evidencias/prueba_instalacion.md).
 
 ## Guía de uso
+
+Las listas extensas tienen paginación con Anterior, Siguiente y números de página. Cambiar el ámbito conserva la pantalla, los filtros y la página actual; las evaluaciones muestran 15 ítems por página y los cálculos y exportaciones siguen incluyendo todos los ítems.
 
 1. Iniciar sesión y seleccionar una organización o proyecto en **Organizaciones y proyectos**.
 2. Buscar una norma en **Biblioteca** o **Mapa** y abrir su ficha.

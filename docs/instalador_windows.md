@@ -12,7 +12,7 @@ La instalación y las funciones locales pueden utilizarse sin internet. Los enla
 2. Pulsar **Extraer todo**. No ejecutar el instalador dentro de la vista comprimida del ZIP.
 3. Abrir la carpeta extraída y ejecutar **Instalar.cmd**. Esperar hasta ver «Instalación lista». Si una política institucional bloquea scripts o ejecutables, solicitar al responsable del equipo la autorización correspondiente.
 4. Ejecutar el acceso **Iniciar ISO-Guia 29110** del escritorio o del menú Inicio. También se puede abrir `%LOCALAPPDATA%\ISO-Guia-29110\Iniciar.cmd`.
-5. El navegador abre `http://127.0.0.1:3000/login`. Utilizar siempre esa dirección, ya que se valida el origen del formulario.
+5. El navegador abre la dirección local configurada. Se intenta el puerto 3000 y, si Windows lo reserva o está ocupado, se elige otro disponible (3800, 8080 o uno asignado por Windows). Utilizar la dirección que abre el acceso Iniciar; no escribir un puerto anterior manualmente.
 
 | Usuario | Rol | Contraseña inicial de demostración |
 | --- | --- | --- |
@@ -40,6 +40,8 @@ Carpeta de instalación por usuario: `%LOCALAPPDATA%\ISO-Guia-29110`.
 
 La aplicación escucha únicamente en la interfaz local: no publica una URL accesible desde otros equipos. Cada usuario de Windows tiene su propia instalación y sus propios datos.
 
+El instalador selecciona un puerto disponible. Si deja de estar disponible en un inicio posterior, el lanzador selecciona otro, respalda `.env` y actualiza juntos `PORT` y `APP_BASE_URL`. Se conservan los demás ajustes y los datos. La ventana de inicio indica la dirección correcta y el navegador se abre automáticamente en ella.
+
 ## Reinstalar, actualizar o retirar
 
 Con la aplicación detenida, ejecutar `Instalar.cmd` de un nuevo paquete. Se valida la integridad de los archivos, se crea un respaldo previo si existe una base, se conserva `.env`, se aplican las migraciones y se conservan los datos. La demostración se carga solo al crear la base; no se vuelven a imponer respuestas o contraseñas sobre una instalación existente. Si falla el mantenimiento, no iniciar hasta revisar el error y el respaldo; no se promete reversión automática.
@@ -49,6 +51,7 @@ Para retirar la aplicación, detenerla y copiar los datos o crear un respaldo si
 ## Problemas comunes
 
 - **Puerto ocupado:** detener la otra instancia. Para utilizar otro puerto, con el sistema detenido editar `app/.env` y cambiar tanto `PORT` como `APP_BASE_URL`, conservando el host `127.0.0.1`. Reiniciar.
+- **Acceso al puerto denegado (EACCES):** Windows puede reservar rangos de puertos aunque no haya otro proceso escuchando. Consultar `netsh interface ipv4 show excludedportrange protocol=tcp` y elegir un puerto fuera de esos rangos. Por ejemplo, si el 3800 está disponible, configurar `PORT=3800` y `APP_BASE_URL=http://127.0.0.1:3800`. No hace falta eliminar las reservas de Windows. El acceso Iniciar utiliza la dirección configurada.
 - **Origen inválido:** utilizar la dirección exacta de `APP_BASE_URL`, sin intercambiar `localhost` y `127.0.0.1`.
 - **Bloqueo tras un cierre inesperado:** verificar que el sistema esté detenido. Esperar al menos 15 segundos. En PowerShell, desde la carpeta de instalación, se puede utilizar la recuperación existente, que comprueba PID, equipo y token antes de retirar la marca:
 

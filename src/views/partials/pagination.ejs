@@ -1,0 +1,8 @@
+<div class="pagination-summary" role="status">Mostrando <%= pager.start %>–<%= pager.end %> de <%= pager.count %></div>
+<% if(pager.pages>1){ %>
+<nav class="pagination" aria-label="<%= label %>">
+  <% if(pager.previous){ %><a href="<%= pager.previous %>" class="button secondary" rel="prev">Anterior</a><% }else{ %><span class="pagination-disabled">Anterior</span><% } %>
+  <% let last=0;for(const link of pager.links){if(last&&link.number>last+1){ %><span aria-hidden="true">…</span><% }last=link.number;if(link.number===pager.page){ %><span class="pagination-current" aria-current="page"><%= link.number %></span><% }else{ %><a href="<%= link.href %>" aria-label="Ir a página <%= link.number %>"><%= link.number %></a><% }} %>
+  <% if(pager.next){ %><a href="<%= pager.next %>" class="button secondary" rel="next">Siguiente</a><% }else{ %><span class="pagination-disabled">Siguiente</span><% } %>
+</nav>
+<% } %>

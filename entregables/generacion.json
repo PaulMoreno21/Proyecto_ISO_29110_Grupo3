@@ -28,9 +28,11 @@
     {
       "file": "entregables/instalador_windows.pdf",
       "source": "docs/instalador_windows.md",
-      "pages": 3
+      "pages": 4
     }
   ],
   "slides": 12,
-  "installerManualUpdatedAt": "2026-12-15T05:44:02.843Z"
+  "installerManualUpdatedAt": "2026-12-15T14:27:13.409Z",
+  "userManualUpdatedAt": "2026-12-15T14:23:41.987Z",
+  "manualsUpdatedAt": "2026-12-15T14:28:54.066Z"
 }

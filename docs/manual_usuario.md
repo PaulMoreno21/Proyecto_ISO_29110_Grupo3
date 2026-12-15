@@ -8,7 +8,7 @@ Tenga en cuenta que el porcentaje que calcula la aplicación es una autoevaluaci
 
 ## Cómo entrar
 
-Abra en el navegador la dirección que le dio el administrador. Si la aplicación está instalada en su propio equipo, la dirección es http://localhost:3000. Escriba su correo y su contraseña y pulse Iniciar sesión.
+Abra en el navegador la dirección que le dio el administrador. Con el paquete Windows, utilice **Iniciar ISO-Guia 29110**: abre la dirección correcta y selecciona otro puerto si el anterior está ocupado o reservado por Windows. Con la instalación desde código mediante npm, la dirección predeterminada es http://localhost:3000. Escriba su correo y su contraseña y pulse Iniciar sesión.
 
 ![Pantalla de inicio de sesión.](capturas/login.png)
 
@@ -25,6 +25,12 @@ Le recomendamos que cada persona use su propia cuenta: así el sistema registra 
 Si al ingresar aparece un error de origen (ORIGIN_INVALID), revise que esté usando exactamente la dirección configurada; por ejemplo, localhost y 127.0.0.1 no son lo mismo para el navegador.
 
 ## Roles y ámbitos
+
+Las listas largas se dividen en páginas. Utilice **Anterior**, **Siguiente** o los números de página: la biblioteca y los ámbitos muestran hasta 9 registros, las fichas hasta 10 tareas y las evaluaciones hasta 15 ítems por página. El historial, las brechas, las comparaciones y la administración también tienen paginación. Los filtros se conservan al navegar; los indicadores y reportes incluyen el conjunto completo de datos.
+
+Al pulsar **Seleccionar ámbito**, permanece en la misma pantalla y página. En la ficha de una norma puede cambiar de proyecto sin volver a la biblioteca. Los enlaces de las brechas y el guardado de evidencias abren la página del ítem correspondiente.
+
+En las evaluaciones, cada fila muestra una vista breve de la tarea y las opciones **C, P, NC y NA**. Abra **Detalle y observación** para leer el enunciado completo, producto, rol, fuente y campos de respuesta. **Evidencias** se despliega por separado. La vista muestra 15 ítems por página; las 67 tareas del Perfil Básico ocupan cinco páginas. Si selecciona NA sin justificarlo, el detalle se abre para solicitar la observación. El resumen por proceso también se puede desplegar.
 
 En la aplicación, un ámbito es una organización o un proyecto que se evalúa. El administrador crea los ámbitos y asigna a cada usuario los que le corresponden.
 

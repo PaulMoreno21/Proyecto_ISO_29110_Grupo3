@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {randomBytes,createHash} from 'node:crypto';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath,pathToFileURL} from 'node:url';
 import {parseArgs} from 'node:util';
 
 const bundle=path.dirname(fileURLToPath(import.meta.url));
@@ -19,7 +19,7 @@ function noLinks(destination){
     if(current===path.dirname(current))break;
   }
 }
-function main(){
+async function main(){
   if(process.platform!=='win32'||process.arch!=='x64')throw Error('Este paquete requiere Windows x64.');
   if(!values.target&&!process.env.LOCALAPPDATA)throw Error('No se encontró LOCALAPPDATA.');
   if(target===bundle||target.startsWith(bundle+path.sep)||bundle.startsWith(target+path.sep))throw Error('Extraer el paquete fuera del destino de instalación.');
@@ -45,10 +45,12 @@ function main(){
     for(const entry of manifest.files){const destination=path.join(target,entry.path);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(path.join(bundle,entry.path),destination);}
     const envFile=path.join(oldApp,'.env');
     if(!fs.existsSync(envFile)){
+      const {availableLocalPort}=await import(pathToFileURL(path.join(oldApp,'src/services/local-endpoint.mjs')));
+      const port=await availableLocalPort(3000);
       const data=path.join(target,'datos').replaceAll('\\','/');
       if(/[\r\n"#]/.test(data))throw Error('La ruta de instalación contiene caracteres no admitidos.');
       fs.writeFileSync(envFile,[
-        'NODE_ENV=production','PORT=3000','APP_BASE_URL=http://127.0.0.1:3000',
+        'NODE_ENV=production',`PORT=${port}`,`APP_BASE_URL=http://127.0.0.1:${port}`,
         `DATA_DIR="${data}"`,`SESSION_SECRET=${randomBytes(32).toString('hex')}`,
         'COOKIE_SECURE=false','TRUST_PROXY=0',
         'DEMO_ADMIN_PASSWORD=Demo-segura-29110!',
@@ -71,4 +73,4 @@ function main(){
     console.log(`\nInstalación lista: ${target}\nAbrir Iniciar ISO-Guia 29110 en el escritorio.\nDocente: docente@iso-guia.local / Demo-segura-29110!\nEn reinstalaciones se conservan las contraseñas anteriores.\nDatos: ${path.join(target,'datos')}`);
   }finally{fs.rmdirSync(lock);}
 }
-try{main();}catch(e){console.error('Error de instalación: '+e.message);process.exitCode=1;}
+main().catch(e=>{console.error('Error de instalación: '+e.message);process.exitCode=1;});

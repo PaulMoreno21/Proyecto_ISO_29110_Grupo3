@@ -6,7 +6,7 @@ Este manual está dirigido a quien instala, mantiene o amplía ISO-Guía 29110. 
 
 Para entregar el sistema al docente sin instalar herramientas de desarrollo, utilizar `entregables/ISO-Guia-29110-Windows-x64.zip`. Extraer todo y ejecutar `Instalar.cmd`. Incluye Node.js, SQLite y las dependencias de producción; funciona sin conexión para las operaciones locales. Requiere Windows 10/11 x64, navegador y 5 GiB libres. Es un ZIP con instalación asistida, no un MSI/EXE firmado.
 
-Se instala por usuario en `%LOCALAPPDATA%\ISO-Guia-29110`, sin permisos de administrador. Los accesos **Iniciar ISO-Guia 29110** y **Detener ISO-Guia 29110** controlan el servidor local; cerrar el navegador no lo detiene. Dirección inicial: `http://127.0.0.1:3000/login`. Cuenta docente: `docente@iso-guia.local`, contraseña inicial `Demo-segura-29110!`.
+Se instala por usuario en `%LOCALAPPDATA%\ISO-Guia-29110`, sin permisos de administrador. Los accesos **Iniciar ISO-Guia 29110** y **Detener ISO-Guia 29110** controlan el servidor local; cerrar el navegador no lo detiene. El instalador intenta el puerto 3000 y elige otro si está ocupado o reservado por Windows. El lanzador vuelve a comprobarlo en cada inicio, actualiza PORT y APP_BASE_URL juntos si cambia y abre la dirección correcta. Cuenta docente: `docente@iso-guia.local`, contraseña inicial `Demo-segura-29110!`.
 
 La carpeta `datos` conserva SQLite y evidencias; `app/.env` conserva la configuración. Una reinstalación requiere el sistema detenido, crea un respaldo previo y no recarga respuestas de demostración sobre datos existentes. No hay reversión automática si falla una actualización. El procedimiento completo, las fuentes de construcción y la recuperación de bloqueos están en [instalador_windows.md](instalador_windows.md).
 

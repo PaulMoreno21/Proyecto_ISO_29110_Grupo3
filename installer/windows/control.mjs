@@ -31,8 +31,10 @@ async function serve(){
   const token=randomBytes(32).toString('hex');
   const {loadConfig}=await import(pathToFileURL(path.join(root,'app/src/config.mjs')));
   const {startServer}=await import(pathToFileURL(path.join(root,'app/src/server.mjs')));
-  const config=loadConfig();
+  let config=loadConfig();
   if(!['localhost','127.0.0.1'].includes(new URL(config.baseUrl).hostname))throw Error('El instalador admite únicamente una dirección local.');
+  const {configureLocalEndpoint}=await import(pathToFileURL(path.join(root,'app/src/services/local-endpoint.mjs')));
+  config=await configureLocalEndpoint(config);
   const instance=await startServer(config,{host:'127.0.0.1'});
   let shuttingDown=false;
   const cleanup=async()=>{
@@ -78,15 +80,24 @@ async function main(){
   try{const info=await request('status');browser(info.url+'/login');console.log('La aplicación ya estaba iniciada: '+info.url);return;}catch{}
   if(fs.existsSync(path.join(root,'.setup.lock')))throw Error('Instalación en curso; esperar a que termine.');
   if(fs.existsSync(path.join(root,'datos/.installation.lock')))throw Error('Datos ocupados o cierre inesperado. Consultar LEEME.md; no se retiró el bloqueo.');
-  const log=fs.openSync(path.join(root,'servicio.log'),'a');
+  const logFile=path.join(root,'servicio.log');
+  const logStart=fs.existsSync(logFile)?fs.statSync(logFile).size:0;
+  const log=fs.openSync(logFile,'a');
   const child=spawn(process.execPath,[fileURLToPath(import.meta.url),'serve'],{cwd:root,detached:true,windowsHide:true,stdio:['ignore',log,log]});
-  let spawnError;child.on('error',e=>spawnError=e);child.unref();fs.closeSync(log);
+  let spawnError,childExited=false;child.on('error',e=>spawnError=e);child.once('exit',()=>{childExited=true;});child.unref();fs.closeSync(log);
   const deadline=Date.now()+30000;
   while(Date.now()<deadline){
     if(spawnError)throw spawnError;
+    if(childExited){
+      const detail=fs.readFileSync(logFile).subarray(logStart).toString('utf8').trim().split(/\r?\n/).slice(-2).join(' ');
+      throw Error('No se pudo iniciar. '+(detail||'El servidor terminó antes de estar disponible. Revisar servicio.log.'));
+    }
     try{const info=await request('status');browser(info.url+'/login');console.log('Aplicación disponible en '+info.url+'/login');return;}catch{}
     await wait(200);
   }
   throw Error('No se pudo iniciar. Revisar servicio.log (puerto ocupado o error de configuración).');
 }
-main().catch(e=>{console.error('Error: '+e.message);process.exitCode=1;});
+main().catch(e=>{
+  const detail=e.code==='EADDRINUSE'?' El puerto está ocupado; detener la otra instancia o cambiar PORT y APP_BASE_URL en app/.env.':e.code==='EACCES'?' Windows bloquea o reserva este puerto. Elegir uno fuera de los rangos reservados y cambiar PORT y APP_BASE_URL en app/.env.':'';
+  console.error(`Error${e.code?' ['+e.code+']':''}: ${e.message}${detail}`);process.exitCode=1;
+});

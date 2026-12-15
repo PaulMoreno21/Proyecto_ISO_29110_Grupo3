@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-15T05:47:36.367Z",
+  "at": "2026-12-15T14:29:00.085Z",
   "platform": "win32",
   "node": "v24.15.0",
-  "work": "\\installers\\test-UDvRov",
+  "work": "\\installers\\test-J1ILqf",
   "results": [
     {
       "name": "Instalación desde ZIP, sin Node/npm en PATH y en ruta con espacios y tilde",
@@ -37,6 +37,10 @@
       "result": "PASS"
     },
     {
+      "name": "Puerto ocupado: selección automática y URL persistida sin editar archivos manualmente",
+      "result": "PASS"
+    },
+    {
       "name": "Paquete alterado rechazado antes de escribir el destino",
       "result": "PASS"
     }
@@ -46,11 +50,16 @@
     "Creación y apertura visual de accesos de escritorio y menú Inicio en otra sesión de Windows"
   ],
   "artifact": "entregables/ISO-Guia-29110-Windows-x64.zip",
-  "sha256": "4e5212c9047d7f0d59cf52813850a59633f30ea275cd69c8bdeca53bede18bee",
-  "bytes": 38788143,
+  "sha256": "675d373876ac768d1a53e79639b3535d76e3f705d5383c32c4ef9a19928b6daa",
+  "bytes": 38796382,
   "applicationTests": {
     "command": "npm test",
-    "passed": 33,
+    "passed": 38,
+    "failed": 0
+  },
+  "browserTests": {
+    "command": "npm run test:e2e",
+    "passed": 4,
     "failed": 0
   }
 }
