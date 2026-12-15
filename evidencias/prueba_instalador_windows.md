@@ -2,7 +2,7 @@
 
 Se construyó y verificó el paquete `entregables/ISO-Guia-29110-Windows-x64.zip` en el equipo de desarrollo Windows, con Node.js 24.15.0. No se presenta esta verificación como una instalación realizada por el docente o en otro equipo.
 
-Comandos ejecutados: `npm run installer:windows`, `npm run test:installer:windows`, `npm test`, comprobación de sintaxis de los scripts y `git diff --check`. En la reconstrucción actual se aprobaron diez comprobaciones del paquete y 38 pruebas de la aplicación. La vista compacta también pasó cuatro recorridos de navegador. El registro reproducible y el SHA-256 del ZIP están en `prueba_instalador_windows.json`.
+Comandos ejecutados: `npm run installer:windows`, `npm run test:installer:windows`, `npm test`, comprobación de sintaxis de los scripts y `git diff --check`. La validación de la selección automática de puerto aprobó 38 pruebas de la aplicación. La última reconstrucción, con evidencias disponibles inmediatamente después de responder, aprobó diez comprobaciones del paquete y cinco recorridos de navegador. El registro reproducible y el SHA-256 del ZIP están en `prueba_instalador_windows.json`.
 
 | Comprobación del paquete | Resultado |
 | --- | --- |

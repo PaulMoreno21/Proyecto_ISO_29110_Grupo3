@@ -32,6 +32,8 @@ Al pulsar **Seleccionar ámbito**, permanece en la misma pantalla y página. En 
 
 En las evaluaciones, cada fila muestra una vista breve de la tarea y las opciones **C, P, NC y NA**. Abra **Detalle y observación** para leer el enunciado completo, producto, rol, fuente y campos de respuesta. **Evidencias** se despliega por separado. La vista muestra 15 ítems por página; las 67 tareas del Perfil Básico ocupan cinco páginas. Si selecciona NA sin justificarlo, el detalle se abre para solicitar la observación. El resumen por proceso también se puede desplegar.
 
+Al guardar la primera respuesta de un ítem, **Evidencias** aparece y se abre automáticamente. Puede adjuntar un archivo o registrar un enlace inmediatamente, sin recargar la página. El formulario se habilita después de que el servidor confirme el guardado.
+
 En la aplicación, un ámbito es una organización o un proyecto que se evalúa. El administrador crea los ámbitos y asigna a cada usuario los que le corresponden.
 
 - El administrador gestiona el contenido, los usuarios y los ámbitos, y puede evaluar cualquiera.

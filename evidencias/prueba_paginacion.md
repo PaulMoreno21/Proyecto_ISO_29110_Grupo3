@@ -17,3 +17,9 @@ Las evaluaciones ahora muestran 15 ítems por página (cinco páginas para las 6
 Se ejecutaron las tres pruebas de paginación y cuatro recorridos de navegador, todos aprobados. Se comprobó que una fila de escritorio mide menos de 160 píxeles, que las observaciones NA persisten y que no aparece desplazamiento horizontal en 390 píxeles de ancho. Las capturas a 1440 píxeles de ancho pasaron de 5152 píxeles de altura con ocho ítems a 2566 con quince; son capturas de páginas de demostración con conjuntos distintos de tareas, no una comparación controlada de rendimiento. La captura actual sigue en `artifacts/test-results/paginacion_evaluacion.png`.
 
 Posteriormente se reconstruyó `entregables/ISO-Guia-29110-Windows-x64.zip` con estos cambios y la selección automática de puerto. La verificación del paquete aprobó diez comprobaciones; los detalles y el SHA-256 están en `prueba_instalador_windows.json`. Esta reconstrucción sustituye el pendiente de empaquetado indicado en los registros anteriores.
+
+## Evidencias disponibles después de responder
+
+Se añadió un formulario de evidencia inicialmente oculto para ítems editables sin respuesta. Al confirmar el servidor el primer guardado, el navegador actualiza la versión de escritura y muestra y abre ese formulario. No se recarga ni se reemplaza la página para habilitarlo. Si el guardado falla, no se habilita. Se conserva la autorización del servidor y las validaciones de archivos y enlaces.
+
+Los cinco recorridos de navegador pasaron. El nuevo caso verifica que los campos de archivo y enlace aparecen después de marcar Cumple, que no hay navegación antes de adjuntar y que se puede subir un archivo de texto ficticio inmediatamente. Se actualizó el manual de usuario editable y PDF y se reconstruyó el ZIP. También se aplicó el código a la instalación local con respaldo previo y sin modificar los datos.

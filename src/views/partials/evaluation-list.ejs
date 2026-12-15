@@ -33,11 +33,11 @@
       <div class="status-message" role="status" aria-live="polite"></div>
     </form>
   </div>
-  <% if(response){ %>
-  <details class="evidence-form">
-    <summary>Evidencias (<%= response.evidence.length %>/5)</summary>
+  <% if(response||canEdit){ %>
+  <details class="evidence-form" <%= response?'':'hidden' %>>
+    <summary>Evidencias (<%= response?.evidence.length||0 %>/5)</summary>
     <ul class="evidence-list">
-      <% for(const ev of response.evidence){ %>
+      <% for(const ev of response?.evidence||[]){ %>
       <li>
         <% if(ev.type==='file'){ %><a href="/evidence/<%= ev.id %>/download"><%= ev.original_name %></a><% }else{ %><a href="<%= ev.url %>" rel="noopener noreferrer" target="_blank"><%= ev.url %></a><% } %> — <%= ev.description %>
         <% if(canEdit){ %><form action="/evidence/<%= ev.id %>/remove" method="post"><input type="hidden" name="_csrf" value="<%= csrf %>"><input type="hidden" name="write_version" value="<%= evaluation.write_version %>"><button class="quiet">Retirar referencia</button></form><% } %>
