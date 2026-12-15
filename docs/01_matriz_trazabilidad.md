@@ -19,14 +19,14 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | RF-11 | Tablero e indicadores | `src/services/dashboard.mjs`; `src/views/dashboard.ejs`; `src/public/charts.js` | `tests/ui.spec.mjs`; `tests/catalog.test.mjs` | `docs/capturas/tablero.png` | Implementado y probado |
 | RF-12 | Brechas P/NC y acciones | `src/services/dashboard.mjs`; `src/views/evaluation.ejs` | `tests/ui.spec.mjs`; `tests/evaluations.test.mjs` | `entregables/evaluacion_ejemplo.csv` | Implementado y probado |
 | RF-13 | Exportar PDF/hoja de cálculo | `src/services/reports.mjs`; `src/http/routes/reports.mjs` | `tests/evidence-reports.test.mjs`; `scripts/export-example.mjs` | `entregables/evaluacion_ejemplo.pdf`; `entregables/evaluacion_ejemplo.csv` | Implementado; exportación HTTP real |
-| RF-14 | Historial, comparación y copias | `src/services/evaluations.mjs`; `src/repositories/evaluations.mjs`; `src/views/compare.ejs` | `tests/evaluations.test.mjs`; `tests/persistence-backup.test.mjs` | `docs/capturas/historial.png` | Implementado y probado |
+| RF-14 | Historial, comparación y copias | `src/services/evaluations.mjs`; `src/repositories/evaluations.mjs`; `src/views/compare.ejs`; `src/http/pagination.mjs` | `tests/evaluations.test.mjs`; `tests/persistence-backup.test.mjs`; `tests/format.test.mjs` | `docs/capturas/historial.png` | Implementado y probado; la comparación resalta mejoras y retrocesos y filtra solo los cambios |
 | RF-15 | Administrar contenido/usuarios por rol | `src/http/routes/admin.mjs`; `src/services/catalog.mjs`; `src/services/auth.mjs` | `tests/catalog.test.mjs`; `tests/access.test.mjs` | `docs/capturas/administracion.png` | Implementado y probado |
-| RNF-01 | Responder en menos de tres clics desde ficha | `src/views/norm.ejs`; `src/public/evaluation.js` | `tests/ui.spec.mjs` | `docs/manual_usuario.md` | Implementado: dos clics desde la ficha (abrir evaluación y marcar) |
+| RNF-01 | Responder en menos de tres clics desde ficha | `src/views/norm.ejs`; `src/public/evaluation.js` | `tests/ui.spec.mjs`; `tests/format.test.mjs` | `docs/manual_usuario.md`; `docs/informe_pruebas.md` | Implementado: dos clics desde la ficha (abrir evaluación y marcar); lista compacta de 15 ítems por página; fechas, ciclo y porcentajes en español (revisión de usabilidad del 15-dic-2026) |
 | RNF-02 | Persistir al cerrar/reabrir | `src/data/database.mjs`; `src/services/backup.mjs` | `tests/persistence-backup.test.mjs`; `evidencias/prueba_instalacion.md` | `docs/informe_pruebas.md` | Implementado y probado; respaldo real del 13-dic-2026 restaurado con los mismos conteos e integridad ok |
 | RNF-03 | Hash seguro y permisos | `src/services/auth.mjs`; `src/http/session-store.mjs`; `src/http/middleware.mjs` | `tests/access.test.mjs`; `tests/evidence-reports.test.mjs` | `docs/informe_pruebas.md` | Implementado y probado; scrypt, CSRF, origen y roles/asignaciones |
-| RNF-04 | Ficha/lista bajo 2 s en laboratorio | `scripts/measure-performance.mjs` | `Ensayo 20 ámbitos/200 evaluaciones/300 ítems/5 sesiones` | `docs/informe_pruebas.md` | Ficha máx. 369 ms; lista de 67 ítems máx. 1096 ms (cumple); lista sintética de 300 ítems máx. 2341 ms con Node 22.16 (defecto D6 abierto) |
+| RNF-04 | Ficha/lista bajo 2 s en laboratorio | `scripts/measure-performance.mjs`; `src/http/pagination.mjs` | `Ensayo 20 ámbitos/200 evaluaciones/300 ítems/5 sesiones` | `docs/informe_pruebas.md`; `docs/mediciones/rendimiento_lista_300_paginada.json` | Cumple: con la lista paginada, 300 ítems dan máx. 559 ms (15-dic-2026); antes de paginar, máx. 2341 ms (DEF-13, cerrado) |
 | RNF-05 | Git/README/mantenibilidad | `README.md`; `package-lock.json`; `src/ por capas` | `npm ci y pruebas`; `revisión de repositorio` | `docs/manual_tecnico.md` | Implementado: repositorio Git, README, manuales y comentarios |
-| RNF-06 | Instalación en otro equipo | `Dockerfile`; `compose.yaml`; `README.md` | `docker compose config --quiet`; `npm run setup`; `evidencias/prueba_instalacion.md` | `docs/manual_tecnico.md` | Probado el 13-dic-2026: instalación en 3 comandos desde una copia vacía y contenedor Docker construido, «healthy» y con datos conservados tras reiniciar |
+| RNF-06 | Instalación en otro equipo | `Dockerfile`; `compose.yaml`; `README.md`; `installer/windows` | `docker compose config --quiet`; `npm run setup`; `npm run test:installer:windows`; `evidencias/prueba_instalacion.md`; `evidencias/prueba_instalador_windows.md` | `docs/manual_tecnico.md`; `docs/instalador_windows.md` | Probado el 13-dic-2026: instalación en 3 comandos desde una copia vacía y contenedor Docker «healthy» con datos conservados. 15-dic-2026: instalador para Windows sin Node.js ni Docker, 10 comprobaciones aprobadas |
 | RNF-07 | Contraste, texto alternativo y teclado | `src/public/app.css`; `src/views/partials/header.ejs`; `src/views/dashboard.ejs` | `tests/ui.spec.mjs y revisión visual` | `docs/manual_usuario.md` | Implementado: foco visible, salto al contenido, textos alternativos y vista móvil |
 
 ## Rúbrica
@@ -38,7 +38,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | Listas M4 | 20 % | RF-05–08; 132 ítems, cuatro valores de respuesta y evidencias por ítem |
 | Tablero M5 | 15 % | RF-09–12; fórmula de la guía, estados automáticos, gráficos y brechas |
 | Reportes/admin M6–M7 | 10 % | RF-13–15; PDF/CSV, CRUD de contenido y usuarios por rol |
-| Calidad técnica | 10 % | Tres capas, 33 pruebas automatizadas, 2 recorridos E2E, README |
+| Calidad técnica | 10 % | Tres capas, 40 pruebas automatizadas, 5 recorridos E2E, README e instalador para Windows |
 | Evidencias ISO/IEC 29110 | 10 % | Carpeta evidencias/ e informe de pruebas |
 | Presentación | 5 % | Presentación PPTX/PDF y guion de 10 minutos |
 
@@ -56,4 +56,4 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | 4 Evidencias | evidencias/; entregables/evidencias_perfil_basico.zip |
 | 5 Manuales | docs/manual_usuario.md; docs/manual_tecnico.md y sus PDF en entregables/ |
 | 6 Reporte de ejemplo | entregables/evaluacion_ejemplo.pdf y .csv |
-| 7 Presentación | docs/presentacion.json; docs/guion_demostracion.md; entregables/presentacion.pptx y .pdf |
+| 7 Presentación | docs/presentacion.json; docs/guion_demostracion.md (10 minutos); docs/guion_defensa_detallado.md (versión extendida); entregables/presentacion.pptx y .pdf |

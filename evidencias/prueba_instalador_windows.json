@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-15T14:36:28.133Z",
+  "at": "2026-12-15T15:58:09.699Z",
   "platform": "win32",
-  "node": "v24.15.0",
-  "work": "\\installers\\test-rrp9Ga",
+  "node": "v22.16.0",
+  "work": "\\installers\\test-U9kHOe",
   "results": [
     {
       "name": "Instalación desde ZIP, sin Node/npm en PATH y en ruta con espacios y tilde",
@@ -50,12 +50,12 @@
     "Creación y apertura visual de accesos de escritorio y menú Inicio en otra sesión de Windows"
   ],
   "artifact": "entregables/ISO-Guia-29110-Windows-x64.zip",
-  "sha256": "9fb543d48e5157c69080f1e6e021dbfcc45d3c82b1e1416b25d30b685b6c4a2d",
-  "bytes": 38796374,
+  "sha256": "d0733f3f9e124b7e3f3edc7fb4ec2008778bc5e6ceca91475f70df22f33d34a4",
+  "bytes": 38798506,
   "browserTests": {
     "command": "npm run test:e2e",
     "passed": 5,
     "failed": 0
   },
-  "feature": "Evidencias disponibles inmediatamente despu?s del primer guardado"
+  "feature": "Revisión de usabilidad: formato en español, comparación que resalta cambios, biblioteca con 6 documentos por página, menú lateral fijo y aviso de No aplica"
 }

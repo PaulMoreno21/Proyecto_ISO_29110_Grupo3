@@ -8,6 +8,7 @@ import JSZip from 'jszip';
 
 if(process.platform!=='win32')throw Error('Esta prueba requiere Windows.');
 const parent=path.resolve('artifacts/installers');
+fs.mkdirSync(parent,{recursive:true});
 const work=fs.mkdtempSync(path.join(parent,'test-'));
 const bundle=path.join(work,'extraido/ISO-Guia-29110');
 const target=path.join(work,'Instalación docente con espacios');

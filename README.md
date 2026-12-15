@@ -157,7 +157,7 @@ T incluye los ítems sin responder. Si todos los ítems son NA el estado es «No
 ## Pruebas
 
 ```powershell
-npm test               # 33 pruebas unitarias y de integración
+npm test               # 40 pruebas unitarias y de integración
 npm run test:e2e       # recorridos en navegador (Playwright)
 npm run test:performance
 ```

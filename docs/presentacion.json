@@ -53,7 +53,7 @@
    "bullets": [
     "Perfil Básico aplicado a nosotros: GP para planificar y controlar, IS para construir y probar",
     "Roles: GP Anabel, LT Paul, AN Simone, DIS Diana; los cuatro programamos. Cliente: el docente",
-    "Seguimiento con reporte de avance, registro de 15 defectos y commits en GitHub"
+    "Seguimiento con reporte de avance, registro de 20 defectos (todos cerrados) y commits en GitHub"
    ],
    "image": null,
    "speaker": 1,
@@ -77,14 +77,14 @@
    "id": "s5",
    "title": "Evaluar con evidencia",
    "bullets": [
-    "C, P, NC y NA con responsable y fecha",
-    "Archivo o enlace por respuesta",
-    "Conflictos controlados y permisos por ámbito"
+    "C, P, NC y NA visibles; se guarda al marcar",
+    "15 ítems por página; detalle y evidencias al desplegar",
+    "Archivo o enlace por respuesta y permisos por ámbito"
    ],
    "image": "docs/capturas/evaluacion.png",
    "speaker": 2,
    "seconds": 75,
-   "notes": "Demostrar guardado, NA justificado y adjunto de evidencia."
+   "notes": "Demostrar guardado automático, cambio de página, NA justificado y adjunto de evidencia."
   },
   {
    "id": "s6",
@@ -104,26 +104,26 @@
    "title": "Historial y exportación",
    "bullets": [
     "Cerrar conserva una evaluación inmutable",
-    "Corregir crea un borrador vinculado",
+    "Corregir crea un borrador vinculado; Comparar resalta lo que mejoró",
     "PDF/CSV conservan el contexto de emisión"
    ],
    "image": "docs/capturas/historial.png",
    "speaker": 3,
    "seconds": 65,
-   "notes": "Abrir historial, explicar copia y exportar ejemplo por función real."
+   "notes": "Abrir historial, comparar #3 y #4 con «Ver solo los cambios», explicar la corrección y exportar el PDF."
   },
   {
    "id": "s8",
    "title": "Calidad técnica comprobada",
    "bullets": [
-    "Desde un clon: 0/33 → 33/33 pruebas y 0/2 → 2/2 recorridos",
-    "Cobertura de ramas 76 % (cálculo 100 %); 0 vulnerabilidades",
-    "RNF-04: lista de 67 ítems ≤ 1,1 s; lista de 300 ítems > 2 s (defecto abierto)"
+    "Desde un clon: 0/33 → 33/33; hoy 40/40 pruebas y 5/5 recorridos",
+    "Instalador para Windows sin Node ni Docker: 10/10 comprobaciones",
+    "RNF-04: con la lista paginada, 300 ítems cargan en 0,56 s (antes 2,3 s)"
    ],
    "image": null,
    "speaker": 4,
    "seconds": 55,
-   "notes": "Explicar que al repetir las pruebas desde un clon fallaban todas (faltaba src/data), cómo se corrigió y que la lista de 300 ítems aún supera 2 s en nuestro equipo."
+   "notes": "Explicar que al repetir las pruebas desde un clon fallaban todas (faltaba src/data) y cómo se corrigió; luego el instalador de Windows, el puerto reservado que encontramos al instalarlo y cómo la paginación cerró el defecto de rendimiento."
   },
   {
    "id": "s9",
@@ -142,9 +142,9 @@
    "id": "s10",
    "title": "Conclusiones y trabajo futuro",
    "bullets": [
-    "M1 a M7 implementados y probados",
+    "M1 a M7 implementados y probados; 20 defectos cerrados",
     "Cálculo según la fórmula y estados de la guía",
-    "Futuro: despliegue institucional y más normas"
+    "Futuro: despliegue institucional, más normas y cobertura ≥ 80 %"
    ],
    "image": null,
    "speaker": 4,

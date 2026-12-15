@@ -12,7 +12,7 @@ Sangolquí, diciembre de 2026
 
 ## Resumen
 
-Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne en un solo lugar las catorce partes de la familia y permite evaluar una organización o un proyecto contra ellas, ítem por ítem y con evidencias. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula el cumplimiento con la fórmula de la guía, muestra las brechas en un tablero, exporta reportes en PDF y CSV y conserva el historial: una evaluación cerrada ya no se puede modificar y cada corrección se guarda como una versión nueva, lo que permite comparar el antes y el después. Para comprobar que la herramienta sirve de verdad, evaluamos con ella nuestro propio proyecto: el cumplimiento del Perfil Básico pasó de 41,04 % a 67,16 % después de corregir los defectos que encontramos. El sistema cuenta con 33 pruebas automatizadas y 2 recorridos en el navegador, y se probó la instalación desde cero, el respaldo y Docker. Los porcentajes son una autoevaluación académica y no una certificación.
+Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne en un solo lugar las catorce partes de la familia y permite evaluar una organización o un proyecto contra ellas, ítem por ítem y con evidencias. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula el cumplimiento con la fórmula de la guía, muestra las brechas en un tablero, exporta reportes en PDF y CSV y conserva el historial: una evaluación cerrada ya no se puede modificar y cada corrección se guarda como una versión nueva, lo que permite comparar el antes y el después. Para comprobar que la herramienta sirve de verdad, evaluamos con ella nuestro propio proyecto: el cumplimiento del Perfil Básico pasó de 41,04 % a 67,16 % después de corregir los defectos que encontramos. El sistema cuenta con 40 pruebas automatizadas y 5 recorridos en el navegador, y se probó la instalación desde cero, el respaldo, Docker y un instalador para Windows que no requiere Node.js. Los porcentajes son una autoevaluación académica y no una certificación.
 
 Palabras clave: ISO/IEC 29110, entidades muy pequeñas, autoevaluación, SQLite, trazabilidad.
 
@@ -53,7 +53,7 @@ A grandes rasgos, RF-01 a RF-04 corresponden a la biblioteca, el buscador, el ma
 
 Un detalle que corregimos durante el proyecto: la guía presenta trece ítems mínimos del Perfil Básico (Tabla 7) que coinciden con tareas que ya estaban en la lista. Al principio los cargamos aparte y el perfil terminó con 80 ítems, lo que contaba dos veces la misma práctica. Los integramos en su tarea equivalente (por ejemplo, «revisar el enunciado del trabajo» corresponde a GP.1.1) y la lista quedó con las 67 tareas reales.
 
-Para el requisito de usabilidad RNF-01, desde la ficha de una norma basta un clic para abrir la evaluación y otro para marcar la respuesta, que se guarda de inmediato.
+Para el requisito de usabilidad RNF-01, desde la ficha de una norma basta un clic para abrir la evaluación y otro para marcar la respuesta, que se guarda de inmediato. La lista de verificación muestra 15 tareas por página con las respuestas C, P, NC y NA siempre visibles, y el enunciado completo, la observación y las evidencias se despliegan solo cuando se necesitan. Al seleccionar un ámbito, el usuario permanece en la misma pantalla. Las fechas se muestran como 15/12/2026 10:01, los porcentajes con coma decimal y el ciclo como Borrador o Cerrada.
 
 ## Justificación tecnológica
 
@@ -128,13 +128,15 @@ El respaldo se hace con el servicio detenido. Copia la base, las evidencias y lo
 
 ## Pruebas y resultados
 
-El informe docs/informe_pruebas.md detalla los comandos, el entorno y los resultados. Las 33 pruebas automatizadas cubren el cálculo y los estados, la administración, los permisos, la protección contra solicitudes falsificadas (CSRF), las sesiones, los conflictos de edición, el cierre y la corrección, las evidencias, los reportes y el respaldo. Cuando la revisión del código encontraba un defecto, primero escribíamos una prueba que lo reprodujera y solo después lo corregíamos, para asegurarnos de que no volviera a aparecer.
+El informe docs/informe_pruebas.md detalla los comandos, el entorno y los resultados. Las 40 pruebas automatizadas cubren el cálculo y los estados, la administración, los permisos, la protección contra solicitudes falsificadas (CSRF), las sesiones, los conflictos de edición, el cierre y la corrección, las evidencias, los reportes, el respaldo, la paginación, el formato en español y la elección de un puerto libre en Windows. Cuando la revisión del código encontraba un defecto, primero escribíamos una prueba que lo reprodujera y solo después lo corregíamos, para asegurarnos de que no volviera a aparecer.
 
-Los dos recorridos en el navegador entran a la aplicación como lo haría un usuario: biblioteca, mapa, selección de ámbito, respuesta, evidencia, tablero, historial y administración, además de la navegación con teclado y la vista en un celular. Las capturas de este informe salen de esos recorridos.
+Los cinco recorridos en el navegador entran a la aplicación como lo haría un usuario: biblioteca, mapa, selección de ámbito, respuesta, evidencia, tablero, historial y administración, además de la navegación con teclado, la vista en un celular, el paso entre páginas de la lista, la justificación obligatoria de No aplica y el formulario de evidencia que aparece apenas se guarda la primera respuesta. Las capturas de este informe salen de esos recorridos.
 
 El 13 de diciembre de 2026 repetimos la instalación completa desde un clon vacío del repositorio. Con el comando npm run setup, la instalación quedó en tres pasos. También probamos un respaldo real con su restauración y ejecutamos la aplicación en Docker: el contenedor arrancó sano, se pudo iniciar sesión y emitir un reporte, y los datos se conservaron al reiniciarlo (evidencias/prueba_instalacion.md).
 
-En rendimiento, medimos con 20 ámbitos, 200 evaluaciones y cinco usuarios a la vez. La ficha y la lista real de 67 ítems cargan en menos de los dos segundos que pide RNF-04. Una lista artificial de 300 ítems, en cambio, supera ese límite en nuestros equipos, y lo dejamos registrado como defecto abierto (métricas M10 y M11).
+Para que el docente no tenga que instalar Node.js ni Docker, preparamos además un instalador para Windows (entregables/ISO-Guia-29110-Windows-x64.zip, explicado en docs/instalador_windows.md). El paquete trae su propio Node.js, crea accesos para iniciar y detener la aplicación y conserva los datos al reinstalar. Su prueba automática (npm run test:installer:windows) aprueba diez comprobaciones: instalación sin Node.js en el equipo y en una ruta con espacios y tildes, inicio sin duplicar el servidor, inicio de sesión, detención controlada, reinstalación con respaldo previo, cambio automático de puerto y rechazo de un paquete alterado. Al instalarlo en uno de nuestros equipos apareció un defecto real: Windows reservaba el puerto 3000 y la aplicación no arrancaba (DEF-16). Lo corregimos haciendo que el lanzador elija otro puerto libre. Queda pendiente instalarlo en un equipo distinto al de desarrollo (evidencias/prueba_instalador_windows.md).
+
+En rendimiento, medimos con 20 ámbitos, 200 evaluaciones y cinco usuarios a la vez. La ficha y la lista real de 67 ítems cargan en menos de los dos segundos que pide RNF-04. Una lista artificial de 300 ítems superaba ese límite y la registramos como defecto. Al paginar la lista en grupos de 15 ítems, la misma medición bajó a un máximo de 559 ms y el defecto quedó cerrado (métricas M10 y M11).
 
 ## Autoevaluación del propio proyecto: ciclo antes/después
 
@@ -155,7 +157,7 @@ Seguimos cinco pasos:
 | D3. El Perfil Básico tenía 80 ítems: 13 mínimos duplicaban tareas existentes | Conteo del catálogo frente a las 67 tareas del perfil | Cada mínimo se integró en su tarea GP/IS (seed/basic-task-index.json) | verify:content informa 67 tareas y 13 mínimos integrados | IS.5.6 |
 | D4. Dos pruebas seleccionaban ítems por posición (items[3], items[4]) | Fallaron 3 pruebas al cambiar el catálogo | Selección por código (GP.2.5 y GP.3.1) | 33/33 aprobadas | IS.3.6 |
 | D5. Enunciado, manuales y PDF contenían textos «pendiente» y notas del proceso de redacción | Revisión de los entregables | Documentos reescritos y PDF regenerados | Búsqueda de «pendiente» en los PDF sin coincidencias de ese tipo | GP.1.1, IS.2.6, IS.5.9 |
-| D6. La lista de 300 ítems supera 2 s con cinco sesiones en el equipo del grupo | npm run test:performance con Node 22.16 | Abierto: dividir la lista por proceso o cargar los formularios de evidencia bajo demanda | Lista real de 67 ítems: máximo 1096 ms | RNF-04 |
+| D6. La lista de 300 ítems supera 2 s con cinco sesiones en el equipo del grupo | npm run test:performance con Node 22.16 | Abierto al reevaluar; cerrado el 15-dic-2026 con la paginación de 15 ítems por página | 300 ítems: mediana 481 ms y máximo 559 ms | RNF-04 |
 
 | Indicador | Antes (#3) | Después (#4) | Variación |
 | --- | --- | --- | --- |
@@ -178,22 +180,22 @@ Uno de los comentarios que recibimos fue que las métricas estaban definidas per
 | M1. Cumplimiento del Perfil Básico del proyecto | 100×(C+0,5P)/(T−NA), evaluaciones #3 y #4 | ≥ 80 % al cierre | 41,04 % | 67,16 % | No cumple; acciones abiertas |
 | M2. Respuestas No cumple | Conteo de NC en la lista de 67 tareas | ≤ 3 | 24 | 9 | Mejora; no cumple |
 | M3. Respuestas C sin evidencia | C sin archivo ni enlace (indicador del sistema) | 0 | 0 | 0 | Cumple |
-| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %) | Cumple |
-| M5. Recorridos de navegador aprobados | Aprobados / ejecutados, npm run test:e2e | 100 % | 0/2 | 2/2 | Cumple |
+| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %); 40/40 tras la revisión del 15-dic-2026 | Cumple |
+| M5. Recorridos de navegador aprobados | Aprobados / ejecutados, npm run test:e2e | 100 % | 0/2 | 2/2; 5/5 tras la revisión del 15-dic-2026 | Cumple |
 | M6. Instalación reproducible | Pasos del README completados: npm ci, db:migrate, seed:demo, start | 4/4 | 1/4 (con advertencia EBADENGINE) | 4/4 | Cumple |
 | M7. Exactitud del catálogo del Básico | Ítems duplicados / ítems del perfil | 0 % | 13/80 (16,25 %) | 0/67 (0 %) | Cumple |
-| M8. Cobertura de ramas | node --test --experimental-test-coverage, total | ≥ 80 % | No medible | 76,27 % (cálculo 100 %) | No cumple |
+| M8. Cobertura de ramas | node --test --experimental-test-coverage, total | ≥ 80 % | No medible | 76,27 %; 77,20 % el 15-dic-2026 (cálculo 100 %) | No cumple |
 | M9. Requisitos funcionales con prueba automatizada | RF con prueba en la matriz / 15 | 100 % | 14/15 | 14/15 (RF-04 se verifica manualmente) | Parcial |
 | M10. Tiempo de la ficha (RNF-04) | Mediana y máximo de 50 cargas, 5 sesiones | < 2000 ms | No medible | 322,53 ms / 369,00 ms | Cumple |
-| M11. Tiempo de la lista (RNF-04) | Mediana y máximo de 50 cargas, 5 sesiones | < 2000 ms | No medible | 67 ítems: 593,49 / 1095,88 ms; 300 ítems: 2033,33 / 2340,54 ms | Cumple con 67; no con 300 |
-| M12. Eficacia de corrección de defectos | Defectos corregidos / detectados en la revisión | 100 % | — | 5/6 (83 %) | D6 abierto |
+| M11. Tiempo de la lista (RNF-04) | Mediana y máximo de 50 cargas, 5 sesiones | < 2000 ms | 300 ítems sin paginar: 2033,33 / 2340,54 ms | 67 ítems: 593,49 / 1095,88 ms; 300 ítems paginados: 481,17 / 558,53 ms | Cumple |
+| M12. Eficacia de corrección de defectos | Defectos corregidos / detectados en la revisión | 100 % | — | 5/6 (83 %) al reevaluar; 6/6 (100 %) el 15-dic-2026 | Cumple |
 | M13. Vulnerabilidades de dependencias | npm audit | 0 | 0 | 0 | Cumple |
 
 Las métricas M4 a M7 fueron las que más nos sorprendieron: el repositorio publicado no se podía instalar ni probar en otro equipo, aunque el código funcionaba en la computadora donde se desarrolló. No lo habíamos notado porque siempre probábamos sobre la copia local. Desde entonces, cada medición la repetimos a partir de un clon limpio.
 
-La cobertura (M8) la medimos por ramas y no por líneas, porque el código tiene líneas largas y la cobertura por líneas (98,66 %) da una idea demasiado optimista. El módulo de cálculo (src/services/compliance.mjs) tiene el 100 % de sus ramas cubiertas. Los que menos cobertura tienen son el tablero (src/services/dashboard.mjs, 33,33 %) y la configuración (src/config.mjs, 40 %), y son el siguiente objetivo de pruebas.
+La cobertura (M8) la medimos por ramas y no por líneas, porque el código tiene líneas largas y la cobertura por líneas (98,26 %) da una idea demasiado optimista. El módulo de cálculo (src/services/compliance.mjs) tiene el 100 % de sus ramas cubiertas. Los que menos cobertura tienen son el tablero (src/services/dashboard.mjs, 33,33 %) y la configuración (src/config.mjs, 40 %), y son el siguiente objetivo de pruebas.
 
-La métrica M11 contradice una medición anterior (máximo de 1494 ms con Node.js 24.15). En nuestros equipos, con Node.js 22.16 y Microsoft Edge, la lista artificial de 300 ítems supera el límite en dos ejecuciones seguidas (medianas de 2026 y 2033 ms). El servidor genera la página en unos 30 ms, pero el HTML pesa 489 KB y el tiempo se va en el navegador. Probamos una optimización de CSS (content-visibility) que empeoró el resultado (mediana de 2532 ms), así que la revertimos. La lista real del Perfil Básico (67 ítems) sí cumple. El defecto queda abierto, con la acción propuesta de dividir la lista por proceso.
+La métrica M11 tiene su propia historia. En nuestros equipos, con Node.js 22.16 y Microsoft Edge, la lista artificial de 300 ítems superaba el límite en dos ejecuciones seguidas (medianas de 2026 y 2033 ms). El servidor generaba la página en unos 30 ms, pero el HTML pesaba 489 KB y el tiempo se iba en el navegador. Primero probamos una optimización de CSS (content-visibility) que empeoró el resultado (mediana de 2532 ms), así que la revertimos. La solución fue mostrar la lista en páginas de 15 ítems: con 300 ítems y cinco sesiones, la mediana bajó a 481 ms y el máximo a 559 ms (docs/mediciones/rendimiento_lista_300_paginada.json). Además, la lista quedó más fácil de recorrer.
 
 ## Cómo organizamos y gestionamos el proyecto
 
@@ -207,7 +209,7 @@ Ejecución y control (GP.2 y GP.3). El reporte de avance compara lo planificado 
 
 Control de versiones. El código está en GitHub y cada integrante sube sus aportes con commits propios. La regla del plan es que un cambio se integra solo si pasan las pruebas (npm test y npm run test:e2e). El repositorio también funciona como respaldo del código, y la base de datos se respalda con npm run backup (evidencias/registro_respaldo.md).
 
-Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 15 registrados: 14 cerrados y 1 abierto.
+Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 20 registrados y todos están cerrados. Los últimos cinco salieron del instalador de Windows y de una revisión de usabilidad del 15 de diciembre.
 
 Cierre (GP.4). El proyecto se cierra con el acta de aceptación del cliente y el informe de pruebas.
 
@@ -217,8 +219,8 @@ Comunicación. Nos coordinamos por un grupo de WhatsApp para el día a día, hic
 
 Reparto del trabajo. Según el historial de commits:
 
-- Paul Moreno creó el repositorio con la primera versión del sistema (12-dic-2026) y después amplió las instrucciones de instalación con Docker en el README.
-- Anabel Dávila subió el plan del proyecto, la capa de datos (src/data), la lista de las 67 tareas del Perfil Básico, el ciclo de autoevaluación con las métricas de calidad y, al final, la instalación con npm run setup, las pruebas de respaldo y de Docker y la revisión de la documentación.
+- Paul Moreno creó el repositorio con la primera versión del sistema (12-dic-2026), amplió las instrucciones de instalación con Docker en el README y, al final, preparó el instalador para Windows, la paginación de las listas y la lista de verificación compacta.
+- Anabel Dávila subió el plan del proyecto, la capa de datos (src/data), la lista de las 67 tareas del Perfil Básico, el ciclo de autoevaluación con las métricas de calidad, la instalación con npm run setup, las pruebas de respaldo y de Docker, la revisión de la documentación y, al final, la revisión de usabilidad (fechas y porcentajes en español y comparación que resalta los cambios).
 - Diana Guerra subió el registro de defectos con su antes y después y las introducciones ampliadas de las catorce fichas.
 - Simone Medina subió el producto y el rol de cada ítem de las listas y la verificación manual de los enlaces y tipos de acceso.
 
@@ -246,9 +248,9 @@ Cada integrante se queda además con un aprendizaje ligado a su parte del trabaj
 
 Construimos una aplicación que reúne la familia ISO/IEC 29110 y permite evaluar organizaciones y proyectos con evidencias, historial y reportes que no se pueden alterar. Gracias a su arquitectura, el sistema se puede reutilizar en otros proyectos y ampliar con nuevas familias, normas e ítems desde la administración, sin cambiar el código. Las pruebas automatizadas detectan regresiones en las reglas del negocio y complementan los recorridos en el navegador.
 
-Al aplicar el sistema a nuestro propio proyecto, el cumplimiento del Perfil Básico subió de 41,04 % a 67,16 % tras corregir cinco defectos de configuración, contenido y pruebas. También quedaron identificadas las nueve prácticas de gestión que todavía faltan para llegar al estado «Casi conforme».
+Al aplicar el sistema a nuestro propio proyecto, el cumplimiento del Perfil Básico subió de 41,04 % a 67,16 % tras corregir cinco defectos de configuración, contenido y pruebas. Después cerramos también el defecto de rendimiento, y el instalador para Windows permite usar la aplicación sin instalar Node.js ni Docker. También quedaron identificadas las nueve prácticas de gestión que todavía faltan para llegar al estado «Casi conforme».
 
-Como trabajo futuro proponemos publicar el sistema en un servidor institucional, ampliar las listas de las guías 5-x con sus tareas detalladas, resolver el defecto de rendimiento de las listas grandes y hacer una prueba de usabilidad con una empresa pequeña real.
+Como trabajo futuro proponemos publicar el sistema en un servidor institucional, ampliar las listas de las guías 5-x con sus tareas detalladas, probar el instalador en otros equipos Windows, subir la cobertura de ramas por encima del 80 % y hacer una prueba de usabilidad con una empresa pequeña real.
 
 ## Referencias
 

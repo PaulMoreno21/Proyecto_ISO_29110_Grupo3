@@ -155,8 +155,9 @@ Si no se puede verificar el proceso desde ese equipo, el comando se niega a cont
 
 | Comando | Qué hace |
 | --- | --- |
-| npm test | Ejecuta las 33 pruebas automatizadas |
-| npm run test:e2e | Recorre la aplicación en el navegador (2 recorridos) |
+| npm test | Ejecuta las 40 pruebas automatizadas |
+| npm run test:e2e | Recorre la aplicación en el navegador (5 recorridos) |
+| npm run test:installer:windows | Instala el ZIP de Windows en una carpeta de prueba y aplica sus 10 comprobaciones (solo en Windows) |
 | npm run test:performance | Mide tiempos de carga con datos sintéticos |
 | npm run verify:content | Comprueba las 14 partes, los ítems por norma y los 13 mínimos del Perfil Básico, e informa si las 67 tareas ya se cotejaron con el texto oficial |
 | npm run verify:links | Consulta las fuentes oficiales y registra la fecha y el resultado |

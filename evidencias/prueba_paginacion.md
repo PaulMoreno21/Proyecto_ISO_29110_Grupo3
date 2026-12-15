@@ -23,3 +23,9 @@ Posteriormente se reconstruyó `entregables/ISO-Guia-29110-Windows-x64.zip` con 
 Se añadió un formulario de evidencia inicialmente oculto para ítems editables sin respuesta. Al confirmar el servidor el primer guardado, el navegador actualiza la versión de escritura y muestra y abre ese formulario. No se recarga ni se reemplaza la página para habilitarlo. Si el guardado falla, no se habilita. Se conserva la autorización del servidor y las validaciones de archivos y enlaces.
 
 Los cinco recorridos de navegador pasaron. El nuevo caso verifica que los campos de archivo y enlace aparecen después de marcar Cumple, que no hay navegación antes de adjuntar y que se puede subir un archivo de texto ficticio inmediatamente. Se actualizó el manual de usuario editable y PDF y se reconstruyó el ZIP. También se aplicó el código a la instalación local con respaldo previo y sin modificar los datos.
+
+## Revisión de usabilidad y medición de rendimiento (15-dic-2026)
+
+Con la lista paginada se repitió npm run test:performance con 300 ítems, 20 ámbitos, 200 evaluaciones y cinco sesiones: la lista dio una mediana de 481,17 ms y un máximo de 558,53 ms, frente a 2296,62 ms antes de paginar. Con esto se cerró DEF-13 (docs/mediciones/rendimiento_lista_300_paginada.json).
+
+En la misma revisión la biblioteca pasó a mostrar 6 documentos por página (tres páginas para las 14 partes), para reducir el desplazamiento, y el resumen «Mostrando…» solo aparece cuando hay más de una página. La comparación de evaluaciones ahora resalta los ítems que mejoraron o empeoraron y tiene el botón «Ver solo los cambios». El detalle está en docs/informe_pruebas.md, sección «Revisión de usabilidad».

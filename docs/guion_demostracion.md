@@ -1,474 +1,80 @@
-# Guion de defensa desde la aplicación — cuatro integrantes, 28 minutos
+# Guion de exposición y defensa — diez minutos
 
-**Toda la defensa se realiza navegando por la aplicación.** Cada paso indica qué pulsar, qué decir y qué comprobar. La gestión del proyecto se explica desde sus evaluaciones, responsables, evidencias, brechas e historial.
+En la defensa hay que explicar todo el proyecto, pero sobre todo la aplicación funcionando, y también cómo gestionamos el trabajo. Por eso la mayor parte del tiempo es demostración en vivo. Las diapositivas salen de docs/presentacion.json y suman exactamente 600 segundos.
 
-Distribución: siete minutos por integrante, 28 minutos en total. Las preguntas van después. Ensayar con cronómetro para superar los 25 minutos de explicación y demostración.
+| Tiempo | Quién | Qué se presenta | Diapositivas |
+| --- | --- | --- | --- |
+| 0:00–2:45 | Anabel Dávila (GP) | Problema, alcance, arquitectura y cómo gestionamos el proyecto | s1, s2, s3, s3b |
+| 2:45–4:50 | Paul Moreno (LT) | Demostración: biblioteca, ficha y evaluación con evidencia | s4, s5 |
+| 4:50–7:00 | Diana Guerra (DIS) | Tablero, historial, corrección y exportación | s6, s7 |
+| 7:00–9:15 | Simone Medina (AN) | Pruebas, autoevaluación antes/después y conclusiones | s8, s9, s10 |
+| 9:15–10:00 | Todo el equipo | Preguntas y cierre | s11 |
 
-Completar [Nombre 1], [Nombre 2], [Nombre 3] y [Nombre 4] con nombres reales. Los textos entre comillas son frases para decir mientras se muestra la pantalla. No leerlos de corrido: señalar el dato o realizar el clic correspondiente.
+La guía pide que cada integrante participe en la exposición y demuestre su aporte con commits; con este reparto hablan los cuatro.
 
-## Recorrido y reparto
+## Antes de exponer
 
-| Tiempo | Integrante | Pantallas y acciones |
-| --- | --- | --- |
-| 0:00–7:00 | [Nombre 1] | Acceso → biblioteca → filtros → mapa → ficha y perfiles |
-| 7:00–14:00 | [Nombre 2] | Crear proyecto → seleccionar ámbito → evaluar GP/IS → adjuntar evidencia |
-| 14:00–21:00 | [Nombre 3] | Resultado → tablero → brechas → cierre → corrección → comparación → exportación |
-| 21:00–28:00 | [Nombre 4] | Administración → asignación de acceso → consultor → gestión del proyecto en GP/IS → cierre |
+- Instalar y cargar la demostración con npm ci --ignore-scripts y npm run setup; arrancar con npm start. En una computadora Windows sin Node.js se puede usar el instalador entregables/ISO-Guia-29110-Windows-x64.zip (docs/instalador_windows.md); abrir la dirección que muestra el acceso Iniciar, porque el puerto puede no ser el 3000.
+- Entrar una vez con docente@iso-guia.local (contraseña Demo-segura-29110!) y comprobar que se puede exportar un PDF.
+- Tener abiertas tres pestañas: la biblioteca, la evaluación #4 y el historial del ámbito del Grupo 3. Tener a mano la carpeta evidencias y el informe de pruebas.
+- No proyectar el archivo .env.
+- Si se va a probar el cierre o una corrección, hacerlo sobre una evaluación distinta de la #3 y la #4, que se usan para comparar.
+- Ensayar al menos una vez con cronómetro.
+- Para ensayar los clics paso a paso está docs/guion_defensa_detallado.md, la versión extendida que preparó Paul; en la presentación se sigue este guion de 10 minutos.
 
-Se entrega el ratón al siguiente integrante manteniendo la aplicación abierta. No cambiar al editor, terminal, repositorio o materiales externos durante los bloques.
+## Qué decir en cada parte
 
-## Preparación antes de la defensa
+### 1. Presentación del problema (Anabel)
 
-1. Arrancar la instalación elegida y realizar cualquier migración o carga antes de exponer, con el servicio detenido cuando corresponda.
-2. Abrir el navegador A en **http://localhost:3000/login** si esa es la dirección de APP_BASE_URL. Comprobar la cuenta administradora **docente@iso-guia.local** y la contraseña configurada.
-3. Revisar que existe la **Guía del Perfil Básico**, código 5-1-2, y confirmar el número real de ítems cargados. Un pull no actualiza por sí solo el catálogo de SQLite.
-4. Reservar un nombre nuevo, por ejemplo **Demo defensa 01**. Si ya existe por un ensayo, usar Demo defensa 02 y sustituirlo en todos los pasos.
-5. Tener disponible el archivo ficticio **seed/evidence/ejemplo_prueba.md** para el selector de archivos de la aplicación.
-6. En el navegador B, con una sesión privada separada, iniciar sesión como **consultor@iso-guia.local** y dejar abierta **Organizaciones y proyectos**. El nuevo proyecto se le asignará durante la defensa.
-7. Localizar dentro de la aplicación el ámbito **ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)** y sus evaluaciones preparadas. Anotar qué versiones se mostrarán sin asumir IDs fijos.
-8. Confirmar que la autoevaluación del Grupo 3 contiene respuestas, observaciones, evidencias y acciones suficientes para explicar la gestión. Si no está disponible, preparar antes una evaluación identificada como ejemplo; no inventar durante la exposición resultados del equipo.
-9. No proyectar contraseñas, .env, hashes ni secretos. Los nombres de responsables y las reuniones/validaciones mencionadas deben corresponder a lo efectivamente registrado.
+Idea central: «Las normas ISO/IEC 29110 están hechas para equipos pequeños como el nuestro, pero leerlas no dice si un proyecto las aplica. Construimos una herramienta que las reúne y permite evaluarse con evidencias».
 
-**Contextos que se deben anunciar al cambiar:**
+- Alcance: las 14 partes de la familia, los 7 módulos de la guía y el Perfil Básico completo, con 67 tareas.
+- Arquitectura: tres capas (vistas, servicios y datos) y SQLite, que viene dentro de Node.js y no necesita otro servidor.
 
-- **Demo defensa 01:** simulación nueva que se modifica en vivo.
-- **Grupo 3:** autoevaluación preparada del propio proyecto, que se consulta para explicar gestión y seguimiento.
+### 2. Cómo gestionamos el proyecto (Anabel)
 
----
+Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras propias palabras:
 
-## Integrante 1 — 0:00 a 7:00
+- Aplicamos el Perfil Básico a nuestro propio trabajo: GP para planificar y controlar, IS para construir y probar.
+- Roles: Anabel Dávila (GP), Paul Moreno (LT), Simone Medina (AN) y Diana Guerra (DIS); los cuatro programamos (PR). El docente es el cliente.
+- Planificación: enunciado, plan, cronograma de 3 semanas y registro de 7 riesgos (carpeta evidencias).
+- Seguimiento: reporte de avance, registro de defectos (20, todos cerrados), commits de cada integrante en GitHub y pruebas antes de integrar.
+- Comunicación: grupo de WhatsApp para el día a día, reuniones virtuales para planificar y revisar, y GitHub para integrar el trabajo.
+- Un problema real: al clonar el repositorio en limpio, las 33 pruebas fallaban porque la regla data/ del .gitignore también excluía src/data. Cambiamos la regla a /data/, subimos la capa de datos y pasamos de 0/33 a 33/33.
 
-### 0:00–1:00 · Acceso y presentación con la aplicación abierta
+### 3. Demostración de la aplicación (Paul, pasos 1 a 5; Diana, paso 6)
 
-**Paso 1. Hacer:** mantener visible el formulario de acceso y presentar a los cuatro integrantes.
+1. Entrar con docente@iso-guia.local y seleccionar el ámbito en Organizaciones y proyectos.
+2. En la biblioteca, buscar «Básico» y abrir la ficha. Mostrar la edición, el texto propio, los enlaces y el botón «Consultar en la fuente». Explicar que no guardamos copias de normas de pago.
+3. Abrir la última evaluación y marcar un ítem como Parcial. Mostrar que se guarda solo y que el porcentaje de arriba cambia al instante. Abrir «Detalle y observación» y escribir una acción de mejora. Pasar a la página 2 para mostrar que la lista va de 15 en 15 ítems.
+4. Marcar un ítem como No aplica para mostrar que el sistema pide justificación.
+5. Adjuntar una evidencia (por ejemplo, seed/evidence/ejemplo_prueba.md) y señalar el producto y el rol que indica cada ítem.
+6. Abrir el tablero: explicar la fórmula 100 × (C + 0,5 × P) / (T − NA), el estado y la lista de brechas.
 
-**Decir:**
+### 4. Historial, pruebas y autoevaluación (Diana, pasos 1 a 3; Simone, pasos 4 a 6)
 
-> “Buenos días. Somos [Nombre 1], [Nombre 2], [Nombre 3] y [Nombre 4]. Vamos a mostrar ISO-Guía 29110 recorriendo la aplicación: consultaremos una norma, crearemos un proyecto, evaluaremos prácticas y seguiremos sus mejoras hasta obtener un reporte.”
+1. En Historial, comparar la evaluación #3 (antes, 41,04 %) con la #4 (después, 67,16 %). Señalar el resumen «27 de 67 ítems cambiaron», pulsar «Ver solo los cambios» y mostrar un ítem que pasó de No cumple a Cumple.
+2. Explicar que una evaluación cerrada ya no se puede modificar, y que para corregirla se crea una versión nueva vinculada.
+3. Exportar el PDF y abrirlo.
+4. Pruebas: 40 automatizadas y 5 recorridos en el navegador. Desde un clon pasamos de 0/33 a 33/33. Además probamos la instalación desde cero, el respaldo, Docker y el instalador para Windows (10 comprobaciones). Con la paginación, la lista de 300 ítems bajó de 2,3 s a 0,56 s y cerramos el último defecto abierto.
+5. Lo que falta: 9 prácticas de gestión en No cumple (actas, aprobaciones y aceptación), probar el instalador en otra computadora y subir la cobertura de ramas de 77 % a 80 %.
+6. Si hay tiempo, mostrar en Administración cómo se agrega una norma sin tocar el código.
 
-**Paso 2. Hacer:** completar **Correo electrónico** y **Contraseña** con la cuenta administradora de demostración. Pulsar **Iniciar sesión**.
+## Preguntas probables y cómo responderlas
 
-**Decir:**
-
-> “Utilizamos un administrador para recorrer todas las funciones. Más adelante compararemos su acceso con una cuenta consultora. Cada usuario conserva un rol y los ámbitos que puede consultar.”
-
-**Comprobar:** aparece **Biblioteca de normas**. Si la sesión ya estaba iniciada, comenzar desde esa pantalla y señalar el usuario de la cabecera.
-
-### 1:00–3:00 · Biblioteca, búsqueda y filtros
-
-**Paso 3. Hacer:** pulsar **Biblioteca de normas** en el menú y señalar los grupos y documentos.
-
-**Decir:**
-
-> “Esta biblioteca reúne las catorce partes de referencia. El problema que atendemos es poder localizar una parte, comprender para qué sirve y relacionarla después con prácticas y evidencias de un proyecto.”
-
-Desplazarse para mostrar dos grupos distintos. Explicar lo visible en lugar de enumerar funciones que no se estén mostrando.
-
-**Paso 4. Hacer:** en **Buscar por palabra clave**, escribir **Perfil Básico**. Pulsar **Buscar**.
-
-**Decir:**
-
-> “La búsqueda permite llegar a la información por su título, código o contenido. En este recorrido trabajaremos con el Perfil Básico.”
-
-**Paso 5. Hacer:** pulsar **Limpiar**. Abrir el selector **Perfil**, señalar Entrada, Básico, Intermedio y Avanzado, seleccionar **Básico** y pulsar **Buscar**.
-
-**Decir:**
-
-> “Estos son perfiles normativos. Caracterizan la referencia que puede utilizar una organización o proyecto. Administrador, Evaluador y Consultor son permisos del sistema; los responsables de trabajo, como Gestor o Programador, son otro concepto.”
-
-**Comprobar:** el filtro seleccionado es visible. No afirmar que todo documento relacionado con Básico es exclusivamente de ese perfil.
-
-### 3:00–4:00 · Mapa navegable
-
-**Paso 6. Hacer:** pulsar **Ver mapa de la familia**. Señalar los grupos y localizar **5-1-2**.
-
-**Decir:**
-
-> “El mapa ofrece un recorrido por la familia. Los documentos están relacionados, pero cumplen propósitos distintos: conceptos, perfiles, evaluación y guías de aplicación.”
-
-Pulsar el enlace de **5-1-2**.
-
-**Comprobar:** se abre **Guía del Perfil Básico**.
-
-### 4:00–5:30 · Ficha y acceso a fuentes
-
-**Paso 7. Hacer:** señalar código y edición. Desplazarse por **Una mirada a esta parte**, **¿A quién está dirigida?** y **Contenido principal**.
-
-**Decir:**
-
-> “La ficha presenta una explicación propia, el propósito y los destinatarios. La edición permite identificar qué referencia se utiliza y evita confundirla con otra versión de la misma parte.”
-
-**Paso 8. Hacer:** desplazarse hasta **Documentos oficiales y vinculados**. Señalar tipo de acceso, comprobación y el botón **Consultar en la fuente** o **Descargar o consultar**.
-
-**Decir:**
-
-> “Cada referencia conserva su enlace y condiciones de acceso. El botón conduce a la fuente correspondiente. La aplicación no redistribuye copias de normas protegidas y una página de catálogo no equivale al texto completo.”
-
-Para mantener el recorrido en la aplicación, señalar el botón y su destino sin abrir la página externa durante este bloque.
-
-### 5:30–7:00 · Perfiles y estructura de la ficha
-
-**Paso 9. Hacer:** señalar **Perfiles relacionados** y el panel **Evalúa esta norma**.
-
-**Decir:**
-
-> “La ficha relaciona el documento con los perfiles a los que sirve. La evaluación se realiza sobre un ámbito: una organización o un proyecto. Sus respuestas no se mezclan con las de los demás.”
-
-**Paso 10. Hacer:** bajar a **Estructura de la lista** y señalar un apartado GP y otro IS.
-
-**Decir:**
-
-> “Aquí vemos cómo se descompone la revisión en actividades e ítems. En el Básico distinguimos Gestión del Proyecto e Implementación de Software. Cada ítem se podrá responder, asignar a un responsable y respaldar con evidencia.”
-
-Señalar un enunciado concreto y explicar qué producto permitiría revisarlo, sin afirmar que el equipo ya lo tiene aprobado.
-
-**Transición:**
-
-> “Ya encontramos la referencia y su estructura. [Nombre 2] creará un proyecto y registrará una evaluación en vivo.”
-
----
-
-## Integrante 2 — 7:00 a 14:00
-
-### 7:00–8:30 · Crear un proyecto
-
-**Paso 11. Hacer:** pulsar **Administración** → **Organizaciones y proyectos** → **Crear ámbito**.
-
-**Decir:**
-
-> “Un ámbito es el registro que evaluamos. Puede representar una organización o un proyecto. Vamos a crear un ejemplo nuevo para que los cambios de la defensa no modifiquen las evaluaciones preparadas del equipo.”
-
-**Paso 12. Hacer:** completar:
-
-| Campo | Valor |
+| Pregunta | Respuesta corta |
 | --- | --- |
-| Tipo | Proyecto |
-| Nombre | Demo defensa 01, o el nombre único reservado |
-| Tamaño del equipo | 4 |
-| Perfil objetivo | Básico |
-| Activo | Marcado |
-
-Pulsar **Guardar ámbito**.
-
-**Decir:**
-
-> “El proyecto queda identificado por su nombre, tamaño y perfil objetivo. Tener un perfil Básico no concede permisos a ningún usuario: las asignaciones de acceso se administran por separado.”
-
-### 8:30–9:30 · Seleccionar proyecto y crear evaluación
-
-**Paso 13. Hacer:** pulsar **Organizaciones y proyectos** en el menú. En la tarjeta **Demo defensa 01**, pulsar **Seleccionar ámbito**.
-
-**Comprobar:** vuelve a la biblioteca. Buscar **Perfil Básico**, pulsar **Buscar** y abrir **Ver ficha**.
-
-**Paso 14. Hacer:** comprobar que la ficha muestra **Demo defensa 01** como ámbito seleccionado. Pulsar **Crear nueva evaluación**.
-
-**Decir:**
-
-> “La evaluación copia los ítems disponibles en este momento. Esto conserva qué se evaluó aunque más adelante cambie el catálogo.”
-
-**Comprobar:** el encabezado indica **Demo defensa 01**, norma 5-1-2 y un número de evaluación. Anotar ese número.
-
-**Paso 15. Hacer:** señalar el resultado inicial y **Resultado por proceso o apartado**.
-
-**Decir:**
-
-> “Como todavía no guardamos respuestas, el estado es No iniciado. GP organiza planificación, ejecución, control y cierre; IS incluye requisitos, diseño, construcción, pruebas y entrega.”
-
-### 9:30–12:30 · Cuatro respuestas y seguimiento
-
-Todas las respuestas siguientes pertenecen a una simulación. No acreditan prácticas reales del Grupo 3.
-
-**Paso 16. Hacer:** usar **Ctrl+F**, buscar **GP.1.1** y cerrar la búsqueda con Escape. Señalar **Producto** y **Rol orientativo**. Pulsar **Cumple** y esperar la confirmación.
-
-**Decir:**
-
-> “En esta tarjeta se relacionan práctica, producto y rol. Para el ejemplo marcamos la revisión del enunciado como Cumple. El responsable de la respuesta identifica quién atiende la práctica dentro de este proyecto.”
-
-**Paso 17. Hacer:** buscar **GP.1.2**. Abrir **Responsable, fecha, observación y acción de mejora**. Mantener o completar responsable y fecha. Escribir:
-
-| Campo | Texto |
-| --- | --- |
-| Observación | Simulación: las instrucciones de entrega están incompletas. |
-| Acción de mejora | Completar medio de entrega, fecha y condiciones de aceptación. |
-
-Pulsar **Parcial** y esperar el guardado. Si después se cambia un campo, pulsar **Guardar respuesta y detalle**.
-
-**Decir:**
-
-> “Parcial reconoce una práctica iniciada, pero deja visible lo que falta. Esta acción de mejora permitirá hacer seguimiento desde el tablero.”
-
-**Paso 18. Hacer:** buscar **GP.1.9**, abrir el mismo detalle y escribir:
-
-| Campo | Texto |
-| --- | --- |
-| Observación | Simulación: todavía no se documentaron los riesgos de este proyecto de ejemplo. |
-| Acción de mejora | Elaborar y revisar un registro de riesgos con responsables. |
-
-Pulsar **No cumple** y esperar.
-
-**Decir:**
-
-> “No cumple aporta cero al numerador y queda como brecha. Además del valor guardamos el motivo y la acción, para que el resultado permita gestionar trabajo.”
-
-**Paso 19. Hacer:** buscar **IS.5.7** y señalar que pertenece a Implementación de Software. Pulsar **No aplica** sin escribir justificación.
-
-**Comprobar:** la aplicación solicita justificar; no decir que la respuesta ya se guardó.
-
-**Decir:**
-
-> “No aplica requiere una explicación basada en el alcance. No debe utilizarse para retirar del cálculo una práctica que simplemente no se ha cumplido.”
-
-Escribir en **Observación**:
-
-> Simulación de la defensa: se excluye esta tarea únicamente para ilustrar No aplica; no se afirma una exclusión válida para el proyecto real.
-
-Pulsar **Guardar respuesta y detalle** y esperar.
-
-**Paso 20. Hacer:** señalar la confirmación y recargar con **F5**. Buscar GP.1.1 y comprobar que sigue marcado **Cumple**.
-
-**Decir:**
-
-> “Las respuestas se conservan después de recargar porque están almacenadas en la base de datos. No dependen de mantener esta página abierta.”
-
-### 12:30–14:00 · Adjuntar y recuperar evidencia
-
-**Paso 21. Hacer:** dentro de GP.1.1, abrir **Evidencias**. En el selector de **Archivo (PDF, PNG, JPEG o texto, máximo 10 MiB)** elegir **seed/evidence/ejemplo_prueba.md**. Escribir en **Descripción**: **Archivo ficticio para la demostración**. Pulsar **Adjuntar archivo**.
-
-**Decir:**
-
-> “Adjuntamos un archivo ficticio para demostrar la función. En una evaluación real elegiríamos evidencia pertinente a esta tarea, como el enunciado revisado o su registro de revisión.”
-
-**Paso 22. Hacer:** volver a buscar GP.1.1, abrir **Evidencias** y señalar el archivo registrado, su descripción y enlace de descarga. Si se prueba la descarga, comprobarla en el navegador sin cambiar a otro programa.
-
-**Decir:**
-
-> “La referencia queda asociada a una respuesta concreta y puede recuperarse con permiso. El sistema registra evidencia; una persona debe decidir si su contenido es suficiente para sostener el cumplimiento.”
-
-Señalar también el formulario **Enlace HTTP/HTTPS** y **Guardar enlace** para explicar la segunda forma de registrar evidencia, sin consumir tiempo visitando destinos externos.
-
-**Transición:**
-
-> “Ya registramos los cuatro valores y una evidencia. [Nombre 3] explicará el resultado usando los datos que acabamos de guardar.”
-
----
-
-## Integrante 3 — 14:00 a 21:00
-
-### 14:00–16:00 · Explicar el cálculo desde la evaluación
-
-**Paso 23. Hacer:** subir al encabezado de la evaluación con **Ctrl+Inicio**. Señalar **Cumplimiento**, **Ítems revisados**, **Aplicables** y **C sin evidencia**.
-
-**Decir:**
-
-> “Los indicadores corresponden a este proyecto y a esta copia de la norma. Cumple aporta un punto, Parcial medio punto y No cumple cero. Los No aplica se excluyen del denominador, pero los ítems sin responder siguen formando parte del total.”
-
-**Paso 24. Hacer:** leer el total y los conteos reales de la pantalla. Explicar oralmente el cálculo usando las cuatro respuestas recién guardadas: un C, un P, un NC y un NA.
-
-**Decir:**
-
-> “En este ejemplo el numerador es uno más medio punto: 1,5. El denominador es el total mostrado menos un No aplica. Dividimos y multiplicamos por cien. El porcentaje es pequeño porque el resto de la lista todavía está sin responder.”
-
-Si el total mostrado es 67, el resultado esperado es **100 × 1,5 / 66 = 2,27 %**. Si el total es otro, utilizar ese total y no afirmar 2,27 %. El número debe coincidir con la pantalla.
-
-**Paso 25. Hacer:** señalar el estado actual y después **Resultado por proceso o apartado**.
-
-**Decir:**
-
-> “Antes de responder veíamos No iniciado. Ahora hay respuestas y se clasifica el avance. Los estados se deciden antes de redondear. El resultado por proceso permite distinguir gestión e implementación dentro de la misma evaluación.”
-
-Explicar brevemente desde estos indicadores: todos NA no produce 100 %, una respuesta NC puede dejar 0 % con estado En inicio y llegar al 100 % sin las referencias requeridas deja Pendiente de evidencias. No marcar masivamente ítems para forzar esos casos durante la defensa.
-
-### 16:00–17:30 · Tablero y brechas
-
-**Paso 26. Hacer:** pulsar **Ver tablero**. En **Familia**, seleccionar **ISO/IEC 29110** y pulsar **Ver familia**.
-
-**Comprobar:** el encabezado sigue indicando **Demo defensa 01**.
-
-**Decir:**
-
-> “El tablero resume el ámbito y la familia seleccionados. Separa el cumplimiento de cuántas normas se evaluaron. Tener una norma revisada no significa haber cubierto toda la biblioteca.”
-
-**Paso 27. Hacer:** en **Avance por norma**, señalar la fila 5-1-2, su barra, estado y evaluación.
-
-**Decir:**
-
-> “Se utiliza la evaluación más reciente de cada norma. Para el conjunto se suman conteos, no se promedian porcentajes, porque las listas pueden tener tamaños distintos.”
-
-**Paso 28. Hacer:** bajar a **Brechas y acciones de mejora**. Localizar **GP.1.2** y **GP.1.9**. Leer una acción y pulsar su enlace.
-
-**Decir:**
-
-> “Estas son las brechas que registramos hace unos minutos. La acción conserva qué falta y podemos volver al ítem para revisar responsable, fecha y evidencia.”
-
-### 17:30–19:30 · Cierre, corrección y comparación en vivo
-
-**Paso 29. Hacer:** en la evaluación de **Demo defensa 01**, subir al encabezado y pulsar **Cerrar evaluación**.
-
-**Comprobar:** aparece **Cerrada · historial conservado**, los controles de respuesta quedan deshabilitados y aparece **Crear corrección**.
-
-**Decir:**
-
-> “El cierre conserva esta versión. No significa que todo esté cumplido ni que el cliente haya aceptado el proyecto; impide modificar el registro histórico.”
-
-**Paso 30. Hacer:** pulsar **Crear corrección** y anotar el número nuevo. Buscar **GP.1.2**. En su detalle, cambiar la observación a **Simulación: se completaron las instrucciones de entrega** y la acción a **Simulación: acción completada y pendiente de revisión de suficiencia**. Pulsar **Cumple** y esperar la confirmación. Si se editan campos después, pulsar **Guardar respuesta y detalle**.
-
-**Decir:**
-
-> “La mejora se registra en otro borrador vinculado. La versión anterior conserva Parcial y esta corrección registra Cumple. Aun así, la evidencia debe sustentar el cambio.”
-
-**Paso 31. Hacer:** pulsar **Historial**. En **Evaluación anterior**, seleccionar la versión recién cerrada. En **Evaluación posterior**, seleccionar la corrección. Pulsar **Comparar misma norma**.
-
-**Comprobar:** los encabezados corresponden a Demo defensa 01. Buscar **GP.1.2** en la tabla; aparece P antes y C después.
-
-**Decir:**
-
-> “Esta diferencia sí corresponde al cambio que acabamos de hacer en vivo. La comparación conserva las dos versiones y permite verificar qué práctica cambió, sin reemplazar la anterior.”
-
-Si el total es 67 y no se modificaron otros valores, el porcentaje pasa aproximadamente de 2,27 % a 3,03 %. No confundir el aumento con suficiencia de evidencia ni con certificación.
-
-### 19:30–21:00 · Exportación desde la aplicación
-
-**Paso 32. Hacer:** pulsar el enlace de la evaluación posterior en la comparación. Comprobar el nombre de proyecto. Pulsar **Exportar PDF** y comprobar el archivo en las descargas del navegador.
-
-**Decir:**
-
-> “El reporte se emite desde esta evaluación con su ámbito, edición, fecha y responsable. No volvemos a transcribir las respuestas para preparar el resultado.”
-
-**Paso 33. Hacer:** mantener o volver a la página de evaluación. Pulsar **Exportar CSV** y señalar que se descargó el segundo formato.
-
-**Decir:**
-
-> “También se genera una hoja de datos para revisión. Cada emisión conserva su contexto, de modo que cambios posteriores no convierten el reporte anterior en una evaluación diferente.”
-
-La defensa continúa dentro de la aplicación; basta comprobar las descargas sin abrir programas externos.
-
-**Transición:**
-
-> “Ya mostramos el recorrido completo de una evaluación. [Nombre 4] enseñará administración, permisos y cómo seguimos la gestión del propio proyecto.”
-
----
-
-## Integrante 4 — 21:00 a 28:00
-
-### 21:00–22:00 · Administración del contenido
-
-**Paso 34. Hacer:** en el navegador A de administrador, pulsar **Administración**. Señalar **Familias**, **Perfiles**, **Normas**, **Apartados** e **Ítems**.
-
-**Decir:**
-
-> “Esta estructura se administra desde el sistema. Permite ampliar la biblioteca y mantener sus listas sin cambiar el código para cada proyecto.”
-
-**Paso 35. Hacer:** pulsar **Ítems** → **Editar** en un registro de prueba. Señalar **Norma**, **Apartado**, **Código**, **Enunciado**, producto esperado, rol y fuente. Volver sin guardar cambios.
-
-**Decir:**
-
-> “El formulario relaciona cada práctica con su norma y apartado. Los campos de producto, rol y fuente ayudan a mantener el contenido y saber qué se está pidiendo evaluar.”
-
-No cambiar el contenido usado por las evaluaciones de la defensa.
-
-### 22:00–23:30 · Asignaciones y rol consultor
-
-**Paso 36. Hacer:** volver a **Administración** → **Usuarios, roles y asignaciones**. En **consultor@iso-guia.local**, pulsar **Editar y asignar**. Conservar **consultant**, dejar la contraseña vacía y marcar **Demo defensa 01** en los ámbitos. Pulsar **Guardar usuario**.
-
-**Decir:**
-
-> “El rol define las operaciones permitidas y la asignación define sobre qué proyectos se pueden realizar. Damos acceso al proyecto nuevo a esta cuenta de demostración.”
-
-Modificar únicamente la cuenta demo preparada.
-
-**Paso 37. Hacer:** cambiar al navegador B ya autenticado como consultor. Pulsar **Organizaciones y proyectos** y recargar si es necesario. En **Demo defensa 01**, pulsar **Ver tablero** y abrir la evaluación más reciente.
-
-**Comprobar:** los controles de respuesta están deshabilitados; no aparecen **Cerrar evaluación** ni **Crear corrección**; sí existen exportaciones.
-
-**Decir:**
-
-> “Con esta cuenta podemos consultar el resultado y exportarlo, pero no editar respuestas. El acceso cambia según el rol y el proyecto asignado.”
-
-### 23:30–26:30 · Mostrar la gestión del propio proyecto dentro de GP/IS
-
-**Paso 38. Hacer:** volver al navegador A. Pulsar **Organizaciones y proyectos**. En **ISO-Guía 29110 — proyecto del Grupo 3 (autoevaluación)**, pulsar **Historial**. Abrir la evaluación posterior preparada.
-
-**Decir:**
-
-> “Ahora cambiamos de contexto. Dejamos la simulación Demo defensa 01 y consultamos la autoevaluación preparada del propio proyecto. Estas respuestas no son resultado de los clics que acabamos de hacer.”
-
-Si no está cargado ese ámbito, usar una evaluación de ejemplo preparada antes de la defensa y decir explícitamente que ilustra el flujo de gestión; no atribuir sus datos al equipo.
-
-**Paso 39. Hacer:** buscar **GP.1.11**, o la tarea de planificación equivalente disponible. Abrir **Responsable, fecha, observación y acción de mejora** y luego **Evidencias**.
-
-**Decir:**
-
-> “Aquí relacionamos la planificación con un responsable, una fecha y el producto de trabajo registrado. La gestión se puede seguir desde las tareas y sus evidencias, no solamente desde un porcentaje.”
-
-Señalar lo realmente registrado: observación, nombre de producto o enlace. No abrir el editor ni el repositorio. Si falta evidencia o validación, decir que sigue pendiente.
-
-**Paso 40. Hacer:** buscar **GP.1.9** y después **GP.2.1**. En cada uno abrir el detalle y señalar riesgo/seguimiento, responsable y acción si existen.
-
-**Decir:**
-
-> “Los riesgos y el seguimiento del avance también tienen tareas propias. Podemos ver qué se registró, quién lo atiende y qué falta. Un documento sin revisión o una acción sin cerrar no se presenta como trabajo aceptado.”
-
-**Paso 41. Hacer:** buscar **IS.4.4** o **IS.5.4**. Abrir el detalle y **Evidencias** para señalar la referencia registrada a pruebas.
-
-**Decir:**
-
-> “En Implementación de Software relacionamos las tareas de construcción e integración con pruebas y sus resultados. La existencia de una referencia no reemplaza revisar que corresponda a la versión y al trabajo evaluados.”
-
-Si la evidencia enlazada identifica un informe de pruebas, señalar su descripción desde la aplicación. No ejecutar terminales ni cambiar a archivos fuente.
-
-**Paso 42. Hacer:** buscar **GP.4.1** o una tarea que tenga una aprobación pendiente. Mostrar su respuesta y acción de mejora.
-
-**Decir:**
-
-> “También dejamos visible lo que necesita participación real del cliente o del equipo. Una aceptación o una reunión no se convierte en cumplida por existir una plantilla. La acción indica qué falta para poder revisarla.”
-
-**Paso 43. Hacer:** pulsar **Historial**. Elegir las dos versiones preparadas del Grupo 3 en **Evaluación anterior** y **Evaluación posterior**. Pulsar **Comparar misma norma**. Señalar un ítem cuyo valor cambió y otro que siga pendiente.
-
-**Decir:**
-
-> “La comparación muestra el seguimiento del proyecto: qué prácticas cambiaron y cuáles conservan trabajo abierto. Para explicar una mejora debemos relacionar el cambio con su evidencia, no solamente con una cifra mayor.”
-
-Los datos preparados pueden mostrar 41,04 % y 67,16 %: confirmar los valores visibles y no asumir IDs fijos ni afirmar un cotejo normativo que no esté acreditado.
-
-### 26:30–28:00 · Pendientes, persistencia y cierre con el tablero visible
-
-**Paso 44. Hacer:** abrir la evaluación posterior desde la comparación y pulsar **Ver tablero**. Desplazarse a **Brechas y acciones de mejora** y elegir una acción pendiente.
-
-**Decir:**
-
-> “El tablero nos ayuda a priorizar lo siguiente. Esta brecha indica una práctica pendiente y su acción de mejora. La meta es completar y verificar el trabajo que la sustenta, no cambiar la respuesta para elevar el porcentaje.”
-
-**Paso 45. Hacer:** señalar el nombre del ámbito y una evaluación; recargar con **F5** y comprobar que se recupera el contexto y los resultados.
-
-**Decir:**
-
-> “La información está persistida. Cada proyecto conserva sus datos y el historial permite recuperar cómo se evaluó en cada momento. Las cuentas, permisos y acceso a evidencias protegen ese contexto.”
-
-Si preguntan por tecnología, explicar oralmente desde esta pantalla: la interfaz usa Express/EJS, los servicios aplican reglas y los repositorios acceden a SQLite; las contraseñas usan hash scrypt. No cambiar a código o diagramas para completar el tiempo.
-
-**Paso 46. Hacer:** mantener el tablero visible y cerrar.
-
-**Decir:**
-
-> “Durante la demostración consultamos la biblioteca, creamos un proyecto, respondimos GP e IS, adjuntamos evidencia, interpretamos brechas, conservamos una corrección y emitimos reportes. También comprobamos permisos y mostramos cómo seguimos la gestión del propio proyecto desde sus evaluaciones. Muchas gracias; estamos listos para sus preguntas.”
-
----
-
-## Si algo falla durante el recorrido
-
-| Situación | Acción dentro de la aplicación |
-| --- | --- |
-| ORIGIN_INVALID | Abrir la URL que coincide con APP_BASE_URL; con la configuración local, http://localhost:3000/login. Iniciar sesión otra vez. |
-| Nombre de proyecto repetido | Usar el siguiente nombre de demostración reservado; no eliminar datos de otros proyectos. |
-| No aparece confirmación de guardado | Leer el mensaje, esperar y corregir lo solicitado antes de continuar. |
-| Conflicto de edición | Recargar, revisar los valores y repetir conscientemente el cambio. |
-| No aparece Evidencias tras guardar | Confirmar la respuesta, recargar y buscar de nuevo el ítem. |
-| No aparece el proyecto para consultor | Volver a la cuenta administradora, comprobar la asignación y recargar Organizaciones y proyectos en el navegador B. |
-| No existe la autoevaluación del Grupo 3 | Usar el ejemplo de gestión preparado y explicar que es ilustrativo. La corrección creada en vivo permite mostrar el historial de funcionamiento. |
-| El PDF no abre automáticamente | Comprobar el archivo en Descargas y continuar en la página de evaluación. |
-| El catálogo tiene otro número de ítems | Utilizar el total visible y explicar el resultado con ese denominador. |
-| La aplicación queda sin respuesta | Comunicar el fallo y recuperar el servicio; no afirmar que un cambio se guardó sin confirmación. No sustituir silenciosamente el recorrido por una sesión simulada. |
-
-## Ensayo
-
-Ensayar una vez con los dos navegadores y el mismo recorrido de clics. Cronometrar aproximadamente siete minutos por persona y 28 en total, sin preguntas. Si se termina antes de 25 minutos, ampliar dentro de la aplicación la interpretación de un ítem, una evidencia, una brecha o una comparación preparada. Evitar leer las frases deprisa o rellenar tiempo esperando cargas. Todos deben poder explicar el proyecto aunque otro integrante tenga el ratón.
+| ¿Por qué T incluye los ítems sin responder? | Porque si no, una evaluación con una sola respuesta «Cumple» daría 100 % |
+| ¿Por qué si todo es NA no sale 100 %? | Porque no hay nada que medir: el denominador sería cero y el estado es «No aplica» |
+| ¿Tener evidencia significa que se cumple? | No. El sistema guarda la evidencia, pero decidir si es suficiente le corresponde a quien evalúa |
+| ¿Qué pasa con un reporte si cambia el catálogo? | No cambia: el reporte guarda una copia de sus datos y su huella SHA-256 |
+| ¿Se puede modificar una evaluación cerrada? | No; la base de datos lo impide con triggers. Se crea una corrección vinculada |
+| ¿Por qué SQLite y no MySQL? | Una empresa pequeña tiene pocos usuarios a la vez y le conviene una instalación sin servidor de base de datos |
+| ¿Cómo protegen las evidencias? | Se valida el tipo de archivo, se guarda con nombre aleatorio y solo se descarga con permiso |
+| ¿Cómo respaldan los datos? | Con npm run backup y npm run restore; lo probamos el 13-dic-2026 con una restauración real. El instalador de Windows además hace un respaldo antes de cada reinstalación |
+| ¿Cómo lo instala alguien sin conocimientos técnicos? | Con el instalador para Windows: se extrae el ZIP, se ejecuta Instalar.cmd y se abre el acceso «Iniciar ISO-Guia 29110». No hace falta instalar Node.js ni Docker |
+| ¿Por qué la lista está en páginas? | Con 300 ítems la página tardaba más de 2 s; con 15 ítems por página carga en menos de 0,6 s y es más fácil de recorrer |
+| ¿Cómo midieron la calidad? | Con 13 métricas con fórmula y meta, medidas antes y después (informe técnico) |
+| ¿Cómo se organizaron? | Con los roles del Perfil Básico, un grupo de WhatsApp, reuniones virtuales y GitHub; el seguimiento está en la carpeta evidencias |
+| ¿Qué hizo cada integrante? | Cada uno explica su parte señalando sus commits: Paul (repositorio, Docker, instalador de Windows y paginación), Anabel (plan, datos, autoevaluación, instalación y revisión de usabilidad), Diana (defectos y fichas), Simone (productos por ítem y enlaces) |
+| ¿Usaron inteligencia artificial? | Sí, y lo declaramos en el informe (docs/declaracion_ia.md): para código, pruebas y borradores. Nosotros revisamos, probamos y decidimos |

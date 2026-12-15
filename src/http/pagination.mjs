@@ -13,7 +13,7 @@ export function paginate(req,items,{size=10,key='page',anchor='results',focusId}
 // Keep full collections for calculations, exports and comparison selectors.
 export function renderPaged(req,res,view,locals){
   const plans={
-    library:[['norms','pageNorms',9,'page','results']],
+    library:[['norms','pageNorms',6,'page','results']],
     scopes:[['scopes','pageScopes',9,'page','results']],
     norm:[['norm.items','pageItems',10,'page','checklist']],
     evaluation:[['evaluation.items','pageItems',15,'page','checklist']],
@@ -24,7 +24,14 @@ export function renderPaged(req,res,view,locals){
     'admin/scopes':[['scopes','pageScopes',12,'page','results']],
     compare:[['sources','pageSources',15,'page','results']]
   };
-  if(view==='compare')locals.sources=[...new Set([...locals.left.items,...locals.right.items].map(i=>i.source_item_id))];
+  if(view==='compare'){
+    const all=[...new Set([...locals.left.items,...locals.right.items].map(i=>i.source_item_id))];
+    locals.changes=Object.fromEntries(all.map(id=>[id,compareChange(locals.left.items.find(i=>i.source_item_id===id),locals.right.items.find(i=>i.source_item_id===id))]));
+    const changed=all.filter(id=>locals.changes[id].kind!=='same');
+    locals.changeSummary={total:all.length,changed:changed.length,improved:changed.filter(id=>locals.changes[id].kind==='improved').length,worsened:changed.filter(id=>locals.changes[id].kind==='worsened').length};
+    locals.onlyChanges=req.query.changes==='1';
+    locals.sources=locals.onlyChanges?changed:all;
+  }
   locals.pagination={};
   for(const [field,name,size,key,anchor] of plans[view]||[]){
     let items=field.split('.').reduce((value,k)=>value[k],locals);
@@ -46,4 +53,14 @@ export function contextReturn(req,baseUrl){
     if(url.origin!==new URL(baseUrl).origin||!/^\/(library|map|norms|scopes|evaluations|admin)(\/|$)/.test(url.pathname))return '/scopes';
     return url.pathname+url.search+url.hash;
   }catch{return '/scopes';}
+}
+
+// C vale 2, P 1 y NC 0. NA, sin respuesta o ítems fuera de alcance se informan como «Cambió», sin dirección.
+const SCORE={C:2,P:1,NC:0};
+export function compareChange(before,after){
+  const a=before?.response?.value??null,b=after?.response?.value??null;
+  const textChanged=Boolean(before&&after&&before.statement!==after.statement);
+  if(a===b&&!textChanged)return {kind:'same',label:'Sin cambio'};
+  if(a in SCORE&&b in SCORE&&a!==b)return SCORE[b]>SCORE[a]?{kind:'improved',label:'Mejoró'}:{kind:'worsened',label:'Empeoró'};
+  return {kind:'changed',label:a===b?'Texto modificado':'Cambió'};
 }

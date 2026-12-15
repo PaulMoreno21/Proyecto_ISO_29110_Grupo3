@@ -26,7 +26,9 @@ Si al ingresar aparece un error de origen (ORIGIN_INVALID), revise que esté usa
 
 ## Roles y ámbitos
 
-Las listas largas se dividen en páginas. Utilice **Anterior**, **Siguiente** o los números de página: la biblioteca y los ámbitos muestran hasta 9 registros, las fichas hasta 10 tareas y las evaluaciones hasta 15 ítems por página. El historial, las brechas, las comparaciones y la administración también tienen paginación. Los filtros se conservan al navegar; los indicadores y reportes incluyen el conjunto completo de datos.
+En una computadora, el menú de la izquierda (Biblioteca de normas, Mapa de la familia, Organizaciones y proyectos y, con un ámbito elegido, Tablero e Historial) queda fijo mientras baja por la página, así que siempre está a la vista. En el celular aparece arriba de la página.
+
+Las listas largas se dividen en páginas. Utilice **Anterior**, **Siguiente** o los números de página: la biblioteca muestra 6 documentos por página (las 14 partes de la familia ocupan tres páginas), los ámbitos hasta 9 registros, las fichas hasta 10 tareas y las evaluaciones hasta 15 ítems por página. El historial, las brechas, las comparaciones y la administración también tienen paginación. Los filtros se conservan al navegar; los indicadores y reportes incluyen el conjunto completo de datos.
 
 Al pulsar **Seleccionar ámbito**, permanece en la misma pantalla y página. En la ficha de una norma puede cambiar de proyecto sin volver a la biblioteca. Los enlaces de las brechas y el guardado de evidencias abren la página del ítem correspondiente.
 
@@ -84,7 +86,7 @@ El sistema propone como responsable al usuario actual y como fecha la de hoy; re
 
 Algunas respuestas piden más información:
 
-- No aplica exige explicar por qué. Si falta la justificación, el sistema abre el detalle y se la pide.
+- No aplica exige explicar por qué. Si falta la justificación, el sistema abre el detalle y se la pide. Si el ítem ya tenía una observación, el sistema la usa como justificación, abre el detalle y le avisa para que la revise.
 - En Parcial y No cumple conviene escribir una acción de mejora concreta y quién la hará. Esas brechas aparecerán después en el tablero.
 
 Cada ítem muestra también el producto de trabajo que lo respalda y el rol orientativo. Por ejemplo: «Producto: Registro de riesgos… · Rol orientativo: GP, LT».
@@ -97,7 +99,7 @@ Si otra persona modificó la misma evaluación mientras usted la tenía abierta,
 
 Una evidencia es lo que demuestra una respuesta: un documento, una captura o un enlace. Para adjuntarla:
 
-1. Guarde primero la respuesta del ítem. Si acaba de responder con el guardado rápido, recargue la página para que aparezca la sección de evidencias.
+1. Guarde primero la respuesta del ítem. Con el guardado rápido, la sección Evidencias aparece sola, sin recargar la página.
 2. Abra Evidencias en ese ítem.
 3. Adjunte un archivo o escriba un enlace, con una breve descripción.
 
@@ -138,6 +140,8 @@ Cuando termine una evaluación, pulse Cerrar evaluación. El sistema guarda el c
 Para registrar mejoras sobre una evaluación cerrada, pulse Crear corrección. Se crea un borrador nuevo, vinculado a la anterior y con sus mismas respuestas, sobre el cual puede trabajar. En cambio, si crea una evaluación nueva desde la ficha, esta toma la lista vigente del catálogo.
 
 En Organizaciones y proyectos → Historial puede abrir las versiones y comparar dos evaluaciones de la misma norma y del mismo ámbito. Si entre una y otra cambió el texto o el alcance, el sistema lo advierte, porque entonces la diferencia en el porcentaje no prueba por sí sola una mejora.
+
+Arriba de la tabla aparece un resumen, por ejemplo «27 de 67 ítems cambiaron: 27 mejoraron · 0 empeoraron». La columna Cambio indica si cada ítem Mejoró (fondo verde), Empeoró (fondo rojo) o Cambió sin una dirección clara, por ejemplo al pasar a No aplica. Con **Ver solo los cambios** la tabla muestra únicamente los ítems que cambiaron, y con **Ver todos los ítems** vuelve a la lista completa. Las fechas se muestran como 15/12/2026 10:01 y el ciclo como Borrador o Cerrada.
 
 ![Historial de evaluaciones.](capturas/historial.png)
 
