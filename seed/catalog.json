@@ -682,6 +682,7 @@
         },
         {
           "code": "5-1-1",
+          "assessment_mode": "evaluative",
           "edition": "2012",
           "title": "Guía del Perfil de Entrada",
           "document_type": "technical_report",
@@ -801,6 +802,7 @@
         },
         {
           "code": "5-1-2",
+          "assessment_mode": "evaluative",
           "edition": "2011",
           "title": "Guía del Perfil Básico",
           "document_type": "technical_report",
@@ -1688,6 +1690,7 @@
         },
         {
           "code": "5-1-3",
+          "assessment_mode": "evaluative",
           "edition": "2017",
           "title": "Guía del Perfil Intermedio",
           "document_type": "technical_report",
@@ -1789,6 +1792,7 @@
         },
         {
           "code": "5-1-4",
+          "assessment_mode": "evaluative",
           "edition": "2018",
           "title": "Guía del Perfil Avanzado",
           "document_type": "technical_report",

@@ -5,6 +5,8 @@
 // su contenido copiado y los reportes emitidos no se pueden modificar ni siquiera por SQL directo.
 import {one,transaction} from './database.mjs';
 
+export const LATEST_SCHEMA_VERSION=4;
+
 const SCHEMA_1=`
 CREATE TABLE schema_migrations(
   version INTEGER PRIMARY KEY,
@@ -339,10 +341,40 @@ BEGIN SELECT RAISE(ABORT,'REPORT_IMMUTABLE: un reporte emitido no se elimina'); 
 // Aplica las migraciones pendientes dentro de una transacción. Es idempotente.
 export function migrate(db){
   const exists=one(db,"SELECT name FROM sqlite_master WHERE type='table' AND name='schema_migrations'");
-  if(exists&&one(db,'SELECT version FROM schema_migrations WHERE version=1'))return {applied:[]};
-  transaction(db,()=>{
-    db.exec(SCHEMA_1);
-    db.prepare('INSERT INTO schema_migrations(version,applied_at) VALUES(1,?)').run(new Date().toISOString());
+  const applied=[];
+  if(!exists){transaction(db,()=>{db.exec(SCHEMA_1);db.prepare('INSERT INTO schema_migrations(version,applied_at) VALUES(1,?)').run(new Date().toISOString());});applied.push(1);}
+  if(!one(db,'SELECT version FROM schema_migrations WHERE version=2'))transaction(db,()=>{
+    db.exec(`ALTER TABLE norms ADD COLUMN assessment_mode TEXT NOT NULL DEFAULT 'evaluative' CHECK(assessment_mode IN ('evaluative','reviewable'));
+      UPDATE norms SET assessment_mode='reviewable';
+      UPDATE norms SET assessment_mode='evaluative' WHERE EXISTS(SELECT 1 FROM sections s WHERE s.norm_id=norms.id AND s.kind IN ('process','activity'));
+      CREATE TABLE norm_reviews(id INTEGER PRIMARY KEY,scope_id INTEGER NOT NULL REFERENCES scopes(id),norm_id INTEGER NOT NULL REFERENCES norms(id),reviewer_id INTEGER NOT NULL REFERENCES users(id),created_at TEXT NOT NULL,updated_at TEXT NOT NULL,write_version INTEGER NOT NULL DEFAULT 1 CHECK(write_version>=1),UNIQUE(scope_id,norm_id));
+      CREATE TABLE norm_review_items(id INTEGER PRIMARY KEY,review_id INTEGER NOT NULL REFERENCES norm_reviews(id),source_item_id INTEGER NOT NULL REFERENCES items(id),reviewed INTEGER NOT NULL DEFAULT 0 CHECK(reviewed IN (0,1)),reviewed_by INTEGER REFERENCES users(id),reviewed_at TEXT,UNIQUE(review_id,source_item_id),CHECK((reviewed=0 AND reviewed_by IS NULL AND reviewed_at IS NULL) OR (reviewed=1 AND reviewed_by IS NOT NULL AND reviewed_at IS NOT NULL)));
+      CREATE INDEX norm_reviews_scope ON norm_reviews(scope_id,norm_id);
+      INSERT INTO norm_reviews(scope_id,norm_id,reviewer_id,created_at,updated_at)
+        SELECT e.scope_id,e.norm_id,e.evaluator_id,e.created_at,e.updated_at FROM evaluations e JOIN norms n ON n.id=e.norm_id
+        WHERE n.assessment_mode='reviewable' AND e.id=(SELECT newest.id FROM evaluations newest WHERE newest.scope_id=e.scope_id AND newest.norm_id=e.norm_id ORDER BY newest.created_at DESC,newest.id DESC LIMIT 1)
+          AND EXISTS(SELECT 1 FROM evaluation_items ei JOIN responses r ON r.evaluation_item_id=ei.id WHERE ei.evaluation_id=e.id);
+      INSERT INTO norm_review_items(review_id,source_item_id,reviewed,reviewed_by,reviewed_at)
+        SELECT nr.id,ei.source_item_id,1,r.updated_by,r.updated_at FROM norm_reviews nr JOIN evaluations e ON e.scope_id=nr.scope_id AND e.norm_id=nr.norm_id
+          JOIN evaluation_items ei ON ei.evaluation_id=e.id JOIN responses r ON r.evaluation_item_id=ei.id
+        WHERE e.id=(SELECT newest.id FROM evaluations newest WHERE newest.scope_id=nr.scope_id AND newest.norm_id=nr.norm_id ORDER BY newest.created_at DESC,newest.id DESC LIMIT 1);`);
+    db.prepare('INSERT INTO schema_migrations(version,applied_at) VALUES(2,?)').run(new Date().toISOString());applied.push(2);
   });
-  return {applied:[1]};
+  if(!one(db,'SELECT version FROM schema_migrations WHERE version=3'))transaction(db,()=>{
+    db.exec(`ALTER TABLE scopes ADD COLUMN client_name TEXT NOT NULL DEFAULT '';
+      ALTER TABLE scopes ADD COLUMN client_contact TEXT NOT NULL DEFAULT '';
+      ALTER TABLE scope_memberships ADD COLUMN can_manage INTEGER NOT NULL DEFAULT 0 CHECK(can_manage IN (0,1));
+      ALTER TABLE scope_memberships ADD COLUMN can_evaluate INTEGER NOT NULL DEFAULT 0 CHECK(can_evaluate IN (0,1));
+      UPDATE scope_memberships SET can_evaluate=1 WHERE user_id IN (SELECT id FROM users WHERE role='evaluator');
+      CREATE TABLE scope_member_iso_roles(user_id INTEGER NOT NULL,scope_id INTEGER NOT NULL,role_code TEXT NOT NULL CHECK(role_code IN ('GP','AN','DIS','PR','LT','PRB')),assigned_at TEXT NOT NULL,assigned_by INTEGER REFERENCES users(id),PRIMARY KEY(user_id,scope_id,role_code),FOREIGN KEY(user_id,scope_id) REFERENCES scope_memberships(user_id,scope_id) ON DELETE CASCADE);
+      CREATE INDEX scope_iso_roles_scope ON scope_member_iso_roles(scope_id,role_code,user_id);
+      CREATE INDEX memberships_permissions ON scope_memberships(scope_id,can_manage,can_evaluate);`);
+    db.prepare('INSERT INTO schema_migrations(version,applied_at) VALUES(3,?)').run(new Date().toISOString());applied.push(3);
+  });
+  if(!one(db,'SELECT version FROM schema_migrations WHERE version=4'))transaction(db,()=>{
+    db.exec(`UPDATE norms SET assessment_mode='evaluative' WHERE code IN ('5-1-1','5-1-3','5-1-4')
+      AND family_id IN (SELECT id FROM families WHERE code='ISO29110');`);
+    db.prepare('INSERT INTO schema_migrations(version,applied_at) VALUES(4,?)').run(new Date().toISOString());applied.push(4);
+  });
+  return {applied};
 }
