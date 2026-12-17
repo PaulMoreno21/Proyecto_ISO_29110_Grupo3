@@ -12,7 +12,7 @@ Sangolquí, diciembre de 2026
 
 ## Resumen
 
-Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne en un solo lugar las catorce partes de la familia y permite evaluar una organización o un proyecto contra ellas, ítem por ítem y con evidencias. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula el cumplimiento con la fórmula de la guía, muestra las brechas en un tablero, exporta reportes en PDF y CSV y conserva el historial: una evaluación cerrada ya no se puede modificar y cada corrección se guarda como una versión nueva, lo que permite comparar el antes y el después. Para comprobar que la herramienta sirve de verdad, evaluamos con ella nuestro propio proyecto: el cumplimiento del Perfil Básico pasó de 41,04 % a 67,16 % después de corregir los defectos que encontramos. El sistema cuenta con 40 pruebas automatizadas y 5 recorridos en el navegador, y se probó la instalación desde cero, el respaldo, Docker y un instalador para Windows que no requiere Node.js. Los porcentajes son una autoevaluación académica y no una certificación.
+Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne en un solo lugar las catorce partes de la familia y permite evaluar una organización o un proyecto contra ellas, ítem por ítem y con evidencias. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula el cumplimiento con la fórmula de la guía, muestra las brechas en un tablero, exporta reportes en PDF y CSV y conserva el historial: una evaluación cerrada ya no se puede modificar y cada corrección se guarda como una versión nueva, lo que permite comparar el antes y el después. Para comprobar que la herramienta sirve de verdad, evaluamos con ella nuestro propio proyecto: el cumplimiento del Perfil Básico pasó de 41,04 % a 67,16 % después de corregir los defectos que encontramos. El sistema cuenta con 44 pruebas automatizadas y 5 recorridos en el navegador, y se probó la instalación desde cero, el respaldo, Docker y un instalador para Windows que no requiere Node.js. Los porcentajes son una autoevaluación académica y no una certificación.
 
 Palabras clave: ISO/IEC 29110, entidades muy pequeñas, autoevaluación, SQLite, trazabilidad.
 
@@ -128,7 +128,7 @@ El respaldo se hace con el servicio detenido. Copia la base, las evidencias y lo
 
 ## Pruebas y resultados
 
-El informe docs/informe_pruebas.md detalla los comandos, el entorno y los resultados. Las 40 pruebas automatizadas cubren el cálculo y los estados, la administración, los permisos, la protección contra solicitudes falsificadas (CSRF), las sesiones, los conflictos de edición, el cierre y la corrección, las evidencias, los reportes, el respaldo, la paginación, el formato en español y la elección de un puerto libre en Windows. Cuando la revisión del código encontraba un defecto, primero escribíamos una prueba que lo reprodujera y solo después lo corregíamos, para asegurarnos de que no volviera a aparecer.
+El informe docs/informe_pruebas.md detalla los comandos, el entorno y los resultados. Las 44 pruebas automatizadas cubren el cálculo y los estados, la administración, los permisos, la protección contra solicitudes falsificadas (CSRF), las sesiones, los conflictos de edición, el cierre y la corrección, las evidencias, los reportes, el respaldo, la paginación, el formato en español y la elección de un puerto libre en Windows. Cuando la revisión del código encontraba un defecto, primero escribíamos una prueba que lo reprodujera y solo después lo corregíamos, para asegurarnos de que no volviera a aparecer.
 
 Los cinco recorridos en el navegador entran a la aplicación como lo haría un usuario: biblioteca, mapa, selección de ámbito, respuesta, evidencia, tablero, historial y administración, además de la navegación con teclado, la vista en un celular, el paso entre páginas de la lista, la justificación obligatoria de No aplica y el formulario de evidencia que aparece apenas se guarda la primera respuesta. Las capturas de este informe salen de esos recorridos.
 
@@ -180,7 +180,7 @@ Uno de los comentarios que recibimos fue que las métricas estaban definidas per
 | M1. Cumplimiento del Perfil Básico del proyecto | 100×(C+0,5P)/(T−NA), evaluaciones #3 y #4 | ≥ 80 % al cierre | 41,04 % | 67,16 % | No cumple; acciones abiertas |
 | M2. Respuestas No cumple | Conteo de NC en la lista de 67 tareas | ≤ 3 | 24 | 9 | Mejora; no cumple |
 | M3. Respuestas C sin evidencia | C sin archivo ni enlace (indicador del sistema) | 0 | 0 | 0 | Cumple |
-| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %); 40/40 tras la revisión del 15-dic-2026 | Cumple |
+| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %); 44/44 tras la revisión del 15-dic-2026 | Cumple |
 | M5. Recorridos de navegador aprobados | Aprobados / ejecutados, npm run test:e2e | 100 % | 0/2 | 2/2; 5/5 tras la revisión del 15-dic-2026 | Cumple |
 | M6. Instalación reproducible | Pasos del README completados: npm ci, db:migrate, seed:demo, start | 4/4 | 1/4 (con advertencia EBADENGINE) | 4/4 | Cumple |
 | M7. Exactitud del catálogo del Básico | Ítems duplicados / ítems del perfil | 0 % | 13/80 (16,25 %) | 0/67 (0 %) | Cumple |
@@ -209,7 +209,7 @@ Ejecución y control (GP.2 y GP.3). El reporte de avance compara lo planificado 
 
 Control de versiones. El código está en GitHub y cada integrante sube sus aportes con commits propios. La regla del plan es que un cambio se integra solo si pasan las pruebas (npm test y npm run test:e2e). El repositorio también funciona como respaldo del código, y la base de datos se respalda con npm run backup (evidencias/registro_respaldo.md).
 
-Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 20 registrados y todos están cerrados. Los últimos cinco salieron del instalador de Windows y de una revisión de usabilidad del 15 de diciembre.
+Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 24 registrados y todos están cerrados. Los últimos cinco salieron del instalador de Windows y de una revisión de usabilidad del 15 de diciembre.
 
 Cierre (GP.4). El proyecto se cierra con el acta de aceptación del cliente y el informe de pruebas.
 

@@ -14,7 +14,7 @@
 | Diseño | Arquitectura por capas y modelo de datos | Diseño de tres capas, diagrama de arquitectura y modelo entidad-relación | Completado |
 | Construcción M1–M5 | Biblioteca, fichas, acceso, listas y tablero | M1–M5 implementados; además M6 y M7 adelantados | Completado |
 | Contenido | 14 partes y listas de verificación | 14 partes; Básico con 67 tareas que integran los 13 mínimos; 5 ítems por cada otra parte | Completado |
-| Pruebas | Pruebas unitarias del cálculo | 40 pruebas automatizadas, 5 recorridos en navegador y 10 comprobaciones del instalador para Windows aprobados (15-dic-2026) | Completado |
+| Pruebas | Pruebas unitarias del cálculo | 44 pruebas automatizadas, 5 recorridos en navegador y 10 comprobaciones del instalador para Windows aprobados (15-dic-2026) | Completado |
 
 ## Problemas detectados y acciones correctivas
 

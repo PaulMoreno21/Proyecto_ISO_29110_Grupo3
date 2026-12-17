@@ -14,7 +14,7 @@
   const openSection=(focusItem&&sectionForItem(focusItem))||sectionForItem(firstActionable);
   const sectionStats=section=>{const items=pageItems.filter(item=>item.section_id===section.id),completed=items.filter(isSatisfied).length,answered=items.filter(item=>item.response?.value).length;return {items,completed,answered,total:items.length,percent:items.length?Math.round(completed/items.length*100):0};};
 %>
-<p class="muted compact-help">C = Cumple · P = Parcial · NC = No cumple · NA = No aplica. En el Perfil Básico, cada tarea habilita la siguiente según la secuencia. GP.2 y GP.3 son seguimiento continuo y no bloquean el flujo de IS.</p>
+<p class="muted compact-help">C = Cumple · P = Parcial · NC = No cumple · NA = No aplica. En el Perfil Básico, la ruta de trabajo muestra el orden sugerido de las tareas y avisa si conviene completar antes otra; puedes responder cualquier tarea. GP.2 y GP.3 son seguimiento continuo durante IS.</p>
 <div class="workflow-layout" id="checklist">
   <aside class="workflow-overview" aria-label="Navegación de fases">
     <div class="workflow-overview-heading"><span>RUTA DE TRABAJO</span><strong data-current-phase-label><%= focusItem?.code||firstActionable?.code||'Revisión final' %></strong></div>

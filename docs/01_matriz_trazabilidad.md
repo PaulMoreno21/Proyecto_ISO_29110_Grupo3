@@ -38,7 +38,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | Listas M4 | 20 % | RF-05–08; 132 ítems, cuatro valores de respuesta y evidencias por ítem |
 | Tablero M5 | 15 % | RF-09–12; fórmula de la guía, estados automáticos, gráficos y brechas |
 | Reportes/admin M6–M7 | 10 % | RF-13–15; PDF/CSV, CRUD de contenido y usuarios por rol |
-| Calidad técnica | 10 % | Tres capas, 40 pruebas automatizadas, 5 recorridos E2E, README e instalador para Windows |
+| Calidad técnica | 10 % | Tres capas, 44 pruebas automatizadas, 5 recorridos E2E, README e instalador para Windows |
 | Evidencias ISO/IEC 29110 | 10 % | Carpeta evidencias/ e informe de pruebas |
 | Presentación | 5 % | Presentación PPTX/PDF y guion de 10 minutos |
 

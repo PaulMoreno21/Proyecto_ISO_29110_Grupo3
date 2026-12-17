@@ -47,11 +47,11 @@ export function sequenceState(items,normCode){
   return states;
 }
 
-export function effectiveEvaluationItems(items,normCode){const states=sequenceState(items,normCode);return items.map(item=>states[item.code]?.unlocked?item:{...item,response:null});}
-export function evaluationResult(items,normCode){return fromItems(effectiveEvaluationItems(items,normCode));}
+// El orden de pasos es una guía: avisa qué conviene completar antes, pero no bloquea ni descuenta respuestas.
+// El porcentaje sigue la fórmula de la guía de la asignatura sobre todas las respuestas registradas.
+export function effectiveEvaluationItems(items){return items;}
+export function evaluationResult(items){return fromItems(items);}
 
 export function assertStepUnlocked(e,itemId){
   const item=e.items.find(candidate=>candidate.id===itemId);if(!item)throw fail(404,'NOT_FOUND','Ítem ajeno a la evaluación.');
-  const state=sequenceState(e.items,e.norm_snapshot?.code)[item.code];
-  if(state&&!state.unlocked)throw fail(409,'STEP_LOCKED','Completa primero el paso anterior para habilitar esta tarea.',{prerequisites:state.prerequisiteCodes});
 }

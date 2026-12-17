@@ -28,3 +28,10 @@ El ZIP actual contiene las listas compactas de 15 ítems, la selección de ámbi
 ## Reconstrucción tras la revisión de usabilidad (15-dic-2026)
 
 El paquete se volvió a construir con npm run installer:windows para incluir las correcciones de usabilidad (fechas, ciclo y porcentajes en español, comparación que resalta los cambios, biblioteca con 6 documentos por página, menú lateral fijo y aviso de No aplica) y la corrección de la propia prueba (DEF-18). La descarga de Node.js 24.15.0 se verificó contra el SHA-256 publicado en SHASUMS256.txt. npm run test:installer:windows aprobó otra vez las diez comprobaciones. Se compararon las fuentes empaquetadas con las del repositorio (86 archivos idénticos) y se comprobó que el ZIP no incluye .env ni bases de datos. El nuevo SHA-256 del ZIP es d0733f3f9e124b7e3f3edc7fb4ec2008778bc5e6ceca91475f70df22f33d34a4 (también en prueba_instalador_windows.json y en el archivo .sha256). Sigue pendiente la instalación en otro equipo Windows.
+
+## Reconstrucción del 17-dic-2026
+
+Tras integrar el PR #1, el paquete anterior fallaba en un equipo nuevo con «Falló seed.mjs» (DEF-21). Con las correcciones de DEF-21 a DEF-24 se reconstruyó el paquete y npm run test:installer:windows aprobó las 10 comprobaciones, incluida la instalación desde cero.
+
+- SHA-256: 92d333bbf4d79f0f940b68455fdb542dc86bd076f125b9b1f7396656d72d97e3
+- Tamaño: 38828846 bytes

@@ -4,15 +4,15 @@ function updateSequence(sequence){
   if(!sequence)return;
   for(const card of document.querySelectorAll('[data-sequence-code]')){
     const state=sequence[card.dataset.sequenceCode];if(!state)continue;
-    const unlocked=Boolean(state.unlocked),editable=card.dataset.canEdit==='true'&&unlocked;
+    const unlocked=Boolean(state.unlocked),editable=card.dataset.canEdit==='true';
     card.dataset.unlocked=String(unlocked);card.classList.toggle('step-locked',!unlocked);card.classList.toggle('step-unlocked',unlocked);
     const choice=card.querySelector('[name=value]:checked')?.value;
     card.querySelector('fieldset').disabled=!editable;
-    const badge=card.querySelector('[data-step-badge]');badge.className='step-summary-status '+(!unlocked?'is-locked':choice==='C'?'is-complete':choice==='NA'?'is-not-applicable':choice==='P'?'is-partial':choice==='NC'?'is-noncompliant':'is-pending');badge.textContent=!unlocked?'Bloqueado':choice==='C'?'✓ Cumplido':choice==='NA'?'No aplica':choice==='P'?'Parcial':choice==='NC'?'No cumple':'Pendiente';
+    const badge=card.querySelector('[data-step-badge]');badge.className='step-summary-status '+(choice==='C'?'is-complete':choice==='NA'?'is-not-applicable':choice==='P'?'is-partial':choice==='NC'?'is-noncompliant':'is-pending');badge.textContent=choice==='C'?'✓ Cumplido':choice==='NA'?'No aplica':choice==='P'?'Parcial':choice==='NC'?'No cumple':'Pendiente';
     const statement=card.querySelector('.step-summary-copy')?.textContent||'';
-    card.classList.toggle('step-complete',unlocked&&(choice==='C'||choice==='NA'&&/según aplicabilidad/i.test(statement)));
-    const details=card.querySelector('.step-details');if(unlocked&&choice==='C')details.open=false;else if(choice)details.open=true;
-    const note=card.querySelector('[data-step-lock]');if(!unlocked){const codes=(state.prerequisiteCodes||[]).join(', ');note.hidden=false;note.textContent=`Para habilitarlo, completa primero: ${codes}.`;}else{note.hidden=true;note.textContent='';}
+    card.classList.toggle('step-complete',(choice==='C'||choice==='NA'&&/según aplicabilidad/i.test(statement)));
+    const details=card.querySelector('.step-details');if(choice==='C')details.open=false;else if(choice)details.open=true;
+    const note=card.querySelector('[data-step-lock]');if(!unlocked){const codes=(state.prerequisiteCodes||[]).join(', ');note.hidden=false;note.textContent=`Orden sugerido: conviene completar antes ${codes}.`;}else{note.hidden=true;note.textContent='';}
     for(const control of card.querySelectorAll('[data-step-evidence-form] input,[data-step-evidence-form] button,[data-step-evidence-control]'))control.disabled=!editable;
   }
   refreshWorkflow();

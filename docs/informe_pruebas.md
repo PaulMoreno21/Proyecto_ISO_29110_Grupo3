@@ -10,7 +10,7 @@ Este informe recoge las pruebas que hicimos para comprobar que ISO-Guía 29110 c
 
 Las pruebas se ejecutaron en dos entornos. El primero fue el equipo donde se desarrolló, con Windows, Node.js 24.15.0, npm 11.12.1 y el navegador Brave. El segundo, el 13-dic-2026, fue un clon limpio del repositorio en un equipo del grupo: Windows 11, Intel Core i7-11390H, Node.js 22.16.0 y Microsoft Edge 159 sin interfaz gráfica. Las pruebas trabajan en carpetas temporales, así que nunca modifican la base de datos real de la aplicación.
 
-Resultado actual (15-dic-2026): 40 de 40 pruebas aprobadas, ninguna fallida ni omitida, los 5 recorridos aprobados y las 10 comprobaciones del instalador para Windows aprobadas. No siempre fue así: la primera vez, los recorridos fallaron porque el navegador enviaba los formularios con origen «null» por la política de referente. Cambiamos la cabecera a strict-origin-when-cross-origin y volvimos a ejecutarlos.
+Resultado actual (15-dic-2026): 40 de 44 pruebas aprobadas, ninguna fallida ni omitida, los 5 recorridos aprobados y las 10 comprobaciones del instalador para Windows aprobadas. No siempre fue así: la primera vez, los recorridos fallaron porque el navegador enviaba los formularios con origen «null» por la política de referente. Cambiamos la cabecera a strict-origin-when-cross-origin y volvimos a ejecutarlos.
 
 ## Casos probados y resultados
 
@@ -43,7 +43,7 @@ Que las pruebas pasen no significa que no haya errores: puede que simplemente no
 
 ## Defectos detectados al repetir las pruebas desde un clon
 
-Hasta aquí, todas las pruebas se habían ejecutado en la copia local donde se desarrolló el proyecto. Cuando las repetimos desde un clon limpio del repositorio, como lo haría el docente, aparecieron defectos que en la copia local no se veían; el más grave impedía ejecutar las pruebas. Cada defecto se reprodujo, se corrigió y se verificó con el mismo comando que lo había revelado. El registro completo de los 20 defectos del proyecto, con severidad, causa raíz y estado, está en evidencias/registro_defectos.md: los 20 están cerrados.
+Hasta aquí, todas las pruebas se habían ejecutado en la copia local donde se desarrolló el proyecto. Cuando las repetimos desde un clon limpio del repositorio, como lo haría el docente, aparecieron defectos que en la copia local no se veían; el más grave impedía ejecutar las pruebas. Cada defecto se reprodujo, se corrigió y se verificó con el mismo comando que lo había revelado. El registro completo de los 24 defectos del proyecto, con severidad, causa raíz y estado, está en evidencias/registro_defectos.md: los 20 están cerrados.
 
 | N.º | Antes (comando y resultado) | Corrección | Después |
 | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ En la vista de celular no apareció desplazamiento horizontal y la respuesta seg
 
 ## Cobertura de código
 
-La cobertura indica qué parte del código se ejecuta durante las pruebas. Comando: node --test --experimental-test-coverage tests/*.test.mjs (40 pruebas, 24,3 s, medición del 15-dic-2026). Cobertura total: 98,26 % de líneas, 77,20 % de ramas y 87,75 % de funciones; antes de la paginación y del instalador era de 76,27 % de ramas. Como el código usa líneas largas, la cobertura por líneas sobrestima lo probado y la meta se fija sobre ramas (80 %). Cobertura de ramas por módulo: cálculo (src/services/compliance.mjs) 100 %, evaluaciones 88,46 %, reportes 83,93 %, evidencias 66,15 %, paginación 89,29 %, tablero (src/services/dashboard.mjs) 33,33 % y configuración 40 %. El detalle está en docs/mediciones/cobertura_pruebas.txt.
+La cobertura indica qué parte del código se ejecuta durante las pruebas. Comando: node --test --experimental-test-coverage tests/*.test.mjs (44 pruebas, 24,3 s, medición del 15-dic-2026). Cobertura total: 98,26 % de líneas, 77,20 % de ramas y 87,75 % de funciones; antes de la paginación y del instalador era de 76,27 % de ramas. Como el código usa líneas largas, la cobertura por líneas sobrestima lo probado y la meta se fija sobre ramas (80 %). Cobertura de ramas por módulo: cálculo (src/services/compliance.mjs) 100 %, evaluaciones 88,46 %, reportes 83,93 %, evidencias 66,15 %, paginación 89,29 %, tablero (src/services/dashboard.mjs) 33,33 % y configuración 40 %. El detalle está en docs/mediciones/cobertura_pruebas.txt.
 
 ## Ejemplo y capturas
 

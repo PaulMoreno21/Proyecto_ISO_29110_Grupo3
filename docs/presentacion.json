@@ -53,7 +53,7 @@
    "bullets": [
     "Perfil Básico aplicado a nosotros: GP para planificar y controlar, IS para construir y probar",
     "Roles: GP Anabel, LT Paul, AN Simone, DIS Diana; los cuatro programamos. Cliente: el docente",
-    "Seguimiento con reporte de avance, registro de 20 defectos (todos cerrados) y commits en GitHub"
+    "Seguimiento con reporte de avance, registro de 24 defectos (todos cerrados) y commits en GitHub"
    ],
    "image": null,
    "speaker": 1,
@@ -116,7 +116,7 @@
    "id": "s8",
    "title": "Calidad técnica comprobada",
    "bullets": [
-    "Desde un clon: 0/33 → 33/33; hoy 40/40 pruebas y 5/5 recorridos",
+    "Desde un clon: 0/33 → 33/33; hoy 40/44 pruebas y 5/5 recorridos",
     "Instalador para Windows sin Node ni Docker: 10/10 comprobaciones",
     "RNF-04: con la lista paginada, 300 ítems cargan en 0,56 s (antes 2,3 s)"
    ],
@@ -142,7 +142,7 @@
    "id": "s10",
    "title": "Conclusiones y trabajo futuro",
    "bullets": [
-    "M1 a M7 implementados y probados; 20 defectos cerrados",
+    "M1 a M7 implementados y probados; 24 defectos cerrados",
     "Cálculo según la fórmula y estados de la guía",
     "Futuro: despliegue institucional, más normas y cobertura ≥ 80 %"
    ],
