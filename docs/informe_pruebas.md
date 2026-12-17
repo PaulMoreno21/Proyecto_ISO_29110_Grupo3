@@ -37,6 +37,19 @@ Resultado actual (15-dic-2026): 40 de 44 pruebas aprobadas, ninguna fallida ni o
 | Arranque en Windows | Puerto ocupado devuelve EADDRINUSE, libera el bloqueo y permite reintentar; elección automática de otro puerto | Aprobado en tests/server-startup.test.mjs y tests/local-endpoint.test.mjs |
 | Accesibilidad técnica | Enlace de salto por Tab, radios consultor deshabilitados y viewport móvil | Aprobado en el recorrido automatizado |
 
+## Evidencia de la implementación actual
+
+La tabla siguiente identifica evidencia inspeccionable en el código de la rama, pero no la presenta como resultado de una prueba ejecutada. La nueva lógica de revisión y secuencia aún debe pasar pruebas de regresión específicas.
+
+| Comportamiento que se debe comprobar | Evidencia actual en el repositorio | Estado de validación |
+| --- | --- | --- |
+| La ficha muestra acciones distintas según el modo | `src/http/routes/catalog.mjs`; `src/views/norm.ejs` | Implementación inspeccionada; falta recorrido E2E actualizado |
+| Las listas informativas guardan revisado/pendiente, usuario y fecha | `src/services/norm-reviews.mjs`; migración 4; `src/views/review.ejs` | Implementación inspeccionada; falta prueba de servicio/UI |
+| Las guías evaluables conservan C/P/NC/NA y la comparación excluye revisables | `src/services/evaluations.mjs`; `src/http/routes/scopes.mjs` | Implementación inspeccionada; falta prueba de separación de modos |
+| El tablero informa porcentajes evaluables y revisables por separado | `src/services/dashboard.mjs`; `src/views/dashboard.ejs` | Implementación inspeccionada; falta prueba que verifique la independencia de métricas |
+| La secuencia de tareas del Perfil Básico aplica prerrequisitos GP/IS | `src/services/evaluation-sequence.mjs`; `src/http/routes/evaluations.mjs` | Implementación inspeccionada; falta suite específica de secuencia |
+| Esquema visual que resume ambos modos | `docs/diagramas/modos_evaluacion.mmd` y `docs/diagramas/modos_evaluacion.png` | Diagrama regenerado desde la fuente Mermaid; no es captura de interfaz |
+
 ## Revisión de código y defectos corregidos
 
 Que las pruebas pasen no significa que no haya errores: puede que simplemente no se esté probando el caso que falla. Por eso revisamos el código fuente (src, tests y scripts) buscando situaciones que las pruebas no cubrían, y encontramos cuatro: un guardado tardío que recreaba una sesión ya cerrada; permisos leídos antes de una espera y no revalidados; el traslado de un apartado que dejaba ítems hijos en una norma incompatible; y un tablero que mezclaba familias de normas. Para cada uno se escribió primero una prueba que reproducía el fallo y luego se corrigió el código: registro de sesiones revocadas, consulta de identidad vigente al confirmar, rechazo del traslado y filtrado por familia antes del cálculo. La suite pasó de 29 a 33 casos, todos aprobados.
@@ -96,7 +109,7 @@ La cobertura indica qué parte del código se ejecuta durante las pruebas. Coman
 
 El reporte de ejemplo (entregables/evaluacion_ejemplo.pdf y .csv) se generó iniciando sesión con la cuenta docente y usando las rutas POST /evaluations/:id/reports y GET /reports/:id/download. Cada emisión registra responsable, fecha, revisión y huella SHA-256 del contenido.
 
-Las ocho capturas de docs/capturas se obtuvieron con el navegador sobre el sistema en ejecución; su manifest.json registra ruta y fecha de cada captura.
+Las ocho capturas de `docs/capturas/` se tomaron entre el 13 y el 15-dic-2026, antes de separar los modos revisable y evaluable. El `manifest.json` registra la ruta y fecha; por ello sirven como evidencia histórica de los recorridos de esa versión, no como prueba visual de la interfaz actual. No se tomaron capturas nuevas para este informe, ya que la aplicación no se inició. El diagrama `modos_evaluacion.png` es la única figura nueva relacionada con esta implementación y representa el diseño funcional, no una pantalla del sistema.
 
 ## Rendimiento y dependencias
 

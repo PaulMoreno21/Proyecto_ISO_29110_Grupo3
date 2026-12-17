@@ -2,41 +2,57 @@
   {
     "file": "docs/capturas/login.png",
     "url": "http://localhost:3123/login",
-    "at": "2026-12-14T01:58:14.916Z"
+    "at": "2026-12-14T01:58:14.916Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/biblioteca.png",
     "url": "http://localhost:3123/library",
-    "at": "2026-12-14T01:58:16.065Z"
+    "at": "2026-12-14T01:58:16.065Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/mapa.png",
     "url": "http://localhost:3123/map",
-    "at": "2026-12-14T01:58:16.305Z"
+    "at": "2026-12-14T01:58:16.305Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/ficha.png",
     "url": "http://localhost:3123/norms/8",
-    "at": "2026-12-14T01:58:16.751Z"
+    "at": "2026-12-14T01:58:16.751Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/evaluacion.png",
     "url": "http://localhost:3123/evaluations/1",
-    "at": "2026-12-14T01:58:17.160Z"
+    "at": "2026-12-14T01:58:17.160Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/tablero.png",
     "url": "http://localhost:3123/scopes/1/dashboard",
-    "at": "2026-12-14T01:58:17.522Z"
+    "at": "2026-12-14T01:58:17.522Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/historial.png",
     "url": "http://localhost:3123/scopes/1/history",
-    "at": "2026-12-14T01:58:17.728Z"
+    "at": "2026-12-14T01:58:17.728Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   },
   {
     "file": "docs/capturas/administracion.png",
     "url": "http://localhost:3123/admin",
-    "at": "2026-12-14T01:58:17.862Z"
+    "at": "2026-12-14T01:58:17.862Z",
+    "status": "historical",
+    "note": "Captured before the evaluable/reviewable split and Basic GP/IS sequence; not current-interface evidence."
   }
 ]

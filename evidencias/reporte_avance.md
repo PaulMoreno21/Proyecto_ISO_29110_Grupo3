@@ -17,6 +17,7 @@
 | Contenido | 14 partes; Perfil Básico con 67 tareas GP/IS y 13 mínimos integrados; Entrada, Intermedio y Avanzado con 5 ítems académicos cada uno; 10 partes informativas con 5 puntos de revisión cada una | Implementado; las listas de los perfiles distintos al Básico no se presentan como exhaustivas |
 | Instalador | ZIP Windows reconstruido para el código vigente; huella SHA-256 actualizada | Generado y revisado en la rama |
 | Pruebas | Último resultado documentado: 40/40 pruebas, 5/5 recorridos y 10/10 comprobaciones del instalador el 15-dic-2026 | Histórico; falta repetir pruebas sobre la rama actual |
+| Evidencia de la implementación vigente | Tabla de trazabilidad en los informes, esquema de modos separado y manifiesto que identifica las capturas históricas | Incorporada; las capturas nuevas de interfaz siguen pendientes |
 | Documentación de cierre | Informe técnico, matriz, manuales, informe de pruebas, evidencia de cambio y presentación alineados con la implementación | Actualizados y regenerados el 17-dic-2026 |
 
 ## Cambios incorporados en el incremento
@@ -24,6 +25,7 @@
 1. Se distingue entre normas evaluables (las cuatro guías de perfil) y partes informativas revisables (las diez restantes). Las revisiones registran estado, responsable y fecha, y se excluyen del puntaje y de la comparación de evaluaciones.
 2. En el Perfil Básico, las tareas GP e IS siguen prerrequisitos: GP.1 habilita IS.1; GP.2 y GP.3 acompañan el desarrollo sin bloquear el avance de IS; GP.4 depende del cierre de IS.6.
 3. Se añadieron mejoras de usabilidad, paginación contextual y control de inicio exclusivo, y se reconstruyó el paquete de Windows.
+4. Se incorporó evidencia trazable desde los servicios, las rutas, las vistas y la migración de base de datos. El esquema de modos está actualizado, pero se identifica expresamente como diagrama y no como captura de pantalla.
 
 ## Pendientes antes del cierre aceptado
 

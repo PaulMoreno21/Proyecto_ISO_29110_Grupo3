@@ -12,7 +12,7 @@ Sangolquí, diciembre de 2026
 
 ## Resumen
 
-Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne en un solo lugar las catorce partes de la familia y permite evaluar una organización o un proyecto contra ellas, ítem por ítem y con evidencias. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula el cumplimiento con la fórmula de la guía, muestra las brechas en un tablero, exporta reportes en PDF y CSV y conserva el historial: una evaluación cerrada ya no se puede modificar y cada corrección se guarda como una versión nueva, lo que permite comparar el antes y el después. Para comprobar que la herramienta sirve de verdad, evaluamos con ella nuestro propio proyecto: el cumplimiento del Perfil Básico pasó de 41,04 % a 67,16 % después de corregir los defectos que encontramos. El sistema cuenta con 44 pruebas automatizadas y 5 recorridos en el navegador, y se probó la instalación desde cero, el respaldo, Docker y un instalador para Windows que no requiere Node.js. Los porcentajes son una autoevaluación académica y no una certificación.
+Las normas de la familia ISO/IEC 29110 están pensadas para equipos pequeños, como el nuestro, pero leerlas no basta para saber si un proyecto las está aplicando. Por eso construimos ISO-Guía 29110, una aplicación web que reúne las catorce partes de la familia y distingue las cuatro guías de perfil evaluables de las diez partes informativas revisables. Una revisión registra quién consultó cada punto y cuándo, sin alterar puntajes. Las evaluaciones de las guías de perfil permiten respuestas y evidencias; el Perfil Básico organiza sus 67 tareas GP/IS en una secuencia. La aplicación usa Node.js, Express, plantillas EJS y SQLite, de modo que se instala sin un servidor de base de datos aparte. Calcula cumplimiento, muestra brechas, exporta PDF/CSV y conserva versiones cerradas e inmutables. Al evaluar nuestro propio proyecto, el Perfil Básico pasó de 41,04 % a 67,16 %. Los últimos resultados de prueba documentados son 40 pruebas automatizadas, 5 recorridos en el navegador y 10 comprobaciones del instalador, todos medidos el 15-dic-2026; los cambios posteriores de modos y secuencias todavía requieren una corrida nueva para actualizar ese resultado. Los porcentajes son una autoevaluación académica, no una certificación.
 
 Palabras clave: ISO/IEC 29110, entidades muy pequeñas, autoevaluación, SQLite, trazabilidad.
 
@@ -39,7 +39,7 @@ Objetivos específicos:
 
 ## Alcance y decisiones que tomamos
 
-Implementamos los siete módulos que pide la guía: M1 Biblioteca, M2 Fichas, M3 Acceso oficial, M4 Listas y evidencias, M5 Tablero, M6 Reportes y M7 Administración. Los perfiles de software Entrada, Básico, Intermedio y Avanzado se cargan como contenido que el administrador puede editar. El Perfil Básico es el único que la guía exige tratar completo, así que tiene sus 67 tareas; las demás partes tienen al menos cinco ítems de apoyo cada una.
+Implementamos los siete módulos que pide la guía: M1 Biblioteca, M2 Fichas, M3 Acceso oficial, M4 Listas y evidencias, M5 Tablero, M6 Reportes y M7 Administración. Las cuatro guías de perfil (Entrada, Básico, Intermedio y Avanzado) son evaluables. El Perfil Básico contiene sus 67 tareas GP/IS completas; las guías de los otros tres perfiles tienen cinco ítems propios cada una en esta versión académica, por lo que no se presentan como transcripción exhaustiva de las guías oficiales. Las otras diez partes informativas tienen cinco puntos de revisión cada una. Su marca binaria deja constancia de lectura, pero no es evaluación de conformidad ni aporta al puntaje.
 
 Una decisión importante fue tratar organizaciones y proyectos como ámbitos independientes. Comparten el mismo catálogo de normas, pero cada uno tiene sus propias evaluaciones, y no se suman entre sí. Así evitamos que el resultado de un proyecto se mezcle con el de otro. Cada usuario tiene un rol: el administrador ve todo, el evaluador modifica solo los ámbitos que le asignaron y el consultor únicamente consulta y exporta.
 
@@ -49,11 +49,13 @@ Seguimos el cronograma de tres semanas de la Tabla 8 de la guía: planificación
 
 Partimos de la guía y la convertimos en una matriz de trazabilidad (docs/01_matriz_trazabilidad.md). Allí relacionamos cada requisito funcional (RF-01 a RF-15) y no funcional (RNF-01 a RNF-07), y los ocho criterios de la rúbrica, con el archivo que lo implementa, la prueba que lo comprueba y el documento que lo explica. Nos sirvió como lista de control: antes de dar un módulo por terminado revisábamos que su fila estuviera completa.
 
-A grandes rasgos, RF-01 a RF-04 corresponden a la biblioteca, el buscador, el mapa, las fichas y las fuentes; RF-05 a RF-08, a los ámbitos, las listas, las cuatro respuestas posibles y las evidencias; RF-09 a RF-12, al cálculo, el desglose por procesos, el tablero y las brechas; y RF-13 a RF-15, a los reportes, el historial y la administración.
+A grandes rasgos, RF-01 a RF-04 corresponden a la biblioteca, el buscador, el mapa, las fichas y las fuentes; RF-05 a RF-08, a los ámbitos, las listas evaluables y revisables, las cuatro respuestas posibles para evaluación y las evidencias; RF-09 a RF-12, al cálculo, el desglose por procesos, el tablero y las brechas; y RF-13 a RF-15, a los reportes, el historial y la administración.
+
+**Vigencia de las capturas.** Las capturas incluidas en las Figuras 3–5 y 7 se tomaron antes de separar formalmente las listas revisables y evaluables. Se conservan como evidencia visual de los flujos previos de biblioteca, evaluación, tablero y comparación; no demuestran la interfaz ni el estado de revisión de la rama actual. La evidencia de los nuevos modos se describe en este informe y en la Figura 8; las capturas actualizadas quedan pendientes de tomar en una ejecución de la aplicación.
 
 Un detalle que corregimos durante el proyecto: la guía presenta trece ítems mínimos del Perfil Básico (Tabla 7) que coinciden con tareas que ya estaban en la lista. Al principio los cargamos aparte y el perfil terminó con 80 ítems, lo que contaba dos veces la misma práctica. Los integramos en su tarea equivalente (por ejemplo, «revisar el enunciado del trabajo» corresponde a GP.1.1) y la lista quedó con las 67 tareas reales.
 
-Para el requisito de usabilidad RNF-01, desde la ficha de una norma basta un clic para abrir la evaluación y otro para marcar la respuesta, que se guarda de inmediato. La lista de verificación muestra 15 tareas por página con las respuestas C, P, NC y NA siempre visibles, y el enunciado completo, la observación y las evidencias se despliegan solo cuando se necesitan. Al seleccionar un ámbito, el usuario permanece en la misma pantalla. Las fechas se muestran como 15/12/2026 10:01, los porcentajes con coma decimal y el ciclo como Borrador o Cerrada.
+Para el requisito de usabilidad RNF-01, desde la ficha de una guía evaluable se puede abrir la evaluación y marcar una respuesta, que se guarda de inmediato. La lista muestra 15 ítems por página y despliega el detalle, la observación y las evidencias solo cuando se necesitan. El Perfil Básico habilita las tareas en secuencia: GP.1 precede a IS.1; GP.2 y GP.3 continúan en paralelo al trabajo IS sin bloquearlo; GP.4 depende de IS.6. Al seleccionar un ámbito, el usuario permanece en la misma pantalla. Las fechas se muestran como 15/12/2026 10:01, los porcentajes con coma decimal y el ciclo como Borrador o Cerrada. Para documentos revisables, una lista independiente registra las marcas de revisión y su progreso.
 
 ## Justificación tecnológica
 
@@ -61,7 +63,7 @@ Elegimos Node.js porque nos permite usar JavaScript tanto en el servidor como en
 
 Para la base de datos elegimos SQLite en lugar de un servidor como PostgreSQL o MySQL: una entidad muy pequeña tiene pocos usuarios a la vez y le conviene una instalación sencilla. La base es un solo archivo que, junto con las evidencias, se guarda en una carpeta persistente. Además, la aplicación impide que el servidor y las tareas de mantenimiento (como un respaldo) trabajen al mismo tiempo sobre los mismos datos.
 
-Para los documentos usamos PDFKit (reportes y documentos del curso) y PptxGenJS (diapositivas editables). JSZip empaqueta las evidencias y Playwright recorre la aplicación en el navegador y toma las capturas que aparecen en este informe. Las versiones exactas quedan fijadas en package-lock.json, de modo que cualquier integrante instala lo mismo con npm ci.
+Para los documentos usamos PDFKit (reportes y documentos del curso) y PptxGenJS (diapositivas editables). JSZip empaqueta las evidencias y Playwright se ha usado para recorrer la aplicación y tomar capturas históricas. Las capturas de la rama actual están pendientes; la Figura 8 es un esquema funcional nuevo, no una captura. Las versiones exactas quedan fijadas en package-lock.json, de modo que cualquier integrante instala lo mismo con npm ci.
 
 ## Arquitectura
 
@@ -73,7 +75,7 @@ La aplicación se construye como una función que recibe la base de datos y la c
 
 ## Modelo de datos
 
-El catálogo está formado por familias, perfiles, normas, la relación entre normas y perfiles, enlaces, apartados e ítems. Usuarios, ámbitos y asignaciones (membresías) representan quién puede hacer qué. Cuando se crea una evaluación, el sistema copia los apartados y los ítems de ese momento, y las respuestas se guardan sobre esa copia. Así, si después alguien cambia el texto de un ítem en el catálogo, las evaluaciones anteriores siguen mostrando lo que realmente se evaluó. Las evidencias pueden ser un archivo (con su huella SHA-256) o un enlace, y cada reporte emitido guarda su contenido, quién lo emitió y su huella.
+El catálogo está formado por familias, perfiles, normas, relación entre normas y perfiles, enlaces, apartados e ítems. Cada norma declara el modo `evaluative` o `reviewable`. Usuarios, ámbitos y membresías representan permisos generales y roles ISO asignados al equipo del ámbito. Al crear una evaluación, el sistema copia los apartados e ítems vigentes; las respuestas apuntan a esa copia para preservar el contexto. Las revisiones documentales guardan marcas por ámbito y por ítem de catálogo, junto con el usuario y la fecha. Las evidencias pueden ser archivo (con huella SHA-256) o enlace. Cada reporte emitido conserva en SQLite su contenido, emisor y huella.
 
 ![Figura 2. Modelo de datos implementado. Las copias por evaluación preservan el contexto histórico.](diagramas/modelo_datos.png)
 
@@ -91,7 +93,9 @@ Desde Administración se crean y editan familias, perfiles, normas, apartados, �
 
 Cada ítem de las listas indica qué documento lo respalda y qué rol lo realiza. Por ejemplo, GP.1.9 pide un «Registro de riesgos: descripción, probabilidad, impacto, respuesta y responsable», a cargo del Gestor del proyecto (GP) y del Líder técnico (LT); e IS.3.7 pide un «Registro de trazabilidad: requisitos → elementos de diseño → casos de prueba», a cargo del Diseñador (DIS). En el Perfil Básico usamos los roles de la guía (GP, LT, AN, DIS, PR, CL y ET); en las demás partes, los roles propios de cada contexto, como evaluador o dirección de la entidad.
 
-Cada respuesta guarda el valor, el responsable, la fecha, una observación y la acción de mejora, y «No aplica» exige una justificación. Si dos personas editan la misma evaluación a la vez, la segunda recibe un aviso de conflicto en lugar de borrar sin darse cuenta el trabajo de la primera.
+Cada respuesta evaluable guarda el valor, responsable, fecha, observación y acción de mejora; NA exige una justificación. En el Perfil Básico, el ítem desbloqueado más próximo aparece como paso actual, las tareas cumplidas se pueden colapsar y las posteriores permanecen bloqueadas hasta que la anterior cumpla el criterio de secuencia. La ruta respeta la relación entre GP e IS descrita arriba. Si dos personas editan la misma evaluación a la vez, la segunda recibe un aviso de conflicto en lugar de borrar el trabajo de la primera.
+
+Las diez partes informativas son revisables. Cada lista conserva el estado revisado/pendiente por ítem, además del usuario y la hora de la marca. No tiene respuestas C/P/NC/NA, evidencias ni porcentaje de cumplimiento propio; su porcentaje de revisión se muestra separado en el tablero y no entra en resultados, brechas, exportaciones ni comparaciones de evaluaciones. La comparación se limita a evaluaciones de normas evaluables.
 
 ![Figura 4. Lista de verificación de una evaluación del Perfil Básico.](capturas/evaluacion.png)
 
@@ -128,9 +132,9 @@ El respaldo se hace con el servicio detenido. Copia la base, las evidencias y lo
 
 ## Pruebas y resultados
 
-El informe docs/informe_pruebas.md detalla los comandos, el entorno y los resultados. Las 44 pruebas automatizadas cubren el cálculo y los estados, la administración, los permisos, la protección contra solicitudes falsificadas (CSRF), las sesiones, los conflictos de edición, el cierre y la corrección, las evidencias, los reportes, el respaldo, la paginación, el formato en español y la elección de un puerto libre en Windows. Cuando la revisión del código encontraba un defecto, primero escribíamos una prueba que lo reprodujera y solo después lo corregíamos, para asegurarnos de que no volviera a aparecer.
+El informe docs/informe_pruebas.md detalla comandos, entornos y resultados fechados. La última corrida cuantitativa documentada (15-dic-2026) registró 40 pruebas automatizadas, 5 recorridos de navegador y 10 comprobaciones del instalador, aprobados. La rama posterior agrega cobertura de arranque, secuencia, modo de revisión y navegación contextual; todavía no se ha registrado una corrida posterior, así que esos resultados históricos no se presentan como verificación de la versión actual.
 
-Los cinco recorridos en el navegador entran a la aplicación como lo haría un usuario: biblioteca, mapa, selección de ámbito, respuesta, evidencia, tablero, historial y administración, además de la navegación con teclado, la vista en un celular, el paso entre páginas de la lista, la justificación obligatoria de No aplica y el formulario de evidencia que aparece apenas se guarda la primera respuesta. Las capturas de este informe salen de esos recorridos.
+Los cinco recorridos en el navegador, medidos el 15-dic-2026, entraron a la aplicación como lo haría un usuario: biblioteca, mapa, selección de ámbito, respuesta, evidencia, tablero, historial y administración, además de la navegación con teclado, la vista en un celular, el paso entre páginas, la justificación obligatoria de No aplica y el formulario de evidencia. Las Figuras 3–5 y 7 proceden de esos recorridos de la versión anterior; no cubren los modos revisable/evaluable ni la secuencia GP/IS añadidos después.
 
 El 13 de diciembre de 2026 repetimos la instalación completa desde un clon vacío del repositorio. Con el comando npm run setup, la instalación quedó en tres pasos. También probamos un respaldo real con su restauración y ejecutamos la aplicación en Docker: el contenedor arrancó sano, se pudo iniciar sesión y emitir un reporte, y los datos se conservaron al reiniciarlo (evidencias/prueba_instalacion.md).
 
@@ -169,6 +173,8 @@ Seguimos cinco pasos:
 
 ![Figura 7. Comparación ítem por ítem de la evaluación #3 (antes) y la corrección #4 (después).](capturas/ciclo_comparacion.png)
 
+![Figura 8. Esquema de los modos de evaluación de guías de perfil y revisión de partes informativas; no representa una captura de la interfaz.](diagramas/modos_evaluacion.png)
+
 La mejora se concentra en Implementación de Software, porque los defectos D1 a D5 afectaban la construcción, la integración y la configuración del producto. Gestión del Proyecto avanzó menos, y es lógico: las nueve respuestas «No cumple» que quedan dependen de registros que solo nosotros y el cliente podemos producir. Son el acta de verificación y la aprobación del plan (GP.1.13, GP.1.14), las solicitudes de cambio (GP.2.2), las reuniones con el equipo y el cliente (GP.2.3, GP.2.4, IS.1.1), la validación de requisitos (IS.2.4), la verificación del manual por un usuario (IS.5.10) y el acta de aceptación (GP.4.1). Cada una tiene su acción de mejora registrada en la evaluación #4. Para llegar al estado «Casi conforme» (80 %) necesitamos al menos 9 puntos más de los 67 posibles; por ejemplo, convertir en «Cumple» esas nueve respuestas.
 
 ## Métricas de calidad
@@ -180,7 +186,7 @@ Uno de los comentarios que recibimos fue que las métricas estaban definidas per
 | M1. Cumplimiento del Perfil Básico del proyecto | 100×(C+0,5P)/(T−NA), evaluaciones #3 y #4 | ≥ 80 % al cierre | 41,04 % | 67,16 % | No cumple; acciones abiertas |
 | M2. Respuestas No cumple | Conteo de NC en la lista de 67 tareas | ≤ 3 | 24 | 9 | Mejora; no cumple |
 | M3. Respuestas C sin evidencia | C sin archivo ni enlace (indicador del sistema) | 0 | 0 | 0 | Cumple |
-| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %); 44/44 tras la revisión del 15-dic-2026 | Cumple |
+| M4. Pruebas automatizadas aprobadas desde un clon | Aprobadas / ejecutadas, npm test | 100 % | 0/33 (0 %) | 33/33 (100 %); 40/40 tras la revisión del 15-dic-2026 | Cumple |
 | M5. Recorridos de navegador aprobados | Aprobados / ejecutados, npm run test:e2e | 100 % | 0/2 | 2/2; 5/5 tras la revisión del 15-dic-2026 | Cumple |
 | M6. Instalación reproducible | Pasos del README completados: npm ci, db:migrate, seed:demo, start | 4/4 | 1/4 (con advertencia EBADENGINE) | 4/4 | Cumple |
 | M7. Exactitud del catálogo del Básico | Ítems duplicados / ítems del perfil | 0 % | 13/80 (16,25 %) | 0/67 (0 %) | Cumple |
@@ -209,7 +215,7 @@ Ejecución y control (GP.2 y GP.3). El reporte de avance compara lo planificado 
 
 Control de versiones. El código está en GitHub y cada integrante sube sus aportes con commits propios. La regla del plan es que un cambio se integra solo si pasan las pruebas (npm test y npm run test:e2e). El repositorio también funciona como respaldo del código, y la base de datos se respalda con npm run backup (evidencias/registro_respaldo.md).
 
-Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 24 registrados y todos están cerrados. Los últimos cinco salieron del instalador de Windows y de una revisión de usabilidad del 15 de diciembre.
+Defectos. Todos los defectos que encontramos están en evidencias/registro_defectos.md, con cómo se detectaron, su severidad, la causa, la corrección y cómo se verificó. Hasta ahora hay 20 registrados y todos están cerrados. Los últimos cinco salieron del instalador de Windows y de una revisión de usabilidad del 15 de diciembre.
 
 Cierre (GP.4). El proyecto se cierra con el acta de aceptación del cliente y el informe de pruebas.
 
@@ -248,9 +254,9 @@ Cada integrante se queda además con un aprendizaje ligado a su parte del trabaj
 
 Construimos una aplicación que reúne la familia ISO/IEC 29110 y permite evaluar organizaciones y proyectos con evidencias, historial y reportes que no se pueden alterar. Gracias a su arquitectura, el sistema se puede reutilizar en otros proyectos y ampliar con nuevas familias, normas e ítems desde la administración, sin cambiar el código. Las pruebas automatizadas detectan regresiones en las reglas del negocio y complementan los recorridos en el navegador.
 
-Al aplicar el sistema a nuestro propio proyecto, el cumplimiento del Perfil Básico subió de 41,04 % a 67,16 % tras corregir cinco defectos de configuración, contenido y pruebas. Después cerramos también el defecto de rendimiento, y el instalador para Windows permite usar la aplicación sin instalar Node.js ni Docker. También quedaron identificadas las nueve prácticas de gestión que todavía faltan para llegar al estado «Casi conforme».
+Al aplicar el sistema a nuestro propio proyecto, el cumplimiento del Perfil Básico subió de 41,04 % a 67,16 % tras corregir defectos de configuración, contenido y pruebas. Después cerramos también el defecto de rendimiento, añadimos la distinción entre revisión documental y evaluación, habilitamos las cuatro guías de perfil y ordenamos las tareas del Perfil Básico como una secuencia. El instalador para Windows permite usar la aplicación sin instalar Node.js ni Docker. También quedaron identificadas las nueve prácticas de gestión que todavía faltan para llegar al estado «Casi conforme».
 
-Como trabajo futuro proponemos publicar el sistema en un servidor institucional, ampliar las listas de las guías 5-x con sus tareas detalladas, probar el instalador en otros equipos Windows, subir la cobertura de ramas por encima del 80 % y hacer una prueba de usabilidad con una empresa pequeña real.
+Como trabajo futuro proponemos ampliar y contrastar con fuentes oficiales las listas académicas de Entrada, Intermedio y Avanzado antes de presentarlas como exhaustivas, probar el instalador en otros equipos Windows, actualizar la medición de pruebas de la rama vigente, subir la cobertura de ramas por encima del 80 % y hacer una prueba de usabilidad con una empresa pequeña real. Para publicar con datos persistentes en un servidor institucional se requiere almacenamiento durable para la base y los archivos.
 
 ## Referencias
 
