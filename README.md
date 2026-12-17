@@ -32,6 +32,8 @@ npm run setup
 npm start
 ```
 
+Durante el desarrollo, `npm run dev` inicia el servidor en modo de vigilancia y lo reinicia al guardar cambios en el código. Deténlo con `Ctrl+C`.
+
 `npm run setup` crea `.env` desde `.env.example`, genera un `SESSION_SECRET` aleatorio, define las contraseñas de las cuentas de demostración, detecta un navegador para las pruebas (Edge, Chrome o Brave), instala el esquema y carga la demostración. Se puede repetir sin duplicar datos y no cambia un `.env` ya configurado. Con `npm run setup -- --sin-demo` se carga solo el catálogo.
 
 El 13-dic-2026 se probó desde una copia vacía del repositorio: `npm ci` tardó 36 s y `npm run setup` 10 s (detalle en [evidencias/prueba_instalacion.md](evidencias/prueba_instalacion.md)).
