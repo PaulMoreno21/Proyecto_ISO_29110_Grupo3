@@ -1,0 +1,73 @@
+\documentclass[12pt,a4paper]{article}
+\input{informe_estilos.tex}
+\begin{document}
+\portada{Informe de pruebas}{Resultados actuales de verificación y cobertura}{INFORME DE PRUEBAS}
+\tableofcontents\newpage
+
+\section{Resumen de resultados}
+La ejecución actual de pruebas terminó sin fallos en las tres verificaciones incluidas en este informe: \textbf{44/44 pruebas automatizadas}, \textbf{5/5 recorridos E2E} y \textbf{10/10 comprobaciones del paquete Windows}. La cobertura alcanzó 98,06\% de líneas, 76,01\% de ramas y 84,24\% de funciones. La meta interna de cobertura de ramas es 80\%; por tanto, ese criterio aún no se alcanza. La cobertura del módulo de cálculo de cumplimiento fue 100\% por ramas.
+
+\section{Alcance y entorno}
+Se verificaron reglas de negocio, solicitudes HTTP, controles de acceso, persistencia, respaldo/restauración, modos evaluable/revisable, secuencia de tareas y navegación en el navegador. Las pruebas de Node.js usan bases temporales. Los recorridos E2E automatizan Microsoft Edge con Playwright. El instalador se valida en un directorio de prueba separado.
+
+\footnotesize
+\begin{tabularx}{\textwidth}{p{5.4cm}Y p{2.5cm}}
+\toprule\textbf{Comando} & \textbf{Alcance} & \textbf{Resultado}\\\midrule
+\shortstack[l]{\texttt{node --test}\\\texttt{--experimental-test-coverage}\\\texttt{tests/*.test.mjs}} & Suite unitaria y de integración; cálculo, seguridad, catálogo, secuencia, revisión, evidencias, reportes y respaldo. & 44/44 aprobadas\\
+\shortstack[l]{\texttt{npm run}\\\texttt{test:e2e}} & Flujos de biblioteca, mapa, selección de ámbito, evaluación, permisos, teclado, vista móvil y evidencia. & 5/5 aprobados\\
+\shortstack[l]{\texttt{npm run}\\\texttt{test:installer:}\\\texttt{windows}} & Instalación, inicio, persistencia, puerto alternativo e integridad del paquete Windows. & 10/10 aprobadas\\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\section{Pruebas automatizadas}
+Las 44 pruebas comprueban los siguientes comportamientos:
+\begin{itemize}
+  \item Arranque limpio, inicio de sesión, CSRF, validación de origen, roles y último administrador.
+  \item Importación y edición del catálogo, jerarquía de apartados e integridad de datos.
+  \item Fórmula y estados de cumplimiento, exclusión justificada de NA y agregación ponderada.
+  \item Creación, respuesta, cierre y comparación de evaluaciones; aislamiento entre ámbitos e inmutabilidad.
+  \item Evidencias de archivo y enlace, controles de tipo, tamaño y cantidad, y permisos durante una carga.
+  \item Listas revisables: progreso por ítem, identidad del actor, rechazo de normas evaluables y rechazo de ítems ajenos.
+  \item Secuencia GP/IS y preservación de la autoevaluación histórica importada.
+  \item Reportes PDF/CSV, neutralización de fórmulas, respaldo en frío y restauración segura.
+  \item Paginación, enlaces contextuales, selección de puerto, bloqueos de instalación y recuperación de proceso terminado.
+\end{itemize}
+
+\section{Recorridos E2E}
+Los cinco recorridos de navegador aprobaron:
+\begin{enumerate}
+  \item Biblioteca, mapa, evaluación desde la ficha, evidencia, tablero, historial y administración.
+  \item Navegación con teclado, controles de consultor y biblioteca en viewport móvil.
+  \item Paginación, retorno al ámbito, guardado automático y evidencia en páginas posteriores.
+  \item Justificación obligatoria de NA, colapso de tareas cumplidas y persistencia al expandir.
+  \item Aparición de la sección de evidencia después de la primera respuesta y carga sin recargar manualmente.
+\end{enumerate}
+La prueba de vista móvil también verifica que el ancho del documento no exceda el viewport de 390 píxeles.
+
+\section{Instalador de Windows}
+Las diez comprobaciones del paquete fueron aprobadas: extracción e instalación desde una ruta con espacios y tilde sin Node.js/npm en PATH; dependencias de producción y licencia del runtime; inicio local sin duplicar servidor; rechazo de actualización durante ejecución; autenticación docente con CSRF y origen válido; detención que libera SQLite; reinstalación con respaldo e integridad conservando configuración y evaluaciones; reinicio después de actualizar; cambio de puerto cuando el configurado está ocupado; y rechazo de un paquete alterado antes de escribir el destino.
+
+Esta ejecución automatizada se hizo en el equipo Windows de desarrollo. No prueba todavía una instalación por parte del docente o en otra computadora. La prueba tampoco automatiza la apertura visual de accesos del menú Inicio y escritorio.
+
+\section{Cobertura}
+\begin{tabularx}{\textwidth}{p{5.4cm}p{2.5cm}Y}
+\toprule\textbf{Medida} & \textbf{Resultado} & \textbf{Lectura}\\\midrule
+Líneas & 98,06\% & Alto alcance de ejecución; no representa por sí solo la variedad de casos.\\
+Ramas & 76,01\% & 3,99 puntos porcentuales debajo de la meta interna de 80\%.\\
+Funciones & 84,24\% & La mayoría de las funciones observables se ejercitó.\\
+Cálculo de cumplimiento, ramas & 100\% & Todas las ramas del servicio de cálculo fueron recorridas.\\
+\bottomrule
+\end{tabularx}
+
+La cobertura de líneas supera a la de ramas porque varios módulos concentran instrucciones en líneas extensas. Para valorar el comportamiento condicional se toma como referencia la cobertura de ramas. Las zonas con menor cobertura incluyen configuración, tablero, rutas de administración e instalación; son candidatas para ampliar pruebas. El 100\% de ramas en el cálculo no implica que todo el sistema esté libre de defectos.
+
+\section{Criterios y limitaciones}
+Los resultados describen únicamente los comandos y el código que se ejecutó. No se repitió en esta corrida el ensayo de rendimiento sintético de RNF-04; la medición disponible para listas paginadas es evidencia anterior. Los enlaces oficiales dependen de conectividad externa y no se validan mediante la suite automatizada. Las pruebas del instalador se limitan a su entorno Windows automatizado.
+
+La autoevaluación producida por la aplicación no equivale a una evaluación de conformidad acreditada ni a una certificación ISO. Las pruebas confirman funcionalidades del prototipo académico, no la conformidad normativa de una organización.
+
+\section{Conclusión}
+Los casos actuales validan los flujos principales de evaluación, revisión documental, seguridad, persistencia y uso del instalador. Las 44 pruebas automatizadas y los cinco recorridos de navegador aprobaron. El paquete pasó diez comprobaciones. La cobertura de ramas permanece por debajo de la meta interna y debe informarse así; junto con la instalación independiente pendiente, es el principal límite de esta validación.
+
+\end{document}

@@ -1,0 +1,112 @@
+\documentclass[12pt,a4paper]{article}
+\input{informe_estilos.tex}
+\begin{document}
+\portada{Informe integral del proyecto}{Biblioteca digital y sistema de autoevaluación de prácticas ISO/IEC 29110}{INFORME DEL PROYECTO}
+\tableofcontents\newpage
+
+\section{Resumen}
+\resumen{El equipo desarrolló ISO-Guía 29110, una aplicación web para consultar las catorce partes de la familia incluidas en la guía académica y registrar evaluaciones o revisiones con trazabilidad. El sistema implementa los siete módulos solicitados, conserva los documentos oficiales en sus fuentes, organiza las listas según el tipo de documento y mantiene separados los resultados evaluables de las marcas de lectura. El Perfil Básico contiene 67 tareas de Gestión del Proyecto e Implementación de Software, con los trece mínimos de la guía integrados en tareas equivalentes. La aplicación se ejecuta con Node.js, Express, EJS y SQLite; dispone de control por roles, respaldos, exportación PDF/CSV y un paquete local de Windows. La validación actual alcanzó 44 de 44 pruebas unitarias, 5 de 5 recorridos E2E y 10 de 10 comprobaciones del paquete Windows. La cobertura de ramas es 76,01\%, por debajo de la meta interna de 80\%. Los resultados sirven para autoevaluación académica y no constituyen certificación de conformidad.}
+
+\section{Contexto y objetivo}
+La actividad propone una herramienta que haga consultable la familia ISO/IEC 29110 y permita a una organización o proyecto verificar de forma ordenada qué prácticas aplica (Guía de actividad, 2026). El reto es conservar la relación entre cada respuesta, la edición de referencia, quien respondió y sus evidencias, además de explicar el resultado sin mezclar ámbitos. La familia organiza documentos de vocabulario y perfiles, evaluación y guías de aplicación (ISO/IEC, 2024).
+
+El objetivo general fue construir una aplicación web que presente las partes de la familia, permita abrir sus fuentes oficiales y gestione listas de verificación con porcentaje, estado, evidencias e historial. Como objetivo adicional del equipo, la aplicación se utilizó para registrar prácticas del propio proyecto conforme al Perfil Básico.
+
+\section{Alcance y requisitos de la consigna}
+La guía establece catorce partes de la Tabla 6, siete módulos M1--M7, quince requisitos funcionales RF-01--RF-15, siete requisitos no funcionales RNF-01--RNF-07 y siete productos de entrega. La matriz \texttt{docs/01\_matriz\_trazabilidad.md} vincula estos puntos con el código y sus verificaciones.
+
+\subsection{Cobertura de contenido}
+La biblioteca incluye las catorce partes solicitadas, agrupadas por propósito, con ficha de redacción propia, metadatos de edición, audiencia, tipo de acceso y enlaces a fuentes. Las cuatro guías de perfil de software (Entrada, Básico, Intermedio y Avanzado) son evaluables. El Perfil Básico conserva 67 tareas GP/IS, de acuerdo con la estructura de la guía de actividad y el material académico consultado, y enlaza los trece mínimos de la Tabla 7 con tareas equivalentes, sin duplicarlos (Guía de actividad, 2026; Holý et al., 2012/2013; ISO/IEC, 2011). Las guías de Entrada, Intermedio y Avanzado incluyen cinco ítems académicos cada una; se presentan como listas de apoyo del proyecto, no como reproducción exhaustiva del contenido oficial.
+
+Las diez partes restantes son informativas y tienen listas de revisión de cinco puntos cada una. Cada marca registra el estado revisado, usuario y momento. Estas marcas no aportan al puntaje, al estado de cumplimiento, a las brechas ni a la comparación de evaluaciones.
+
+\subsection{Módulos obligatorios}
+\begin{longtable}{p{1.25cm}p{3.1cm}p{10cm}}
+\toprule\textbf{Módulo} & \textbf{Propósito} & \textbf{Implementación entregada}\\\midrule
+M1 & Biblioteca & Índice de catorce partes, agrupación, búsqueda y filtros.\\
+M2 & Ficha de norma & Propósito, audiencia, edición, perfil, contenido, normas relacionadas y fuentes.\\
+M3 & Acceso oficial & Enlace para consultar o descargar desde el emisor, con indicación del acceso disponible.\\
+M4 & Lista de verificación & Evaluación C/P/NC/NA para guías de perfil, evidencias y observaciones; revisión binaria para partes informativas.\\
+M5 & Tablero & Indicadores de cumplimiento evaluable y porcentaje de revisión por separado.\\
+M6 & Reportes & Exportación PDF y CSV, historial y comparación de evaluaciones evaluables.\\
+M7 & Administración & Gestión de familias, perfiles, normas, apartados, ítems, fuentes, usuarios, roles y ámbitos.\\
+\bottomrule
+\end{longtable}
+
+\subsection{Requisitos funcionales y no funcionales}
+Los RF-01--RF-04 cubren catálogo, fichas, mapa y acceso a fuentes; RF-05--RF-08, ámbitos, listas, respuestas, evidencias y observaciones; RF-09--RF-12, cálculo, tablero y brechas; RF-13--RF-15, exportaciones, historial, comparación y administración.
+
+RNF-01 se atiende con formularios directos, listas compactas y paginación. RNF-02 se apoya en SQLite y los procedimientos de respaldo y restauración. RNF-03 incluye hash de contraseñas con scrypt, sesiones, controles CSRF/origen y permisos por rol y ámbito. RNF-04 se mide con el ensayo de rendimiento documentado. RNF-05 se sustenta en Git, README, estructura por capas y dependencias fijadas. RNF-06 dispone de ejecución local, Docker y paquete Windows. RNF-07 incluye foco visible, navegación con teclado, textos alternativos y diseño adaptable. La matriz de trazabilidad registra el detalle y el límite de evidencia de cada requisito.
+
+\section{Diseño de la solución}
+\subsection{Arquitectura}
+La aplicación usa Node.js 22.13 o superior, Express 5, vistas EJS y SQLite. El navegador recibe HTML y emplea JavaScript para guardado asíncrono, interacción y gráficos. La aplicación se separa en presentación, rutas/controladores, servicios de reglas y repositorios de datos. Las migraciones versionadas construyen el esquema; los archivos de evidencia, reportes y la base se almacenan en el directorio persistente configurado.
+
+\begin{figure}[h]\centering
+\IfFileExists{diagramas/arquitectura.png}{\includegraphics[width=0.82\textwidth]{diagramas/arquitectura.png}}{\fbox{Diagrama disponible en docs/diagramas/arquitectura.png}}
+\caption{Arquitectura lógica de la aplicación.}\end{figure}
+
+SQLite simplifica la instalación y permite respaldar la base como archivo. El sistema usa un bloqueo exclusivo para evitar que la aplicación y los comandos de mantenimiento escriban simultáneamente sobre el mismo directorio.
+
+\subsection{Datos y permisos}
+El catálogo relaciona familia, perfil, norma, apartado, ítem y fuente. Cada evaluación copia los apartados e ítems vigentes para conservar qué contenido se respondió. Las revisiones informativas se guardan aparte. Las respuestas evaluables, evidencias y reportes emitidos conservan responsable, fecha y contenido necesario para su auditoría.
+
+Los roles de aplicación son administrador, evaluador y consultor. El administrador administra contenido, usuarios y ámbitos; el evaluador puede cambiar evaluaciones en ámbitos asignados; el consultor consulta y exporta sin modificar respuestas. Las verificaciones se aplican en el servidor en cada ruta.
+
+\section{Reglas de evaluación y flujo de trabajo}
+El cálculo evaluable sigue la fórmula de la guía: $100\,(C+0{,}5P)/(T-NA)$. Las respuestas sin contestar permanecen en el denominador; NC aporta cero; NA requiere justificación y se excluye del denominador. Si todos los ítems son NA, el resultado no es calculable. El estado se deriva de los umbrales establecidos por la actividad y un 100\% requiere evidencia en cada respuesta C.
+
+En las diez partes informativas, cada ítem se marca revisado o pendiente. El tablero presenta su avance en una métrica independiente. La revisión no altera el porcentaje evaluable y no genera brechas.
+
+El flujo del Perfil Básico respeta la relación de procesos: GP.1 precede a IS.1; GP.2 y GP.3 son seguimiento continuo que no bloquea IS; IS.1--IS.6 se ejecutan en secuencia; GP.4 depende de completar IS.6. La tarea siguiente se habilita al cumplirse la anterior. Las evaluaciones nuevas usan este orden. La autoevaluación importada desde el trabajo del equipo se conserva como registro histórico para no reescribir sus respuestas originales.
+
+\section{Implementación y experiencia de uso}
+La biblioteca presenta las fichas en grupos compactos, con filtros y paginación. El mapa abre fichas directamente. En una guía evaluable, la persona selecciona un ámbito, inicia una evaluación, responde la lista, registra observaciones y adjunta hasta cinco evidencias por ítem. La lista muestra el detalle expandible y conserva el avance por proceso. Las revisiones de documentos informativos permiten registrar lectura sin abrir una evaluación de cumplimiento.
+
+El tablero separa las barras de porcentaje evaluable y revisable. El historial conserva evaluaciones cerradas; la comparación se limita a versiones evaluables de la misma norma. Los reportes PDF/CSV guardan una copia inmutable del resultado exportado. La administración permite crecer el catálogo desde la interfaz.
+
+\section{Gestión del proyecto con el Perfil Básico}
+El equipo aplicó GP para planificar y controlar el desarrollo, e IS para analizar, diseñar, construir, integrar y probar el sistema. Los productos de trabajo se organizaron en planificación, cronograma, asignación de roles, registro de riesgos, solicitudes de cambio, seguimiento de avance, defectos, respaldos y actas. Los registros del proyecto se conservan bajo \texttt{evidencias/}.
+
+La guía del Perfil Básico enumera 67 tareas: 26 de Gestión del Proyecto y 41 de Implementación de Software. El índice \texttt{seed/basic-task-index.json} permite cotejar las tareas y los trece mínimos académicos. La evaluación del propio proyecto registró una mejora entre dos versiones históricas; las cifras originales se conservan en los artefactos de evaluación y no se recalculan a partir de las pruebas automatizadas.
+
+\section{Verificación y resultados}
+La suite actual incluye 44 pruebas unitarias y de integración: 44 aprobadas y ninguna fallida. Los cinco recorridos E2E terminaron correctamente. El paquete de Windows pasó diez comprobaciones automatizadas, que incluyen instalación sin Node.js disponible en PATH, primer inicio, inicio de sesión, detención, reinstalación con persistencia, cambio de puerto y rechazo de paquete alterado.
+
+La cobertura global fue 98,06\% de líneas, 76,01\% de ramas y 84,24\% de funciones. La meta interna de 80\% de ramas no se alcanzó. El servicio de cálculo de cumplimiento tiene 100\% de cobertura de ramas; se mantienen ramas pendientes en módulos de configuración, tablero y rutas. El informe de pruebas presenta comandos, alcance y limitaciones.
+
+El requisito de rendimiento cuenta con una medición anterior de cargas bajo cinco sesiones y datos de prueba. La lista paginada de 300 ítems registró máximo inferior a dos segundos; no se repitió ese ensayo en la ejecución actual y se identifica como medición previa. El instalador se probó en el equipo de desarrollo, no en una segunda computadora ni con la sesión del docente.
+
+\section{Entregables del proyecto}
+\begin{longtable}{p{1cm}p{4cm}p{9.3cm}}
+\toprule\textbf{N.º} & \textbf{Producto de la guía} & \textbf{Archivo o ubicación entregada}\\\midrule
+1 & Código fuente & Repositorio GitHub, carpetas \texttt{src/}, \texttt{seed/}, \texttt{tests/}, \texttt{scripts/}.\\
+2 & Sistema funcional & Paquete \texttt{entregables/ISO-Guia-29110-Windows-x64.zip}; ejecución alternativa con Docker.\\
+3 & Informe técnico & \texttt{entregables/informe\_tecnico.pdf}; fuente editable en \texttt{docs/informe\_tecnico.tex}.\\
+4 & Evidencias & Carpeta \texttt{evidencias/} y archivo \texttt{entregables/evidencias\_perfil\_basico.zip}.\\
+5 & Manuales & \texttt{entregables/manual\_usuario.pdf} y \texttt{entregables/manual\_tecnico.pdf}.\\
+6 & Reporte de ejemplo & \texttt{entregables/evaluacion\_ejemplo.pdf} y \texttt{entregables/evaluacion\_ejemplo.csv}.\\
+7 & Presentación de diez minutos & \texttt{entregables/presentacion.pptx} y \texttt{entregables/presentacion.pdf}.\\
+\bottomrule
+\end{longtable}
+
+\section{Limitaciones y trabajo futuro}
+Los tres perfiles de software distintos del Básico tienen cinco ítems académicos cada uno, no listas exhaustivas verificadas contra el texto normativo completo. Las capturas de interfaz existentes son evidencia de una versión anterior en algunas pantallas; se identifican como históricas en su manifiesto. La cobertura de ramas queda cuatro puntos porcentuales por debajo de la meta interna. Falta validar el instalador en otro equipo Windows y realizar una aceptación documentada con el cliente/docente. Las normas y sus derechos permanecen en las fuentes oficiales: el sistema enlaza los documentos y no distribuye copias no autorizadas.
+
+El sistema es una herramienta académica de consulta, revisión y autoevaluación. No emite certificados ni sustituye una evaluación formal de conformidad.
+
+\section{Conclusiones}
+El producto implementa el alcance funcional de la guía mediante una biblioteca trazable, listas adecuadas al tipo de documento, evaluación por ámbito, reportes e historial. La separación entre revisión informativa y evaluación de perfiles evita que la lectura de una norma altere un puntaje de conformidad. La validación actual confirma los flujos principales y el paquete local de Windows; la cobertura de ramas y las validaciones fuera del equipo de desarrollo son los pendientes más concretos para cerrar la evidencia de calidad.
+
+\section*{Referencias}
+\markboth{Referencias}{Referencias}
+\addcontentsline{toc}{section}{Referencias}
+Guía de actividad. (2026). \textit{Desarrollo del sistema ISO-Guía 29110}. Universidad de las Fuerzas Armadas ESPE, material de clase.
+
+Holý, M., Moravcová, J., y Vodička, P. (2012/2013). \textit{ISO/IEC TR 29110-5-1-2:2011: Lokalizace do češtiny}. Universidad de Economía de Praga. \url{https://spicenter.vse.cz/wp-content/uploads/2018/08/semestralni_prace/15_02/ISO_TR_29110_Basic_Profile.pdf}
+
+International Organization for Standardization e International Electrotechnical Commission. (2011). \textit{ISO/IEC TR 29110-5-1-2:2011: Software engineering lifecycle profiles for Very Small Entities (VSEs) -- Part 5-1-2: Management and engineering guide: Basic profile}. ISO.
+
+International Organization for Standardization e International Electrotechnical Commission. (2024). \textit{ISO/IEC 29110-1-1:2024: Overview}. ISO.
+
+\end{document}

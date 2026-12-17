@@ -483,4 +483,4 @@ Ensayar una vez con los dos navegadores y el mismo recorrido de clics. Cronometr
 
 ## Vigencia de las cifras de pruebas
 
-La última medición detallada en `docs/informe_pruebas.md` corresponde al 15-dic-2026: 40 pruebas automatizadas, 5 recorridos E2E y 10 comprobaciones del instalador aprobadas. Los cambios posteriores de modo revisable/evaluable y secuencia GP/IS aún requieren una nueva corrida; durante la defensa se debe presentar esa cifra como antecedente, no como validación de la rama vigente.
+La validación actual registrada en `docs/informe_pruebas.md` cuenta con 44 pruebas automatizadas, 5 recorridos E2E y 10 comprobaciones del instalador aprobadas. La cobertura de ramas es 76,01 %, por debajo de la meta interna de 80 %. En la defensa se debe comunicar esta limitación junto con los resultados aprobados.

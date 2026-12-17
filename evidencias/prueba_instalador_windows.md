@@ -1,8 +1,8 @@
 # Verificación del instalador Windows sin Docker
 
-Se construyó y verificó el paquete `entregables/ISO-Guia-29110-Windows-x64.zip` en el equipo de desarrollo Windows, con Node.js 24.15.0. No se presenta esta verificación como una instalación realizada por el docente o en otro equipo.
+Se construyó y verificó el paquete `entregables/ISO-Guia-29110-Windows-x64.zip` en el equipo de desarrollo Windows. La ejecución actual del instalador utilizó Node.js 24.19.0. No se presenta esta verificación como una instalación realizada por el docente o en otro equipo.
 
-Comandos ejecutados: `npm run installer:windows`, `npm run test:installer:windows`, `npm test`, comprobación de sintaxis de los scripts y `git diff --check`. La validación de la selección automática de puerto aprobó 38 pruebas de la aplicación. La última reconstrucción, con evidencias disponibles inmediatamente después de responder, aprobó diez comprobaciones del paquete y cinco recorridos de navegador. El registro reproducible y el SHA-256 del ZIP están en `prueba_instalador_windows.json`.
+La ejecución actual de `npm run test:installer:windows` aprobó las diez comprobaciones del paquete. Los cinco recorridos E2E y las 44 pruebas de unidad/integración se registran en `docs/informe_pruebas.md`. El JSON reproducible y el SHA-256 del ZIP están en `prueba_instalador_windows.json`.
 
 | Comprobación del paquete | Resultado |
 | --- | --- |
@@ -23,15 +23,12 @@ La prueba automatizada no crea accesos en el escritorio o menú Inicio y no abre
 
 Las pruebas utilizaron carpetas independientes dentro de `artifacts/installers`; no modificaron la base del repositorio ni la de Docker. No se atribuyen estas pruebas a integrantes del equipo ni se registra una aceptación del docente.
 
-El ZIP actual contiene las listas compactas de 15 ítems, la selección de ámbito que conserva pantalla y página, y la selección automática de puerto. Se compararon las fuentes principales empaquetadas con las del repositorio, se verificó el SHA-256 del archivo final y se comprobó que no incluye .env ni la base personal del desarrollador. El manual de instalación actualizado se incluye como LEEME.pdf.
+El ZIP actual contiene la lógica revisable/evaluable, secuencia de tareas, datos de demostración y selección automática de puerto. Se verificó su SHA-256 y que no incluya `.env` ni la base personal del desarrollador. El manual de instalación se incluye como `LEEME.pdf`.
 
-## Reconstrucción tras la revisión de usabilidad (15-dic-2026)
+## Ejecución actual
 
-El paquete se volvió a construir con npm run installer:windows para incluir las correcciones de usabilidad (fechas, ciclo y porcentajes en español, comparación que resalta los cambios, biblioteca con 6 documentos por página, menú lateral fijo y aviso de No aplica) y la corrección de la propia prueba (DEF-18). La descarga de Node.js 24.15.0 se verificó contra el SHA-256 publicado en SHASUMS256.txt. npm run test:installer:windows aprobó otra vez las diez comprobaciones. Se compararon las fuentes empaquetadas con las del repositorio (86 archivos idénticos) y se comprobó que el ZIP no incluye .env ni bases de datos. El nuevo SHA-256 del ZIP es d0733f3f9e124b7e3f3edc7fb4ec2008778bc5e6ceca91475f70df22f33d34a4 (también en prueba_instalador_windows.json y en el archivo .sha256). Sigue pendiente la instalación en otro equipo Windows.
+La validación aprobó 10 de 10 comprobaciones con Node.js 24.19.0 en Windows. Se aumentó el timeout de la prueba automatizada para permitir que la inicialización de datos históricos termine en equipos Windows más lentos. El ZIP verificado tiene SHA-256 `8e9d7f9ea3ae85d3f8a0f35ba7b4092b68fe9d7cc3d346d97ec595b40124c664`. La evidencia detallada se conserva en `prueba_instalador_windows.json`.
 
-## Reconstrucción del 17-dic-2026
+## Registro histórico de una versión anterior
 
-Tras integrar el PR #1, el paquete anterior fallaba en un equipo nuevo con «Falló seed.mjs» (DEF-21). Con las correcciones de DEF-21 a DEF-24 se reconstruyó el paquete y npm run test:installer:windows aprobó las 10 comprobaciones, incluida la instalación desde cero.
-
-- SHA-256: 92d333bbf4d79f0f940b68455fdb542dc86bd076f125b9b1f7396656d72d97e3
-- Tamaño: 38828846 bytes
+El paquete de esa versión incluía correcciones de usabilidad anteriores. Su hash y conteos fueron sustituidos por la ejecución actual descrita arriba; esta sección solo conserva el antecedente de la validación previa.

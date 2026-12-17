@@ -1,69 +1,15 @@
-start of coverage report
--------------------------------------------------------------------------------
-file                           | line % | branch % | funcs % | uncovered lines
--------------------------------------------------------------------------------
-scripts                        |        |          |         | 
- bootstrap-admin.mjs           |  90.00 |    62.50 |   66.67 | 9
- seed.mjs                      |  75.76 |    60.87 |   75.00 | 25-32
-src                            |        |          |         | 
- app.mjs                       | 100.00 |    52.38 |   66.67 | 
- config.mjs                    | 100.00 |    40.00 |  100.00 | 
- data                          |        |          |         | 
-  database.mjs                 | 100.00 |    71.43 |  100.00 | 
-  installation-lock.mjs        | 100.00 |    73.33 |   83.33 | 
-  migrate.mjs                  | 100.00 |    60.00 |  100.00 | 
- http                          |        |          |         | 
-  middleware.mjs               | 100.00 |    81.58 |   91.67 | 
-  pagination.mjs               |  89.39 |    89.29 |   70.59 | 28-34
-  routes                       |        |          |         | 
-   admin.mjs                   | 100.00 |    45.83 |   46.67 | 
-   auth.mjs                    | 100.00 |    68.75 |   90.91 | 
-   catalog.mjs                 | 100.00 |    60.00 |   50.00 | 
-   evaluations.mjs             | 100.00 |    83.87 |   87.50 | 
-   reports.mjs                 | 100.00 |    50.00 |  100.00 | 
-   scopes.mjs                  | 100.00 |    66.67 |   50.00 | 
-  session-store.mjs            | 100.00 |    78.57 |   63.64 | 
-  validation.mjs               | 100.00 |    67.74 |  100.00 | 
- repositories                  |        |          |         | 
-  catalog.mjs                  | 100.00 |    77.78 |  100.00 | 
-  evaluations.mjs              | 100.00 |    90.00 |   66.67 | 
-  evidence.mjs                 | 100.00 |   100.00 |   50.00 | 
-  identity.mjs                 | 100.00 |    85.71 |   83.33 | 
-  operations.mjs               | 100.00 |   100.00 |  100.00 | 
-  reports.mjs                  | 100.00 |   100.00 |  100.00 | 
- server.mjs                    | 100.00 |    64.29 |   85.71 | 
- services                      |        |          |         | 
-  auth.mjs                     | 100.00 |    70.97 |   90.91 | 
-  backup.mjs                   | 100.00 |    63.64 |  100.00 | 
-  catalog.mjs                  |  90.00 |    82.00 |   70.00 | 17-19
-  compliance.mjs               | 100.00 |   100.00 |  100.00 | 
-  dashboard.mjs                | 100.00 |    33.33 |  100.00 | 
-  evaluations.mjs              | 100.00 |    88.46 |  100.00 | 
-  evidence.mjs                 | 100.00 |    66.15 |   92.86 | 
-  format.mjs                   | 100.00 |    77.78 |  100.00 | 
-  local-endpoint.mjs           |  96.67 |    64.29 |  100.00 | 14
-  reports.mjs                  | 100.00 |    83.93 |  100.00 | 
-tests                          |        |          |         | 
- access.test.mjs               | 100.00 |    89.47 |  100.00 | 
- catalog.test.mjs              | 100.00 |   100.00 |  100.00 | 
- compliance.test.mjs           | 100.00 |   100.00 |  100.00 | 
- evaluations.test.mjs          | 100.00 |   100.00 |  100.00 | 
- evidence-reports.test.mjs     | 100.00 |   100.00 |  100.00 | 
- format.test.mjs               | 100.00 |   100.00 |  100.00 | 
- helpers.mjs                   | 100.00 |    96.00 |  100.00 | 
- local-endpoint.test.mjs       | 100.00 |   100.00 |  100.00 | 
- pagination.test.mjs           | 100.00 |    77.78 |   83.33 | 
- persistence-backup.test.mjs   | 100.00 |    88.89 |  100.00 | 
- server-startup.test.mjs       | 100.00 |    66.67 |   75.00 | 
--------------------------------------------------------------------------------
-all files                      |  98.26 |    77.20 |   87.75 | 
--------------------------------------------------------------------------------
-end of coverage report
-tests 40
-suites 0
-pass 40
-fail 0
-cancelled 0
-skipped 0
-todo 0
-duration_ms 24325.8635
+Resultados actuales de node --test --experimental-test-coverage tests/*.test.mjs
+
+Tests: 44 aprobadas, 0 fallidas.
+Cobertura global: líneas 98,06 %; ramas 76,01 %; funciones 84,24 %.
+Meta interna para cobertura de ramas: 80 % (no alcanzada).
+src/services/compliance.mjs: 100 % de ramas.
+
+Módulos con cobertura de ramas más baja:
+- src/config.mjs: 40,00 %
+- src/services/dashboard.mjs: 36,36 %
+- src/data/installation-lock.mjs: 43,75 %
+- src/http/routes/admin.mjs: 48,00 %
+- src/app.mjs: 52,38 %
+
+La cobertura representa ejecución durante esta suite; no demuestra ausencia de defectos.

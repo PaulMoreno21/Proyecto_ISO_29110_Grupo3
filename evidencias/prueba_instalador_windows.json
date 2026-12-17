@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-17T16:52:28.396Z",
+  "at": "2026-12-17T15:39:07.765Z",
   "platform": "win32",
-  "node": "v22.16.0",
-  "work": "\\installers\\test-Cpx5B1",
+  "node": "v24.19.0",
+  "work": "artifacts/installers/test-oGmCqj",
   "results": [
     {
       "name": "Instalación desde ZIP, sin Node/npm en PATH y en ruta con espacios y tilde",
@@ -50,12 +50,11 @@
     "Creación y apertura visual de accesos de escritorio y menú Inicio en otra sesión de Windows"
   ],
   "artifact": "entregables/ISO-Guia-29110-Windows-x64.zip",
-  "sha256": "92d333bbf4d79f0f940b68455fdb542dc86bd076f125b9b1f7396656d72d97e3",
-  "bytes": 38828846,
+  "sha256": "8e9d7f9ea3ae85d3f8a0f35ba7b4092b68fe9d7cc3d346d97ec595b40124c664",
+  "bytes": 38829066,
   "browserTests": {
     "command": "npm run test:e2e",
     "passed": 5,
     "failed": 0
-  },
-  "feature": "Corrección tras integrar el PR #1: permiso de evaluador en la carga de demostración, orden de pasos como guía, restauración de respaldos, edición de ámbitos y vista de celular"
+  }
 }

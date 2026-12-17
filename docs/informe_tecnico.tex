@@ -1,0 +1,80 @@
+\documentclass[12pt,a4paper]{article}
+\input{informe_estilos.tex}
+\begin{document}
+\portada{Informe técnico}{Arquitectura, implementación, seguridad y operación}{INFORME TÉCNICO}
+\tableofcontents\newpage
+
+\section{Propósito y alcance técnico}
+Este informe describe la versión implementada de ISO-Guía 29110 para mantenimiento, instalación y revisión técnica. La solución consulta catorce partes de ISO/IEC 29110, crea evaluaciones por organización o proyecto y registra el avance de revisión documental. Los documentos normativos se consultan en su fuente oficial; la aplicación no almacena copias de normas protegidas.
+
+\section{Tecnologías y arquitectura}
+El servidor usa Node.js 22.13 o superior, Express 5 y EJS. SQLite almacena catálogo, usuarios, ámbitos, membresías, evaluaciones, revisiones, sesiones y reportes. JavaScript del navegador ofrece guardado asíncrono, componentes de interacción y gráficos. PDFKit genera reportes; PptxGenJS construye la presentación y Playwright ejecuta recorridos E2E. Las versiones se fijan en \texttt{package-lock.json}.
+
+La estructura aplica separación por responsabilidades: \texttt{src/http} recibe solicitudes y protege rutas; \texttt{src/services} aplica reglas de negocio; \texttt{src/repositories} consulta la base; \texttt{src/data} administra conexiones y migraciones; \texttt{src/views} contiene las páginas EJS; \texttt{src/public} contiene CSS y JavaScript del navegador. El código puede iniciar contra una base temporal en pruebas, sin tocar los datos personales del equipo.
+
+\begin{figure}[h]\centering
+\IfFileExists{diagramas/arquitectura.png}{\includegraphics[width=0.84\textwidth]{diagramas/arquitectura.png}}{\fbox{Diagrama: docs/diagramas/arquitectura.png}}
+\caption{Capas principales y flujo de solicitudes.}\end{figure}
+
+\section{Modelo de información}
+El catálogo relaciona familias con perfiles, perfiles con normas y normas con apartados, ítems y fuentes. Organizaciones y proyectos se representan como ámbitos. Un usuario accede según su rol y las membresías asignadas. Cada evaluación crea una copia del contenido vigente; así una edición posterior del catálogo no cambia el contexto de una evaluación ya iniciada. Las revisiones documentales se guardan en tablas independientes de respuestas y cumplimiento.
+
+Las respuestas guardan el valor C, P, NC o NA, observación, responsable y fecha. Las evidencias conservan tipo, descripción y ruta o URL; las cargas de archivo validan extensión, tamaño y contenido, y guardan huella SHA-256. Los reportes emitidos almacenan una copia inmutable del resultado y su huella.
+
+\section{Modos de lista}
+Las cuatro guías de perfil de software son evaluables. El Perfil Básico tiene 67 tareas GP/IS con trece mínimos de la Tabla 7 integrados en las tareas equivalentes. Las guías de Entrada, Intermedio y Avanzado se incluyen como apoyo académico con cinco ítems cada una. Las diez partes informativas tienen listas revisables de cinco puntos; cada marca registra usuario y momento.
+
+El modo determina vistas, rutas, estadísticas y resultados. C/P/NC/NA y evidencias corresponden a la evaluación de perfiles. Revisado/pendiente corresponde a las listas informativas. La revisión no se incluye en el puntaje, las brechas ni la comparación de evaluaciones. La comparación opera exclusivamente sobre evaluaciones de normas evaluables.
+
+\section{Cálculo y secuencia del Perfil Básico}
+El porcentaje evaluable se calcula como $100\,(C+0{,}5P)/(T-NA)$. Las respuestas pendientes cuentan dentro de T; NA se excluye del denominador y necesita justificación; el resultado de una lista completamente NA no se calcula. La conformidad total también requiere evidencia para cada respuesta C.
+
+En evaluaciones nuevas del Perfil Básico, las tareas se habilitan en secuencia. GP.1 precede a IS.1. GP.2 y GP.3 son actividades continuas que acompañan a IS y no bloquean sus tareas. IS.1 a IS.6 avanzan en orden, y GP.4 depende del cierre de IS.6. Las marcas históricas importadas de la autoevaluación del equipo se mantienen como instantánea de la secuencia anterior; no se reinterpretan como una evaluación nueva. Este comportamiento se selecciona mediante el modo de flujo histórico en la importación, mientras que las evaluaciones creadas desde la interfaz usan orden secuencial.
+
+\section{Seguridad y permisos}
+Las contraseñas se derivan con scrypt y sal individual. La sesión se renueva tras autenticar y tiene límites de inactividad y duración total. La aplicación valida origen y token CSRF para solicitudes que modifican datos, limita intentos de inicio y aplica permisos por rol y ámbito en el servidor. El consultor tiene acceso de lectura y exportación; el evaluador puede editar sus ámbitos asignados; el administrador administra contenido y accesos.
+
+Los archivos de evidencia tienen límite de tamaño y cuota total, se nombran de forma no predecible y no se sirven como contenido ejecutable. Las solicitudes de carga vuelven a comprobar autorización antes de guardar. Las exportaciones CSV neutralizan celdas que pueden interpretarse como fórmulas.
+
+\section{Persistencia, respaldo y despliegue}
+SQLite permite ejecutar el sistema sin un servicio de base de datos independiente. La carpeta configurada en \texttt{DATA\_DIR} contiene la base y los archivos. Un bloqueo exclusivo protege las operaciones de inicio, migración, respaldo y restauración para impedir dos escritores sobre el mismo almacenamiento.
+
+El respaldo copia base, evidencias y reportes con manifiesto de huellas. La restauración verifica integridad y destino vacío antes de finalizar. Las migraciones versionadas llegan al esquema 4, que incorpora el modo revisable/evaluable y sus tablas.
+
+Las opciones de ejecución son: código fuente con Node.js, contenedor Docker Compose con almacenamiento persistente, o paquete Windows x64 con Node.js integrado. El ZIP de Windows se instala por usuario, conserva los datos al reinstalar, comprueba integridad del paquete y selecciona otro puerto cuando el configurado está ocupado. No se publica una instancia alojada en la nube en esta entrega. Para cualquier despliegue se necesita almacenamiento persistente y una clave de sesión propia.
+
+\section{Verificación y estado actual}
+La suite Node.js registra 44 de 44 pruebas aprobadas. Los cinco recorridos Playwright aprobaron biblioteca y mapa, permisos y teclado, paginación y guardado, justificación de NA y carga de evidencia. El instalador Windows aprobó diez comprobaciones en su entorno automatizado.
+
+La cobertura global medida es 98,06\% de líneas, 76,01\% de ramas y 84,24\% de funciones. La meta interna de ramas es 80\%; permanece pendiente. El módulo de cálculo de cumplimiento tiene 100\% de ramas cubiertas. La cobertura no garantiza ausencia de defectos y la diferencia respecto de la meta debe quedar visible en la evaluación del proyecto.
+
+La ejecución automatizada del instalador ocurrió en el equipo de desarrollo. No equivale a una instalación independiente por parte del docente. Tampoco se presenta el porcentaje producido por el sistema como certificación oficial.
+
+\section{Estructura de mantenimiento}
+\begin{tabularx}{\textwidth}{p{4cm}Y}
+\toprule\textbf{Ruta} & \textbf{Responsabilidad}\\\midrule
+\texttt{src/http} & Aplicación, sesiones, middleware, validación y rutas.\\
+\texttt{src/services} & Reglas de evaluación, revisión, secuencia, permisos, reportes y respaldos.\\
+\texttt{src/repositories} & Consultas parametrizadas a SQLite.\\
+\texttt{src/data} & Conexión, bloqueo, migraciones y esquema.\\
+Vistas y recursos públicos & Plantillas, estilos y comportamiento del navegador.\\
+Datos iniciales & Catálogo, demostración y autoevaluación importada.\\
+Pruebas automatizadas & Casos de servicios, HTTP, persistencia, E2E e instalador.\\
+\bottomrule
+\end{tabularx}
+
+\section{Conclusión}
+La implementación mantiene separadas la presentación de contenido, la revisión de información y la evaluación de prácticas. El uso de SQLite y del paquete Windows reduce los pasos para ejecutar la aplicación en una computadora de demostración. Las pruebas verifican reglas y recorridos principales; el trabajo técnico pendiente más medible es elevar la cobertura de ramas y comprobar la instalación en un segundo equipo.
+
+\section*{Referencias técnicas}
+\markboth{Referencias técnicas}{Referencias técnicas}
+\addcontentsline{toc}{section}{Referencias técnicas}
+Node.js. (s. f.). \textit{SQLite y Crypto, documentación de Node.js 24}. \url{https://nodejs.org/docs/latest-v24.x/api/sqlite.html}
+
+OpenJS Foundation. (s. f.). \textit{Express session middleware}. \url{https://expressjs.com/en/resources/middleware/session.html}
+
+OWASP Foundation. (s. f.). \textit{Password Storage Cheat Sheet}. \url{https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html}
+
+SQLite. (s. f.). \textit{SQLite Backup API}. \url{https://www.sqlite.org/backup.html}
+
+\end{document}

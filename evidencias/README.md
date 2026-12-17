@@ -16,7 +16,7 @@ Productos de trabajo generados al gestionar el propio proyecto con el Perfil Bá
 | GP.3 Evaluación y control | Solicitud de cambio sobre modos revisable/evaluable y secuencia GP/IS | solicitud_cambio_02.md |
 | IS.2 Requisitos | Validación de requisitos | validacion_requisitos.md |
 | IS.4 / IS.5 Construcción, integración y pruebas | Registro de defectos (antes/después) | registro_defectos.md |
-| IS.5 Integración y pruebas | Informe de pruebas | ../docs/informe_pruebas.md |
+| IS.5 Integración y pruebas | Informe de pruebas | ../docs/informe_pruebas.tex; ../docs/informe_pruebas.md |
 | IS.5 Integración y pruebas | Matriz de trazabilidad y esquema de modos actuales | ../docs/01_matriz_trazabilidad.md; ../docs/diagramas/modos_evaluacion.png |
 | IS.5 Integración y pruebas | Prueba de instalación, respaldo y contenedor | prueba_instalacion.md |
 | GP.4 Cierre | Acta de aceptación | acta_aceptacion.md |
