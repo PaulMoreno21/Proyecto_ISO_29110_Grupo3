@@ -13,10 +13,10 @@ export function paginate(req,items,{size=10,key='page',anchor='results',focusId}
 // Keep full collections for calculations, exports and comparison selectors.
 export function renderPaged(req,res,view,locals){
   const plans={
-    library:[['norms','pageNorms',6,'page','results']],
+    library:[['norms','pageNorms',18,'page','results']],
     scopes:[['scopes','pageScopes',9,'page','results']],
     norm:[['norm.items','pageItems',10,'page','checklist']],
-    evaluation:[['evaluation.items','pageItems',15,'page','checklist']],
+    evaluation:[['evaluation.items','pageItems',100,'page','checklist']],
     dashboard:[['rows','pageRows',10,'norm_page','norm-results'],['gaps','pageGaps',10,'gap_page','gap-results']],
     history:[['history','pageHistory',10,'page','results']],
     'admin/catalog':[['rows','pageRows',15,'page','results']],

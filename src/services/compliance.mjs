@@ -1,5 +1,5 @@
 import {fail} from './auth.mjs';
-export const RULE_VERSION='iso-guia-29110-v1';
+export const RULE_VERSION='iso-guia-29110-v2-sequential';
 // Compare integer ratios before rounding: academic states never depend on presentation.
 export function calculate({total,C=0,P=0,NC=0,NA=0,fulfilledWithoutEvidence=0}){
   const values=[total,C,P,NC,NA,fulfilledWithoutEvidence];if(values.some(v=>!Number.isSafeInteger(v)||v<0)||C+P+NC+NA>total||fulfilledWithoutEvidence>C)throw fail(400,'INVALID_COUNTS','Conteos incompatibles.');

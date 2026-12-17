@@ -1,63 +1,34 @@
-<p class="muted compact-help">C = Cumple · P = Parcial · NC = No cumple · NA = No aplica. Selecciona para guardar; abre el detalle para consultar la tarea completa o añadir observaciones.</p>
-<div id="checklist"><%- include('pagination',{pager:pagination.pageItems,label:'Páginas de resultados'}) %></div>
-<% for(const s of evaluation.sections.filter(s=>pageItems.some(i=>i.section_id===s.id))){ %>
-<h2 class="process-title compact-process"><%= s.code %> · <%= s.name %></h2>
-<% for(const i of pageItems.filter(i=>i.section_id===s.id)){const response=i.response; %>
-<article id="item-<%= i.id %>" class="card response-card compact-response">
-  <div class="response-layout">
-    <h3 class="task-preview" title="<%= i.statement %>"><strong><%= i.code %></strong> · <%= i.statement %></h3>
-    <form data-response-form method="post" action="/evaluations/<%= evaluation.id %>/responses/<%= i.id %>">
-      <input type="hidden" name="_csrf" value="<%= csrf %>">
-      <input type="hidden" name="write_version" value="<%= evaluation.write_version %>">
-      <fieldset <%= canEdit?'':'disabled' %>>
-        <legend class="visually-hidden">Respuesta de <%= i.code %></legend>
-        <div class="radio-options">
-          <% for(const [v,label] of [['C','Cumple'],['P','Parcial'],['NC','No cumple'],['NA','No aplica']]){ %>
-          <label title="<%= label %>"><input type="radio" name="value" value="<%= v %>" aria-label="<%= label %>" <%= response?.value===v?'checked':'' %> required><span aria-hidden="true"><%= v %></span></label>
-          <% } %>
-        </div>
-        <details class="response-details">
-          <summary>Detalle y observación</summary>
-          <p class="task-description"><strong><%= i.code %></strong> · <%= i.statement %></p>
-          <p>Producto: <%= i.expected_product %><br>Rol orientativo: <%= i.responsible_role %></p>
-          <p>Fuente: <a href="<%= i.source_url %>" target="_blank" rel="noopener noreferrer"><%= i.source_locator||'Referencia oficial' %></a> · <%= i.verified?'Enunciado contrastado':'Verificación pendiente' %></p>
-          <div class="response-row">
-            <label>Responsable<input name="responsible" value="<%= response?.responsible||user.name %>" maxlength="160" required></label>
-            <label>Fecha<input type="date" name="response_date" value="<%= response?.response_date||new Date().toLocaleDateString('en-CA') %>" required></label>
-          </div>
-          <label>Observación (obligatoria para No aplica)<textarea name="observation" maxlength="8000"><%= response?.observation||'' %></textarea></label>
-          <label>Acción de mejora<textarea name="improvement_action" maxlength="4000"><%= response?.improvement_action||'' %></textarea></label>
-          <button class="secondary">Guardar respuesta y detalle</button>
-        </details>
-      </fieldset>
-      <div class="status-message" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-  <% if(response||canEdit){ %>
-  <details class="evidence-form" <%= response?'':'hidden' %>>
-    <summary>Evidencias (<%= response?.evidence.length||0 %>/5)</summary>
-    <ul class="evidence-list">
-      <% for(const ev of response?.evidence||[]){ %>
-      <li>
-        <% if(ev.type==='file'){ %><a href="/evidence/<%= ev.id %>/download"><%= ev.original_name %></a><% }else{ %><a href="<%= ev.url %>" rel="noopener noreferrer" target="_blank"><%= ev.url %></a><% } %> — <%= ev.description %>
-        <% if(canEdit){ %><form action="/evidence/<%= ev.id %>/remove" method="post"><input type="hidden" name="_csrf" value="<%= csrf %>"><input type="hidden" name="write_version" value="<%= evaluation.write_version %>"><button class="quiet">Retirar referencia</button></form><% } %>
-      </li>
-      <% } %>
-    </ul>
-    <% if(canEdit){ %>
-    <div class="compact-evidence-fields">
-      <form method="post" enctype="multipart/form-data" action="/evaluations/<%= evaluation.id %>/responses/<%= i.id %>/evidence">
-        <input type="hidden" name="_csrf" value="<%= csrf %>"><input type="hidden" name="write_version" value="<%= evaluation.write_version %>"><input type="hidden" name="kind" value="file">
-        <label>Archivo (PDF, PNG, JPEG o texto, máximo 10 MiB)<input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.txt,.md,.csv" required></label><label>Descripción<input name="description" maxlength="4000"></label><button class="secondary">Adjuntar archivo</button>
-      </form>
-      <form method="post" action="/evaluations/<%= evaluation.id %>/responses/<%= i.id %>/evidence">
-        <input type="hidden" name="_csrf" value="<%= csrf %>"><input type="hidden" name="write_version" value="<%= evaluation.write_version %>"><input type="hidden" name="kind" value="link">
-        <label>Enlace HTTP/HTTPS<input type="url" name="url" required maxlength="2048"></label><label>Descripción<input name="description" maxlength="4000"></label><button class="secondary">Guardar enlace</button>
-      </form>
+<%
+  const isBasicFlow=evaluation.norm_snapshot.code==='5-1-2';
+  const continuousCodes=new Set(['GP.2','GP.3']);
+  const sectionsWithItems=evaluation.sections.filter(section=>pageItems.some(item=>item.section_id===section.id));
+  const order=['GP.1','IS.1','IS.2','IS.3','IS.4','IS.5','IS.6','GP.4','GP.2','GP.3'];
+  const rank=new Map(order.map((code,index)=>[code,index]));
+  const primarySections=(isBasicFlow?sectionsWithItems.filter(section=>!continuousCodes.has(section.code)):sectionsWithItems).sort((a,b)=>(rank.get(a.code)??100)-(rank.get(b.code)??100));
+  const continuousSections=isBasicFlow?sectionsWithItems.filter(section=>continuousCodes.has(section.code)).sort((a,b)=>(rank.get(a.code)??100)-(rank.get(b.code)??100)):[];
+  const isSatisfied=item=>item.response?.value==='C'||(item.response?.value==='NA'&&/según aplicabilidad/i.test(item.statement));
+  const orderedItems=[...primarySections,...continuousSections].flatMap(section=>pageItems.filter(item=>item.section_id===section.id));
+  const firstActionable=orderedItems.find(item=>sequence?.[item.code]?.unlocked&&!isSatisfied(item));
+  const focusItem=pageItems.find(item=>String(item.id)===String(focusItemId));
+  const sectionForItem=item=>sectionsWithItems.find(section=>section.id===item?.section_id);
+  const openSection=(focusItem&&sectionForItem(focusItem))||sectionForItem(firstActionable);
+  const sectionStats=section=>{const items=pageItems.filter(item=>item.section_id===section.id),completed=items.filter(isSatisfied).length,answered=items.filter(item=>item.response?.value).length;return {items,completed,answered,total:items.length,percent:items.length?Math.round(completed/items.length*100):0};};
+%>
+<p class="muted compact-help">C = Cumple · P = Parcial · NC = No cumple · NA = No aplica. En el Perfil Básico, cada tarea habilita la siguiente según la secuencia. GP.2 y GP.3 son seguimiento continuo y no bloquean el flujo de IS.</p>
+<div class="workflow-layout" id="checklist">
+  <aside class="workflow-overview" aria-label="Navegación de fases">
+    <div class="workflow-overview-heading"><span>RUTA DE TRABAJO</span><strong data-current-phase-label><%= focusItem?.code||firstActionable?.code||'Revisión final' %></strong></div>
+    <nav class="phase-nav" aria-label="Fases de evaluación">
+      <% for(const section of primarySections){const stats=sectionStats(section); %><a href="#phase-<%= section.code %>" class="phase-nav-link <%= openSection?.code===section.code?'is-current':'' %>" data-phase-link data-phase-target="<%= section.code %>"><span class="phase-nav-index"><%= isBasicFlow?({'GP.1':1,'IS.1':2,'IS.2':3,'IS.3':4,'IS.4':5,'IS.5':6,'IS.6':7,'GP.4':8}[section.code]||'•'):'•' %></span><span class="phase-nav-copy"><strong><%= section.code %></strong><small><%= section.name %></small></span><span class="phase-nav-count" data-nav-count><%= stats.completed %>/<%= stats.total %></span></a><% } %>
+    </nav>
+    <% if(continuousSections.length){ %><div class="continuous-nav-block"><span>EN PARALELO</span><a href="#continuous-work" data-continuous-link>GP.2 + GP.3 <small>Seguimiento continuo</small></a></div><% } %>
+    <div class="workflow-total"><span>Ítems con respuesta</span><strong data-workflow-total><%= pageItems.filter(item=>item.response?.value).length %> / <%= pageItems.length %></strong></div>
+  </aside>
+  <div class="workflow-content">
+    <div class="workflow-current-banner"><div><span class="eyebrow">AVANCE POR FASE</span><strong data-next-task><%= focusItem?`Tarea seleccionada · ${focusItem.code}`:firstActionable?.code?`Siguiente tarea · ${firstActionable.code}`:'Flujo completo' %></strong></div><span>Elige una fase para revisar sus tareas</span></div>
+    <div class="phase-list" data-phase-list>
+      <% for(const section of primarySections){ %><%- include('evaluation-phase',{section,lane:'primary',stats:sectionStats(section),isOpen:openSection?.code===section.code,pageItems,evaluation,sequence,canEdit,canEvaluate,csrf,user,responsibleCandidates,isSatisfied,focusItem,firstActionable}) %><% } %>
+      <% if(continuousSections.length){const continuousItems=continuousSections.flatMap(section=>pageItems.filter(item=>item.section_id===section.id)),continuousCompleted=continuousItems.filter(isSatisfied).length,continuousPercent=continuousItems.length?Math.round(continuousCompleted/continuousItems.length*100):0; %><section class="continuous-group" id="continuous-work"><header><div><span class="continuous-kicker">SEGUIMIENTO PARALELO</span><h2>Gestión continua del proyecto</h2><p>Estas actividades acompañan la implementación y no detienen el avance de IS.</p></div><div class="continuous-summary"><span class="continuous-tag">GP.2 · GP.3</span><strong data-continuous-count><%= continuousCompleted %>/<%= continuousItems.length %> tareas cumplidas</strong><span class="continuous-progress-track" role="progressbar" aria-label="Tareas continuas cumplidas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<%= continuousPercent %>"><span data-continuous-bar style="width:<%= continuousPercent %>%"></span></span></div></header><div class="continuous-phases"><% for(const section of continuousSections){ %><%- include('evaluation-phase',{section,lane:'continuous',stats:sectionStats(section),isOpen:openSection?.code===section.code,pageItems,evaluation,sequence,canEdit,canEvaluate,csrf,user,responsibleCandidates,isSatisfied,focusItem,firstActionable}) %><% } %></div></section><% } %>
     </div>
-    <% } %>
-  </details>
-  <% } %>
-</article>
-<% }} %>
-<%- include('pagination',{pager:pagination.pageItems,label:'Páginas de resultados'}) %>
+  </div>
+</div>

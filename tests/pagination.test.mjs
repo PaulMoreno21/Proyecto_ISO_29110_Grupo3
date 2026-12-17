@@ -27,7 +27,7 @@ test('paginated HTML keeps all evaluation totals, deep links and scoped navigati
   const e=f.db.prepare('SELECT e.id FROM evaluations e JOIN norms n ON n.id=e.norm_id WHERE n.code=? ORDER BY e.id LIMIT 1').get('5-1-2');
   const evaluation=getEvaluation(f.db,e.id);
   const first=await (await client.request(`/evaluations/${e.id}`,{json:false})).text();
-  assert.equal((first.match(/class="card response-card compact-response"/g)||[]).length,15);
+  assert.equal((first.match(/class="card response-card compact-response step-card/g)||[]).length,evaluation.items.length);
   assert.ok(first.includes('/'+evaluation.items.length+'</strong>'));
   const last=evaluation.items.at(-1);
   const target=await (await client.request(`/evaluations/${e.id}?item=${last.id}`,{json:false})).text();
