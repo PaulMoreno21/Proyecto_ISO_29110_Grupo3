@@ -2,7 +2,7 @@
 
 ## Para qué sirve esta aplicación
 
-ISO-Guía 29110 le ayuda a conocer la familia de normas ISO/IEC 29110 y a revisar qué tanto las aplica una organización o un proyecto. Puede consultar una biblioteca con las catorce partes de la familia, evaluar las prácticas ítem por ítem, adjuntar evidencias y ver el resultado en un tablero. Cada organización o proyecto guarda sus propias respuestas y su historial.
+ISO-Guía 29110 le ayuda a conocer la familia de normas ISO/IEC 29110 y a revisar qué tanto la aplica una organización o un proyecto. Puede consultar la biblioteca de catorce partes. Las cuatro guías de perfil permiten evaluar prácticas ítem por ítem y adjuntar evidencias; las otras diez partes informativas tienen listas de revisión para dejar constancia de lectura. El tablero presenta ambos avances por separado. Cada ámbito conserva sus evaluaciones, revisiones e historial.
 
 Tenga en cuenta que el porcentaje que calcula la aplicación es una autoevaluación académica: sirve para saber dónde está y qué falta, pero no reemplaza una certificación formal.
 
@@ -69,16 +69,18 @@ Junto a cada enlace se indica el tipo de acceso, el resultado de la última veri
 
 ![Ficha del Perfil Básico.](capturas/ficha.png)
 
-La lista del Perfil Básico tiene sus 67 tareas, organizadas por proceso y actividad. Los 13 ítems mínimos que menciona la guía del curso están dentro de las tareas equivalentes, para no contarlos dos veces.
+Las cuatro guías de perfil (Entrada, Básico, Intermedio y Avanzado) son evaluables en la aplicación. El Perfil Básico tiene 67 tareas GP/IS, organizadas por proceso y actividad; los 13 ítems mínimos de la guía del curso están integrados en sus tareas equivalentes. Las guías de Entrada, Intermedio y Avanzado tienen cinco ítems propios cada una en esta versión académica: esos ítems no representan una transcripción exhaustiva de todas las tareas oficiales de sus guías.
+
+Las otras diez partes de la familia son informativas y revisables. Cada una muestra una lista de cinco puntos redactados por el equipo para dejar constancia de lectura. Esa revisión se marca como revisado o pendiente, con usuario y fecha. No se crea una evaluación de cumplimiento para esas partes y la revisión no suma ni resta puntaje.
 
 ## Crear y responder una evaluación
 
-Con el ámbito ya seleccionado, abra la ficha de la norma y elija una opción:
+Con el ámbito ya seleccionado, abra la ficha de una guía de perfil evaluable y elija una opción:
 
-- Crear nueva evaluación: copia la lista vigente y empieza desde cero.
+- Iniciar evaluación: copia la lista vigente y empieza desde cero.
 - Abrir última evaluación: continúa la que ya existe.
 
-Desde la ficha solo necesita dos clics para responder un ítem: uno para abrir la evaluación y otro para elegir la respuesta.
+Desde la ficha de una evaluación existente solo necesita dos clics para abrirla y marcar una respuesta. En el Perfil Básico, la lista se organiza como una ruta de tareas: una tarea se puede editar después de completar el paso previo. Las actividades GP.2 y GP.3 acompañan el trabajo de IS y no bloquean el avance de las fases IS siguientes. El cierre GP.4 depende de que se complete IS.6. Una respuesta parcial o No cumple no libera el siguiente paso; No aplica lo libera solo cuando la propia tarea lo declara aplicable según el contexto.
 
 Cada ítem se responde con una de cuatro opciones: Cumple (C), Parcial (P), No cumple (NC) o No aplica (NA). Al elegirla, la respuesta se guarda sola y aparece una confirmación debajo. Si el navegador tiene JavaScript desactivado, use el botón Guardar respuesta y detalle.
 
@@ -109,9 +111,15 @@ La aplicación guarda la evidencia, pero no puede saber si es suficiente: eso lo
 
 Las evidencias solo se pueden retirar mientras la evaluación está en borrador. Si una corrección comparte un archivo con la evaluación anterior, retirarlo de la corrección no lo borra de la anterior. Si aparece un mensaje de falta de espacio o de archivo no disponible, comuníquese con el administrador.
 
+## Revisar una parte informativa
+
+En la ficha de una parte marcada **Revisable**, seleccione el ámbito y pulse **Abrir lista de revisión**. Marque cada punto como revisado después de consultar el contenido asociado. La pantalla muestra el porcentaje y quién/cuándo hizo cada marca. Puede desmarcar un punto si lo necesita volver a revisar.
+
+Las revisiones documentales no crean evaluaciones, no tienen respuestas C/P/NC/NA y no afectan el porcentaje de cumplimiento, las brechas, los reportes ni la comparación de evaluaciones. La comparación del historial se reserva para las cuatro guías de perfil evaluables.
+
 ## Leer el tablero
 
-El tablero resume el estado de un ámbito para una familia de normas. Toma la evaluación más reciente de cada norma (no suma versiones antiguas) y muestra el porcentaje de cumplimiento, cuántas normas se han evaluado, los ítems sin responder y la lista de brechas, es decir, los ítems en Parcial o No cumple.
+El tablero resume el estado de un ámbito para una familia de normas. El porcentaje ponderado, las normas evaluadas, los ítems sin responder y las brechas consideran únicamente documentos evaluables. En indicadores separados muestra cuántas normas informativas tienen revisión y el porcentaje de ítems revisados. Las barras verdes identifican evaluaciones y las azules, revisiones documentales. El registro más reciente de cada evaluación alimenta los indicadores; las revisiones no se combinan con el puntaje.
 
 ![Tablero de estado.](capturas/tablero.png)
 

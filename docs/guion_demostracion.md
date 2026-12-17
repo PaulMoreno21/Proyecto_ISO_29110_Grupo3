@@ -5,9 +5,9 @@ En la defensa hay que explicar todo el proyecto, pero sobre todo la aplicación 
 | Tiempo | Quién | Qué se presenta | Diapositivas |
 | --- | --- | --- | --- |
 | 0:00–2:45 | Anabel Dávila (GP) | Problema, alcance, arquitectura y cómo gestionamos el proyecto | s1, s2, s3, s3b |
-| 2:45–4:50 | Paul Moreno (LT) | Demostración: biblioteca, ficha y evaluación con evidencia | s4, s5 |
+| 2:45–4:50 | Paul Moreno (LT) | Demostración: biblioteca, ficha, revisión informativa y evaluación | s4, s5 |
 | 4:50–7:00 | Diana Guerra (DIS) | Tablero, historial, corrección y exportación | s6, s7 |
-| 7:00–9:15 | Simone Medina (AN) | Pruebas, autoevaluación antes/después y conclusiones | s8, s9, s10 |
+| 7:00–9:15 | Simone Medina (AN) | Evidencias de calidad, autoevaluación antes/después y conclusiones | s8, s9, s10 |
 | 9:15–10:00 | Todo el equipo | Preguntas y cierre | s11 |
 
 La guía pide que cada integrante participe en la exposición y demuestre su aporte con commits; con este reparto hablan los cuatro.
@@ -28,7 +28,7 @@ La guía pide que cada integrante participe en la exposición y demuestre su apo
 
 Idea central: «Las normas ISO/IEC 29110 están hechas para equipos pequeños como el nuestro, pero leerlas no dice si un proyecto las aplica. Construimos una herramienta que las reúne y permite evaluarse con evidencias».
 
-- Alcance: las 14 partes de la familia, los 7 módulos de la guía y el Perfil Básico completo, con 67 tareas.
+- Alcance: las 14 partes y los 7 módulos de la guía. Las cuatro guías de perfil son evaluables; el Perfil Básico contiene 67 tareas GP/IS. Las otras diez partes informativas tienen listas de revisión sin puntaje.
 - Arquitectura: tres capas (vistas, servicios y datos) y SQLite, que viene dentro de Node.js y no necesita otro servidor.
 
 ### 2. Cómo gestionamos el proyecto (Anabel)
@@ -45,18 +45,18 @@ Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras pro
 ### 3. Demostración de la aplicación (Paul, pasos 1 a 5; Diana, paso 6)
 
 1. Entrar con docente@iso-guia.local y seleccionar el ámbito en Organizaciones y proyectos.
-2. En la biblioteca, buscar «Básico» y abrir la ficha. Mostrar la edición, el texto propio, los enlaces y el botón «Consultar en la fuente». Explicar que no guardamos copias de normas de pago.
-3. Abrir la última evaluación y marcar un ítem como Parcial. Mostrar que se guarda solo y que el porcentaje de arriba cambia al instante. Abrir «Detalle y observación» y escribir una acción de mejora. Pasar a la página 2 para mostrar que la lista va de 15 en 15 ítems.
-4. Marcar un ítem como No aplica para mostrar que el sistema pide justificación.
-5. Adjuntar una evidencia (por ejemplo, seed/evidence/ejemplo_prueba.md) y señalar el producto y el rol que indica cada ítem.
-6. Abrir el tablero: explicar la fórmula 100 × (C + 0,5 × P) / (T − NA), el estado y la lista de brechas.
+2. En la biblioteca, buscar una parte informativa y abrir su ficha. Mostrar **Lista de revisión** y explicar que deja constancia de lectura con responsable y fecha, sin C/P/NC/NA ni efecto en el puntaje. Luego buscar «Básico» y mostrar su ficha y enlace oficial.
+3. Abrir la última evaluación del Perfil Básico y marcar un ítem como Parcial. Mostrar que se guarda y que el porcentaje cambia. Abrir «Detalle y observación» y escribir una acción de mejora. Explicar que las tareas de este perfil se habilitan según su secuencia GP/IS; las listas se presentan en páginas de 15 ítems.
+4. Marcar un ítem como No aplica para mostrar que el sistema pide justificación. Señalar cómo se colapsa una tarea cumplida.
+5. Adjuntar una evidencia (por ejemplo, seed/evidence/ejemplo_prueba.md) y señalar el producto y el rol que indica cada ítem. La evidencia se adjunta a respuestas evaluables.
+6. Abrir el tablero: explicar la fórmula 100 × (C + 0,5 × P) / (T − NA), el estado y las brechas. Mostrar por separado el avance azul de revisión documental, que no se agrega al cumplimiento.
 
 ### 4. Historial, pruebas y autoevaluación (Diana, pasos 1 a 3; Simone, pasos 4 a 6)
 
 1. En Historial, comparar la evaluación #3 (antes, 41,04 %) con la #4 (después, 67,16 %). Señalar el resumen «27 de 67 ítems cambiaron», pulsar «Ver solo los cambios» y mostrar un ítem que pasó de No cumple a Cumple.
 2. Explicar que una evaluación cerrada ya no se puede modificar, y que para corregirla se crea una versión nueva vinculada.
 3. Exportar el PDF y abrirlo.
-4. Pruebas: 40 automatizadas y 5 recorridos en el navegador. Desde un clon pasamos de 0/33 a 33/33. Además probamos la instalación desde cero, el respaldo, Docker y el instalador para Windows (10 comprobaciones). Con la paginación, la lista de 300 ítems bajó de 2,3 s a 0,56 s y cerramos el último defecto abierto.
+4. Calidad: la última medición documentada (15-dic-2026) registró 40/40 pruebas automatizadas, 5/5 recorridos E2E y 10/10 comprobaciones del instalador. Son resultados históricos: la implementación posterior de revisión/secuencia requiere una nueva corrida antes de declarar validada la rama actual.
 5. Lo que falta: 9 prácticas de gestión en No cumple (actas, aprobaciones y aceptación), probar el instalador en otra computadora y subir la cobertura de ramas de 77 % a 80 %.
 6. Si hay tiempo, mostrar en Administración cómo se agrega una norma sin tocar el código.
 
@@ -68,6 +68,9 @@ Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras pro
 | ¿Por qué si todo es NA no sale 100 %? | Porque no hay nada que medir: el denominador sería cero y el estado es «No aplica» |
 | ¿Tener evidencia significa que se cumple? | No. El sistema guarda la evidencia, pero decidir si es suficiente le corresponde a quien evalúa |
 | ¿Qué pasa con un reporte si cambia el catálogo? | No cambia: el reporte guarda una copia de sus datos y su huella SHA-256 |
+| ¿Por qué algunas partes se revisan y otras se evalúan? | Las cuatro guías de perfil sirven para evaluar prácticas; las otras diez partes son informativas. Su checklist registra lectura, sin cumplimiento, brechas ni comparación |
+| ¿Las cuatro guías tienen el mismo nivel de detalle? | No. El Perfil Básico contiene las 67 tareas GP/IS; las otras tres guías tienen cinco ítems académicos propios cada una y no son listas exhaustivas |
+| ¿La revisión de una parte informativa afecta el puntaje? | No. Se muestra como avance documental independiente y queda fuera de la comparación de evaluaciones |
 | ¿Se puede modificar una evaluación cerrada? | No; la base de datos lo impide con triggers. Se crea una corrección vinculada |
 | ¿Por qué SQLite y no MySQL? | Una empresa pequeña tiene pocos usuarios a la vez y le conviene una instalación sin servidor de base de datos |
 | ¿Cómo protegen las evidencias? | Se valida el tipo de archivo, se guarda con nombre aleatorio y solo se descarga con permiso |

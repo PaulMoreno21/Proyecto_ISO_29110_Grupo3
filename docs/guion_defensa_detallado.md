@@ -4,6 +4,8 @@ Preparado por Paul Moreno. La guía de la actividad pide una presentación y dem
 
 **Toda la defensa se realiza navegando por la aplicación.** Cada paso indica qué pulsar, qué decir y qué comprobar. La gestión del proyecto se explica desde sus evaluaciones, responsables, evidencias, brechas e historial.
 
+**Distinción vigente de listas:** las cuatro guías de perfil (Entrada, Básico, Intermedio y Avanzado) son evaluables. Solo el Perfil Básico tiene sus 67 tareas GP/IS completas; los otros tres perfiles usan cinco ítems académicos cada uno, no exhaustivos. Las otras diez partes informativas se consultan con una lista binaria de revisión, que registra responsable y fecha, sin evidencias, puntaje, brechas ni comparación. Al mostrar cualquier función, explicar el modo que corresponda.
+
 Distribución: siete minutos por integrante, 28 minutos en total. Las preguntas van después. Ensayar con cronómetro para superar los 25 minutos de explicación y demostración.
 
 Completar [Nombre 1], [Nombre 2], [Nombre 3] y [Nombre 4] con nombres reales. Los textos entre comillas son frases para decir mientras se muestra la pantalla. No leerlos de corrido: señalar el dato o realizar el clic correspondiente.
@@ -110,11 +112,11 @@ Para mantener el recorrido en la aplicación, señalar el botón y su destino si
 
 ### 5:30–7:00 · Perfiles y estructura de la ficha
 
-**Paso 9. Hacer:** señalar **Perfiles relacionados** y el panel **Evalúa esta norma**.
+**Paso 9. Hacer:** señalar **Perfiles relacionados** y el panel lateral. En 5-1-2 muestra la acción **Iniciar evaluación**; para una parte informativa como 1-1, abrir su ficha desde la biblioteca y mostrar **Abrir lista de revisión**.
 
 **Decir:**
 
-> “La ficha relaciona el documento con los perfiles a los que sirve. La evaluación se realiza sobre un ámbito: una organización o un proyecto. Sus respuestas no se mezclan con las de los demás.”
+> “La ficha relaciona el documento con los perfiles a los que sirve. En las guías de perfil se evalúa el ámbito; en las partes informativas se puede dejar constancia de lectura en la lista revisable. Esta revisión no es una evaluación de conformidad y no suma al porcentaje.”
 
 **Paso 10. Hacer:** bajar a **Estructura de la lista** y señalar un apartado GP y otro IS.
 
@@ -123,6 +125,8 @@ Para mantener el recorrido en la aplicación, señalar el botón y su destino si
 > “Aquí vemos cómo se descompone la revisión en actividades e ítems. En el Básico distinguimos Gestión del Proyecto e Implementación de Software. Cada ítem se podrá responder, asignar a un responsable y respaldar con evidencia.”
 
 Señalar un enunciado concreto y explicar qué producto permitiría revisarlo, sin afirmar que el equipo ya lo tiene aprobado.
+
+Si se abre una lista revisable, explicar la marca **Revisado/Pendiente** y dónde se conserva el usuario y la fecha; no buscar evidencia ni puntaje en ese flujo. Volver a 5-1-2 para la demostración de C/P/NC/NA y evidencias.
 
 **Transición:**
 
@@ -162,7 +166,7 @@ Pulsar **Guardar ámbito**.
 
 **Comprobar:** vuelve a la biblioteca. Buscar **Perfil Básico**, pulsar **Buscar** y abrir **Ver ficha**.
 
-**Paso 14. Hacer:** comprobar que la ficha muestra **Demo defensa 01** como ámbito seleccionado. Pulsar **Crear nueva evaluación**.
+**Paso 14. Hacer:** comprobar que la ficha muestra **Demo defensa 01** como ámbito seleccionado. Pulsar **Iniciar evaluación** (o **Abrir última evaluación**).
 
 **Decir:**
 
@@ -258,11 +262,13 @@ Señalar también el formulario **Enlace HTTP/HTTPS** y **Guardar enlace** para 
 
 ### 14:00–16:00 · Explicar el cálculo desde la evaluación
 
-**Paso 23. Hacer:** subir al encabezado de la evaluación con **Ctrl+Inicio**. Señalar **Cumplimiento**, **Ítems revisados**, **Aplicables** y **C sin evidencia**.
+**Paso 23. Hacer:** subir al encabezado de la evaluación con **Ctrl+Inicio**. Señalar **Cumplimiento** e **Ítems revisados**; mencionar los conteos auxiliares que realmente aparezcan en la versión presentada.
 
 **Decir:**
 
 > “Los indicadores corresponden a este proyecto y a esta copia de la norma. Cumple aporta un punto, Parcial medio punto y No cumple cero. Los No aplica se excluyen del denominador, pero los ítems sin responder siguen formando parte del total.”
+
+La lista de revisión de las partes informativas se explica aparte: su progreso no entra en esta fórmula ni en una comparación de evaluaciones.
 
 **Paso 24. Hacer:** leer el total y los conteos reales de la pantalla. Explicar oralmente el cálculo usando las cuatro respuestas recién guardadas: un C, un P, un NC y un NA.
 
@@ -474,3 +480,7 @@ Si preguntan por tecnología, explicar oralmente desde esta pantalla: la interfa
 ## Ensayo
 
 Ensayar una vez con los dos navegadores y el mismo recorrido de clics. Cronometrar aproximadamente siete minutos por persona y 28 en total, sin preguntas. Si se termina antes de 25 minutos, ampliar dentro de la aplicación la interpretación de un ítem, una evidencia, una brecha o una comparación preparada. Evitar leer las frases deprisa o rellenar tiempo esperando cargas. Todos deben poder explicar el proyecto aunque otro integrante tenga el ratón.
+
+## Vigencia de las cifras de pruebas
+
+La última medición detallada en `docs/informe_pruebas.md` corresponde al 15-dic-2026: 40 pruebas automatizadas, 5 recorridos E2E y 10 comprobaciones del instalador aprobadas. Los cambios posteriores de modo revisable/evaluable y secuencia GP/IS aún requieren una nueva corrida; durante la defensa se debe presentar esa cifra como antecedente, no como validación de la rama vigente.
