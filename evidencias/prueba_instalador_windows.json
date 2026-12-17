@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-17T15:39:07.765Z",
+  "at": "2026-12-17T17:14:05.121Z",
   "platform": "win32",
   "node": "v24.19.0",
-  "work": "artifacts/installers/test-oGmCqj",
+  "work": "artifacts/installers/test-UA2mV2",
   "results": [
     {
       "name": "Instalación desde ZIP, sin Node/npm en PATH y en ruta con espacios y tilde",
@@ -50,8 +50,18 @@
     "Creación y apertura visual de accesos de escritorio y menú Inicio en otra sesión de Windows"
   ],
   "artifact": "entregables/ISO-Guia-29110-Windows-x64.zip",
-  "sha256": "8e9d7f9ea3ae85d3f8a0f35ba7b4092b68fe9d7cc3d346d97ec595b40124c664",
-  "bytes": 38829066,
+  "sha256": "bdbbe5c0a85a5246b678b86858624684a3b8c70cd9189a8521f2b257257fa1fa",
+  "bytes": 38829317,
+  "unitTests": {
+    "command": "node --test --experimental-test-coverage tests/*.test.mjs",
+    "passed": 47,
+    "failed": 0,
+    "coverage": {
+      "lines": 98.06,
+      "branches": 76.27,
+      "functions": 84.24
+    }
+  },
   "browserTests": {
     "command": "npm run test:e2e",
     "passed": 5,

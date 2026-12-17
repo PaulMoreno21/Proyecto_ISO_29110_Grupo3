@@ -28,7 +28,7 @@ El sistema puede ejecutarse desde el código fuente con Node.js, en Docker Compo
 
 ## Verificación
 
-Resultados actuales de las pruebas: 44/44 pruebas de unidad e integración, 5/5 recorridos E2E y 10/10 comprobaciones del paquete Windows aprobados. La cobertura es 98,06 % de líneas, 76,01 % de ramas y 84,24 % de funciones. La meta interna de cobertura de ramas es 80 % y sigue pendiente. El servicio de cálculo de cumplimiento alcanza 100 % de ramas.
+Resultados actuales de las pruebas: 47/47 pruebas de unidad e integración, 5/5 recorridos E2E y 10/10 comprobaciones del paquete Windows aprobados. La cobertura es 98,06 % de líneas, 76,27 % de ramas y 84,24 % de funciones. La meta interna de cobertura de ramas es 80 % y sigue pendiente. El servicio de cálculo de cumplimiento alcanza 100 % de ramas.
 
 El ensayo de rendimiento disponible es anterior a la ejecución actual; la lista paginada de 300 ítems registró un máximo inferior a dos segundos en ese ensayo. La instalación automatizada del paquete se realizó en el entorno Windows de desarrollo y falta repetirla en otro equipo.
 

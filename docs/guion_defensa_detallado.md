@@ -483,4 +483,4 @@ Ensayar una vez con los dos navegadores y el mismo recorrido de clics. Cronometr
 
 ## Vigencia de las cifras de pruebas
 
-La validación actual registrada en `docs/informe_pruebas.md` cuenta con 44 pruebas automatizadas, 5 recorridos E2E y 10 comprobaciones del instalador aprobadas. La cobertura de ramas es 76,01 %, por debajo de la meta interna de 80 %. En la defensa se debe comunicar esta limitación junto con los resultados aprobados.
+La validación actual registrada en `docs/informe_pruebas.md` cuenta con 47 pruebas automatizadas, 5 recorridos E2E y 10 comprobaciones del instalador aprobadas. La cobertura de ramas es 76,27 %, por debajo de la meta interna de 80 %. En la defensa se debe comunicar esta limitación junto con los resultados aprobados.

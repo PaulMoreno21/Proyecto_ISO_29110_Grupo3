@@ -116,9 +116,9 @@
    "id": "s8",
    "title": "Calidad técnica comprobada",
    "bullets": [
-    "Desde un clon: 0/33 → 33/33; hoy 40/44 pruebas y 5/5 recorridos",
-    "Instalador para Windows sin Node ni Docker: 10/10 comprobaciones",
-    "RNF-04: con la lista paginada, 300 ítems cargan en 0,56 s (antes 2,3 s)"
+    "47/47 pruebas unitarias y 5/5 recorridos E2E aprobados",
+    "Cobertura: 98,06 % de líneas, 84,24 % de funciones y 76,27 % de ramas",
+    "Instalador Windows: 10/10 comprobaciones; falta validarlo en otro equipo"
    ],
    "image": null,
    "speaker": 4,
@@ -129,9 +129,9 @@
    "id": "s9",
    "title": "Nos evaluamos con nuestro sistema",
    "bullets": [
-    "Perfil Básico del proyecto: 41,04 % → 67,16 % (GP 36,5 → 50; IS 43,9 → 78)",
-    "5 defectos corregidos: src/data sin versionar, Node, 80 ítems, pruebas, textos",
-    "Pendiente: 9 NC de gestión (actas, aprobaciones y aceptación)"
+    "Autoevaluación del Perfil Básico: 41,04 % → 67,16 % (GP 36,5 → 50; IS 43,9 → 78)",
+    "El tablero separa el avance revisable del puntaje de las guías evaluables",
+    "Las tareas del Perfil Básico siguen una secuencia; GP.2 y GP.3 acompañan en paralelo"
    ],
    "image": "docs/capturas/ciclo_comparacion.png",
    "speaker": 4,
@@ -142,9 +142,9 @@
    "id": "s10",
    "title": "Conclusiones y trabajo futuro",
    "bullets": [
-    "M1 a M7 implementados y probados; 24 defectos cerrados",
-    "Cálculo según la fórmula y estados de la guía",
-    "Futuro: despliegue institucional, más normas y cobertura ≥ 80 %"
+    "M1 a M7 implementados; informes y evidencia actualizados",
+    "47/47 pruebas unitarias, 5/5 E2E y 10/10 comprobaciones del instalador",
+    "Pendiente: llegar al 80 % de cobertura de ramas y probar en otro equipo"
    ],
    "image": null,
    "speaker": 4,

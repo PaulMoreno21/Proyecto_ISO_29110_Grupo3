@@ -38,7 +38,7 @@ Fuente: guía de la actividad (12 páginas). Relaciona cada requisito y criterio
 | Listas M4 | 20 % | RF-05–08; 82 ítems evaluables, 50 puntos revisables y evidencias para respuestas evaluables |
 | Tablero M5 | 15 % | RF-09–12; fórmula de la guía, estados automáticos, gráficos y brechas |
 | Reportes/admin M6–M7 | 10 % | RF-13–15; PDF/CSV, CRUD de contenido y usuarios por rol |
-| Calidad técnica | 10 % | Arquitectura por capas, 44 pruebas automatizadas, 5 recorridos E2E, 10 comprobaciones del instalador Windows, README e informes actuales; la cobertura de ramas es 76,01 % frente a la meta interna de 80 % |
+| Calidad técnica | 10 % | Arquitectura por capas, 47 pruebas automatizadas, 5 recorridos E2E, 10 comprobaciones del instalador Windows, README e informes actuales; la cobertura de ramas es 76,27 % frente a la meta interna de 80 % |
 | Evidencias ISO/IEC 29110 | 10 % | Carpeta evidencias/ e informe de pruebas |
 | Presentación | 5 % | Presentación PPTX/PDF y guion de 10 minutos |
 

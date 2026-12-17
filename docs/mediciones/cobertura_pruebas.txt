@@ -1,8 +1,8 @@
 Resultados actuales de node --test --experimental-test-coverage tests/*.test.mjs
 
-Tests: 44 aprobadas, 0 fallidas.
-Cobertura global: líneas 98,06 %; ramas 76,01 %; funciones 84,24 %.
-Meta interna para cobertura de ramas: 80 % (no alcanzada).
+Tests: 47 aprobadas, 0 fallidas.
+Cobertura global: líneas 98,06 %; ramas 76,27 %; funciones 84,24 %.
+Meta interna para cobertura de ramas: 80 % (no alcanzada; faltan 3,73 puntos porcentuales).
 src/services/compliance.mjs: 100 % de ramas.
 
 Módulos con cobertura de ramas más baja:

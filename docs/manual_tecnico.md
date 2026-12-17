@@ -155,7 +155,7 @@ Si no se puede verificar el proceso desde ese equipo, el comando se niega a cont
 
 | Comando | Qué hace |
 | --- | --- |
-| npm test | Ejecuta las 44 pruebas automatizadas |
+| npm test | Ejecuta las 47 pruebas automatizadas |
 | npm run test:e2e | Recorre la aplicación en el navegador (5 recorridos) |
 | npm run test:installer:windows | Instala el ZIP de Windows en una carpeta de prueba y aplica sus 10 comprobaciones (solo en Windows) |
 | npm run test:performance | Mide tiempos de carga con datos sintéticos |

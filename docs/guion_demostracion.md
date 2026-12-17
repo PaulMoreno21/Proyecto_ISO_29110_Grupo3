@@ -56,7 +56,7 @@ Esta es una de las preguntas que suelen hacer. Hay que contarlo con nuestras pro
 1. En Historial, comparar la evaluación #3 (antes, 41,04 %) con la #4 (después, 67,16 %). Señalar el resumen «27 de 67 ítems cambiaron», pulsar «Ver solo los cambios» y mostrar un ítem que pasó de No cumple a Cumple.
 2. Explicar que una evaluación cerrada ya no se puede modificar, y que para corregirla se crea una versión nueva vinculada.
 3. Exportar el PDF y abrirlo.
-4. Calidad: la ejecución actual registra 44/44 pruebas unitarias, 5/5 recorridos E2E y 10/10 comprobaciones del instalador. La cobertura es 98,06 % de líneas, 84,24 % de funciones y 76,01 % de ramas; ramas queda 3,99 puntos bajo la meta interna del 80 %.
+4. Calidad: la ejecución actual registra 47/47 pruebas unitarias, 5/5 recorridos E2E y 10/10 comprobaciones del instalador. La cobertura es 98,06 % de líneas, 84,24 % de funciones y 76,27 % de ramas; ramas queda 3,73 puntos bajo la meta interna del 80 %.
 5. Pendientes: validar el instalador en otra computadora y ampliar la cobertura de ramas hasta 80 %. La revisión informativa no altera el puntaje; las tareas GP e IS del Perfil Básico avanzan en secuencia y GP.2/GP.3 continúan en paralelo.
 6. Si hay tiempo, mostrar en Administración cómo se agrega una norma sin tocar el código.
 

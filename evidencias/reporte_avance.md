@@ -16,7 +16,7 @@
 | Construcción | M1–M7; biblioteca y mapa; guías de perfil evaluables; listas documentales revisables; tablero separado; roles de equipo; secuencia de tareas GP/IS; mejoras de navegación y temas | Implementado en la rama indicada |
 | Contenido | 14 partes; Perfil Básico con 67 tareas GP/IS y 13 mínimos integrados; Entrada, Intermedio y Avanzado con 5 ítems académicos cada uno; 10 partes informativas con 5 puntos de revisión cada una | Implementado; las listas de los perfiles distintos al Básico no se presentan como exhaustivas |
 | Instalador | ZIP Windows reconstruido para el código vigente; huella SHA-256 actualizada | Generado y revisado en la rama |
-| Pruebas | 44/44 pruebas unitarias, 5/5 recorridos E2E, 10/10 comprobaciones del instalador; cobertura 98,06 % de líneas, 84,24 % de funciones y 76,01 % de ramas | Ejecutado sobre la implementación actual; ramas está 3,99 puntos porcentuales bajo la meta interna del 80 % |
+| Pruebas | 47/47 pruebas unitarias, 5/5 recorridos E2E, 10/10 comprobaciones del instalador; cobertura 98,06 % de líneas, 84,24 % de funciones y 76,27 % de ramas | Ejecutado sobre la implementación actual; ramas está 3,73 puntos porcentuales bajo la meta interna del 80 % |
 | Evidencia de la implementación vigente | Tabla de trazabilidad en los informes, esquema de modos separado y manifiesto que identifica las capturas históricas | Incorporada; las capturas nuevas de interfaz siguen pendientes |
 | Documentación de cierre | Informe técnico, matriz, manuales, informe de pruebas, evidencia de cambio y presentación alineados con la implementación | Actualizados y regenerados el 17-dic-2026 |
 
@@ -31,7 +31,7 @@
 
 | Pendiente | Responsable / evidencia esperada | Estado |
 | --- | --- | --- |
-| Ampliar la cobertura de ramas de 76,01 % a la meta interna del 80 % | Equipo; nueva medición en `docs/informe_pruebas.md` | Abierto |
+| Ampliar la cobertura de ramas de 76,27 % a la meta interna del 80 % | Equipo; nueva medición en `docs/informe_pruebas.md` | Abierto |
 | Actualizar capturas del sistema con el flujo vigente | Equipo; `docs/capturas/manifest.json` | Abierto; la aplicación no se inició durante esta actualización documental |
 | Revisar el PR #1 y resolver comentarios | Equipo | Abierto |
 | Registrar la aceptación formal del docente | Cliente/docente; `acta_aceptacion.md` | Pendiente de aprobación del cliente |
