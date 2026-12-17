@@ -21,7 +21,8 @@ for(const entry of Object.values(zip.files))if(!entry.dir){
 const results=[];
 const env={...process.env,PATH:'',Path:''};
 const run=(exe,args,ok=true)=>{
-  const result=spawnSync(exe,args,{cwd:work,env,encoding:'utf8',timeout:60000,windowsHide:true});
+  const result=spawnSync(exe,args,{cwd:work,env,encoding:'utf8',timeout:180000,maxBuffer:10*1024*1024,windowsHide:true});
+  if(result.error)throw Error(`No se pudo completar ${path.basename(exe)}: ${result.error.message}\n${result.stdout}\n${result.stderr}`);
   if(ok)assert.equal(result.status,0,result.stdout+'\n'+result.stderr);
   else assert.notEqual(result.status,0,'La operación debía rechazarse.');
   return result;

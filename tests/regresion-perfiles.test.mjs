@@ -6,13 +6,14 @@ import {one} from '../src/data/database.mjs';
 import {seedSelfEvaluation} from '../scripts/seed.mjs';
 import {evaluationResult,sequenceState} from '../src/services/evaluation-sequence.mjs';
 
-// DEF-21: el orden de pasos del Perfil Básico es una guía; no descuenta respuestas del porcentaje.
-test('step order is advisory and keeps the course compliance formula',()=>{
+// Las evaluaciones nuevas bloquean tareas fuera de secuencia; los registros históricos conservan su resultado.
+test('ordered tasks unlock sequentially and historical scores keep the course formula',()=>{
   const self=JSON.parse(fs.readFileSync(new URL('../seed/autoevaluacion.json',import.meta.url),'utf8'));
   const items=self.items.map((item,index)=>({id:index+1,code:item.code,sort_order:index,statement:'',response:{value:item.before.value}}));
-  const states=sequenceState(items,'5-1-2');
-  assert.ok(Object.values(states).some(state=>!state.unlocked),'debe haber pasos con orden pendiente');
-  assert.equal(evaluationResult(items,'5-1-2').percent.toFixed(2),'41.04');
+  const states=sequenceState(items,'5-1-2','ordered');
+  assert.equal(states['GP.1.1'].unlocked,true);
+  assert.equal(states['GP.1.2'].unlocked,false);
+  assert.equal(evaluationResult(items,'5-1-2','historical').percent.toFixed(2),'41.04');
 });
 
 // DEF-21: la carga de demostración da permiso de evaluador a los evaluadores y deja al consultor en solo lectura.

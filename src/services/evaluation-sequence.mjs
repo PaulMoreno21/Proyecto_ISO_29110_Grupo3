@@ -12,9 +12,9 @@ export function workflowSectionOrder(sections,normCode){
 
 // Perfil Básico: Planning is a prerequisite for SI initiation; PM execution/control
 // run alongside implementation; project closure follows software product assembly.
-export function sequenceState(items,normCode){
+export function sequenceState(items,normCode,workflowMode="ordered"){
   const states={};
-  if(normCode!=='5-1-2'){
+  if(workflowMode==='historical'||normCode!=='5-1-2'){
     for(const item of items)states[item.code]={unlocked:true,prerequisiteCodes:[]};
     return states;
   }
@@ -47,11 +47,12 @@ export function sequenceState(items,normCode){
   return states;
 }
 
-// El orden de pasos es una guía: avisa qué conviene completar antes, pero no bloquea ni descuenta respuestas.
-// El porcentaje sigue la fórmula de la guía de la asignatura sobre todas las respuestas registradas.
-export function effectiveEvaluationItems(items){return items;}
-export function evaluationResult(items){return fromItems(items);}
+export function effectiveEvaluationItems(items,normCode,workflowMode="ordered"){const states=sequenceState(items,normCode,workflowMode);return items.map(item=>states[item.code]?.unlocked?item:{...item,response:null});}
+export function evaluationResult(items,normCode,workflowMode="ordered"){return fromItems(effectiveEvaluationItems(items,normCode,workflowMode));}
 
 export function assertStepUnlocked(e,itemId){
+  if(e.norm_snapshot?.workflowMode==='historical')return;
   const item=e.items.find(candidate=>candidate.id===itemId);if(!item)throw fail(404,'NOT_FOUND','Ítem ajeno a la evaluación.');
+  const state=sequenceState(e.items,e.norm_snapshot?.code,e.norm_snapshot?.workflowMode)[item.code];
+  if(state&&!state.unlocked)throw fail(409,'STEP_LOCKED','Completa primero el paso anterior para habilitar esta tarea.',{prerequisites:state.prerequisiteCodes});
 }
